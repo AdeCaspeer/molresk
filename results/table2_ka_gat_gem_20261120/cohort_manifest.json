@@ -1,0 +1,164 @@
+{
+  "protocol_sha256": "a89c955162486ace57fe65306423b177124dd46d6e2d73b7e90f2fcebdb52828",
+  "datasets": {
+    "bbbp": {
+      "retained": 1966,
+      "endpoints": [
+        "label"
+      ],
+      "sizes": {
+        "train": 1572,
+        "val": 197,
+        "test": 197
+      },
+      "raw_sha256": "18107c22b69ee855cbc863da017599ab89825846c04b6660908743c0d6d4e9b4",
+      "split_sha256": "1da024d5a21c96dd3970d9c17c2c33fab351cb571dbe87d4ef631f1b67731039",
+      "molresk_split_sha256": "be8f738391f6f196c90815483bf8c06d75132bec753a4bcab07d7459a67a089b",
+      "cohort_sha256": "eea44ccb2ab857d583263d73f127378cef84855aae4574f68e8ca7724d2db5fd"
+    },
+    "tox21": {
+      "retained": 7742,
+      "endpoints": [
+        "NR-AR",
+        "NR-AR-LBD",
+        "NR-AhR",
+        "NR-Aromatase",
+        "NR-ER",
+        "NR-ER-LBD",
+        "NR-PPAR-gamma",
+        "SR-ARE",
+        "SR-ATAD5",
+        "SR-HSE",
+        "SR-MMP",
+        "SR-p53"
+      ],
+      "sizes": {
+        "train": 6193,
+        "val": 774,
+        "test": 775
+      },
+      "raw_sha256": "7d7e7facd853a63e79ddce4e9c3fcb7a0d83a1c300b603031c0f2c64fbe77761",
+      "split_sha256": "ff8d153d7e1f3c4fd2abbf7b5a56651fbedee0d5668d5c46b428b3fbdb489123",
+      "molresk_split_sha256": "ac273e917be3c39c44949bcd8c522c203afea4df71a0c16db967358079093863",
+      "cohort_sha256": "a55b1584cb725d4861922cfba61cd096f2052d79ccc267b9e8487eeb005256d7"
+    },
+    "clintox": {
+      "retained": 1447,
+      "endpoints": [
+        "FDA_APPROVED",
+        "CT_TOX"
+      ],
+      "sizes": {
+        "train": 1157,
+        "val": 145,
+        "test": 145
+      },
+      "raw_sha256": "d4b67038b3a5a76c80c9c782e6de5cd354f67fdbe2c5bb1d00ab9bdb3dac3faa",
+      "split_sha256": "e136b355993ef32b9b212b2e0986401b047d860cf34db106064ea56751da6345",
+      "molresk_split_sha256": "0bd1e79ccabf7a3a9856ab4008f09303fda5ed2ccf5570800ebec5d142bc9e1a",
+      "cohort_sha256": "ddc681e93b0abebbb657784429e6f52eda73100505c86c0d8ff2d4dd4b229f1c"
+    },
+    "sider": {
+      "retained": 1283,
+      "endpoints": [
+        "Hepatobiliary disorders",
+        "Metabolism and nutrition disorders",
+        "Product issues",
+        "Eye disorders",
+        "Investigations",
+        "Musculoskeletal and connective tissue disorders",
+        "Gastrointestinal disorders",
+        "Social circumstances",
+        "Immune system disorders",
+        "Reproductive system and breast disorders",
+        "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+        "General disorders and administration site conditions",
+        "Endocrine disorders",
+        "Surgical and medical procedures",
+        "Vascular disorders",
+        "Blood and lymphatic system disorders",
+        "Skin and subcutaneous tissue disorders",
+        "Congenital, familial and genetic disorders",
+        "Infections and infestations",
+        "Respiratory, thoracic and mediastinal disorders",
+        "Psychiatric disorders",
+        "Renal and urinary disorders",
+        "Pregnancy, puerperium and perinatal conditions",
+        "Ear and labyrinth disorders",
+        "Cardiac disorders",
+        "Nervous system disorders",
+        "Injury, poisoning and procedural complications"
+      ],
+      "sizes": {
+        "train": 1026,
+        "val": 128,
+        "test": 129
+      },
+      "raw_sha256": "39846baa746ca06de325bd1b6414bb2c75b185c2d2a8ec2c4eacfe2d9e13beb7",
+      "split_sha256": "3a806078adf7c0bb360bc280303d4b1918f691ec4a14369e8db37f83b9a912db",
+      "molresk_split_sha256": "fe95af8aaae39ebb5ba9505ef807c9f81c0e1e59c94efa8c6b7f9e9276bc5ff8",
+      "cohort_sha256": "2045dc3a80caba29495b5b6a94b0032f07e321dd0acf16fc694a2aaaacab72b9"
+    },
+    "bace": {
+      "retained": 1512,
+      "endpoints": [
+        "label"
+      ],
+      "sizes": {
+        "train": 1209,
+        "val": 151,
+        "test": 152
+      },
+      "raw_sha256": "2059d58d59fd6ae47a21fe1f40795f0102338e254c4e7a6c7fb63c29bf1610b5",
+      "split_sha256": "6302628f9db46f12220875ed1af20085da9f8f81c146f21ee08921377a9a5e70",
+      "molresk_split_sha256": "1bcf9d998bc35de09a4e973d10f3f78c04a5cfd86b77b3a44d1c6c782954c1d4",
+      "cohort_sha256": "a971a8c365cd0b6ea5b22805c13d6ea9439d3b287fd40e3ba26946bbf825a585"
+    },
+    "hiv": {
+      "retained": 40302,
+      "endpoints": [
+        "label"
+      ],
+      "sizes": {
+        "train": 32241,
+        "val": 4030,
+        "test": 4031
+      },
+      "raw_sha256": "f8ee457df637243441d6465ec7017d44bbfc753ec3ac1205332859a1726f6225",
+      "split_sha256": "a7f0a79866858928f59d31c3d83906734d549b548613c7a639cfcab5ea07a2da",
+      "molresk_split_sha256": "122d21f3d1a8192c63a45d6aebbacc1fd21fa85c5d6c7b81cec1d8ce07cf0106",
+      "cohort_sha256": "f51bd12c48768b4a5b6dee4e7d1d78af145ba03180d510c954de5df00af1e739"
+    },
+    "muv": {
+      "retained": 93086,
+      "endpoints": [
+        "MUV-466",
+        "MUV-548",
+        "MUV-600",
+        "MUV-644",
+        "MUV-652",
+        "MUV-689",
+        "MUV-692",
+        "MUV-712",
+        "MUV-713",
+        "MUV-733",
+        "MUV-737",
+        "MUV-810",
+        "MUV-832",
+        "MUV-846",
+        "MUV-852",
+        "MUV-858",
+        "MUV-859"
+      ],
+      "sizes": {
+        "train": 74468,
+        "val": 9309,
+        "test": 9309
+      },
+      "raw_sha256": "ed7a1fa1cbdaa220e2d2804240128d02029443ba117fc1dbfb8d771db8c3e2a4",
+      "split_sha256": "1d458a9ba5016a907a95b1de19902fef0faf503d6848c737ea5f5d35c149877d",
+      "molresk_split_sha256": "341df4421f81892243619008c786af9c4efe395de39f75493ff4e646579a4f29",
+      "cohort_sha256": "d8cd45a9f17e83d95328dcda7c96ff11ce1074cb5798d7a5f2c2b135d79c5619"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+dataset,metric,K_base_mu0,K_base_C0,K_base_S0,MolResK_mu,MolResK_C,MolResK_lambda,MolResK_eta,MolResK_r,MolResK_regime,residual_activated,selected_S,best_positive_delta_S,best_positive_cfg_if_fallback,K_base_test,MolResK_test,delta_test,ci95_low,ci95_high,legacy_v1_MolResK_test,legacy_v1_regime,v2_minus_v1_test
+bbbp,Macro_ROC_AUC,1.0,100.0,0.89501,1.0,100.0,-,0.0,-,classical_fallback,False,0.89501,-0.00043,"lam=0.01,eta=0.05,r=inf",0.7381,0.7381,0.0,0.0,0.0,0.7386,classical_fallback,-0.0005
+tox21,Macro_ROC_AUC,2.0,100.0,0.81,2.0,100.0,50.0,0.3,16,finite_krylov,True,0.81145,0.00146,selected,0.7918,0.7913,-0.0005,-0.0039,0.0029,0.791,finite_krylov,0.0003
+clintox,Macro_ROC_AUC,2.0,100.0,0.86865,2.0,100.0,50.0,0.6,8,finite_krylov,True,0.88576,0.0171,selected,0.9198,0.9508,0.031,-0.0049,0.0785,0.9512,finite_krylov,-0.0004
+sider,Macro_ROC_AUC,2.0,100.0,0.64574,2.0,100.0,-,0.0,-,classical_fallback,False,0.64574,0.00018,"lam=50.0,eta=0.05,r=8",0.667,0.667,0.0,0.0,0.0,0.6798,classical_fallback,-0.0128
+bace,Macro_ROC_AUC,2.0,100.0,0.86184,2.0,10.0,10.0,0.3,16,finite_krylov,True,0.86384,0.002,selected,0.847,0.8413,-0.0057,-0.019,0.0066,0.8444,full_rank_fm,-0.0031
+hiv,Macro_ROC_AUC,2.0,100.0,0.788,2.0,100.0,0.1,0.3,8,finite_krylov,True,0.79048,0.00248,selected,0.7803,0.7724,-0.0079,-0.0188,0.003,0.7729,finite_krylov,-0.0005
+muv,Macro_ROC_AUC,2.0,100.0,0.77339,2.0,100.0,0.1,0.3,inf,full_rank_fm,True,0.77841,0.00502,selected,0.84,0.854,0.014,-0.0055,0.0325,0.8398,full_rank_fm,0.0142
+adme_hlm,Pearson_r,0.5,1000.0,0.69979,0.5,1000.0,0.1,0.05,inf,full_rank_fm,True,0.70184,0.00205,selected,0.7086,0.7109,0.0023,-0.0013,0.006,0.7109,full_rank_fm,0.0
+adme_rlm,Pearson_r,0.5,100.0,0.74488,0.5,100.0,-,0.0,-,classical_fallback,False,0.74488,0.00091,"lam=0.01,eta=0.05,r=inf",0.7387,0.7387,0.0,0.0,0.0,0.7387,classical_fallback,0.0
+adme_mdr1_er,Pearson_r,0.5,100.0,0.74191,0.5,100.0,0.1,0.05,inf,full_rank_fm,True,0.74345,0.00153,selected,0.8035,0.8071,0.0036,0.0003,0.007,0.8071,full_rank_fm,0.0
+adme_sol,Pearson_r,2.0,1000.0,0.60318,2.0,1000.0,-,0.0,-,classical_fallback,False,0.60318,0.00026,"lam=50.0,eta=0.05,r=8",0.6379,0.6379,0.0,0.0,0.0,0.6379,classical_fallback,0.0
+adme_hppb,Pearson_r,1.0,1000.0,0.75089,1.0,1000.0,50.0,0.15,8,finite_krylov,True,0.75195,0.00106,selected,0.7981,0.7948,-0.0033,-0.0082,0.0014,0.7981,classical_fallback,-0.0033
+adme_rppb,Pearson_r,0.25,1000.0,0.70688,0.25,1000.0,50.0,0.05,16,finite_krylov,True,0.70857,0.00169,selected,0.7294,0.7332,0.0038,-0.0008,0.0087,0.7433,full_rank_fm,-0.0101

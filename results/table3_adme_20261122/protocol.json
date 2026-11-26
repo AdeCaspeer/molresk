@@ -1,0 +1,209 @@
+{
+  "comparison": "MolResK Table 3 six fixed ADME cohorts",
+  "models": [
+    "attentivefp",
+    "pretraingnn",
+    "graphmvp",
+    "molclr_gcn",
+    "molgdl",
+    "graphkan",
+    "ka_gcn",
+    "ka_gat",
+    "umsg"
+  ],
+  "datasets": [
+    "adme_hlm",
+    "adme_rlm",
+    "adme_mdr1_er",
+    "adme_sol",
+    "adme_hppb",
+    "adme_rppb"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "tuning_seed": 42,
+  "candidate_order": [
+    "c0",
+    "c1"
+  ],
+  "cohort_source": "baseline_survey_20261117",
+  "selection": "Choose earliest best validation Pearson epoch. At seed42 compare both registered learning-rate configurations by validation Pearson, tie c0. Lock configuration and fit seeds43/44, selecting their epochs on validation. Predict test only after both seed42 candidates and all selected seeds finish. Retain all registered rows. Do not merge training and validation.",
+  "metric": "Pearson r on retained observed labels of each test endpoint. Mean and sample SD ddof=1 of individual seed scores. RMSE and MAE computed on original log10 outcome scale. Six endpoint scores equally weighted for dataset summaries.",
+  "splitting": "Reuse registered ordered train/validation/test positions from original MolResK processed archives. Test ordered final ~20%, validation sampled with seed42 from earlier ~80%, total ~72/8/20. Preserve source repeated-compound records.",
+  "model_settings": {
+    "attentivefp": {
+      "identity": "attentivefp",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "pretraingnn": {
+      "identity": "pretraingnn",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "graphmvp": {
+      "identity": "graphmvp",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "molclr_gcn": {
+      "identity": "molclr_gcn",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.001
+        },
+        "c1": {
+          "lr": 0.0005,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "molgdl": {
+      "identity": "molgdl",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "graphkan": {
+      "identity": "graphkan",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "ka_gcn": {
+      "identity": "ka_gcn",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.0003,
+          "head_lr": 0.0003
+        }
+      },
+      "defaults": {
+        "batch": 128,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "ka_gat": {
+      "identity": "ka_gat",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.0003,
+          "head_lr": 0.0003
+        }
+      },
+      "defaults": {
+        "batch": 128,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": true
+      }
+    },
+    "umsg": {
+      "identity": "umsg",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 100,
+        "patience": 20,
+        "standardize_targets": false
+      }
+    }
+  }
+}

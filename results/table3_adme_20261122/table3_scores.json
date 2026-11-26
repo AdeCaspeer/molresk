@@ -1,0 +1,4613 @@
+{
+  "protocol_sha256": "57dc9e94e1c5f32992c29006dd9121d861bf21679edf2e44269b7dc99262397b",
+  "models": {
+    "attentivefp": {
+      "adme_hlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 27,
+            "val_pearson": 0.6850297628662728,
+            "val_predictions_sha256": "9430aee9670fb6bbd070b3cbff226ecff133bd676e926efa29537355905473fc",
+            "fit_sha256": "7e29524149e10817b2cbfa61100c096aeeaa877c8fa90a9a51430589d8a8b55b",
+            "test": {
+              "pearson": 0.6734042698445786,
+              "rmse": 0.4638667691692106,
+              "mae": 0.3583790909968867,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6734042698445786,
+                  "rmse": 0.4638667691692106,
+                  "mae": 0.3583790909968867,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a2a10a4c19fb36726d83828c472e98276363223c0299df8c6f75a55cd37e5aa0"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 79,
+            "val_pearson": 0.6891581675898738,
+            "val_predictions_sha256": "96fd276e2b9847e8608eb82ee4c53ec5f186f6493996edec4e7900f852fbb529",
+            "fit_sha256": "a44ca37ceb996a644e608a8164fe2e419941986555df790ec7a42c773abeaa21",
+            "test": {
+              "pearson": 0.7128721560415531,
+              "rmse": 0.4466993055894371,
+              "mae": 0.3326460593514327,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.7128721560415531,
+                  "rmse": 0.4466993055894371,
+                  "mae": 0.3326460593514327,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "358742977e6dfc19b070fcce3f2ec2221c7ff4d8e3f9e1a36df0a551a49bc29a"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 85,
+            "val_pearson": 0.7122819023300102,
+            "val_predictions_sha256": "723c709bbcd2b0328a072c418254cb5ecb2080c8a34576838389d7a5886abf1a",
+            "fit_sha256": "20a5af1e595dd80a70961b11581ab690f3fd20d3150865fe1bc3505c133116c9",
+            "test": {
+              "pearson": 0.6941183714901161,
+              "rmse": 0.4661611385254224,
+              "mae": 0.351543732573012,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6941183714901161,
+                  "rmse": 0.4661611385254224,
+                  "mae": 0.351543732573012,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "5e4f8dc2bedfea01e148cec4bd8182173a4c070d963178a72cb173192e9dba51"
+            }
+          }
+        ],
+        "mean": 0.6934649324587493,
+        "sd": 0.019742055291689306
+      },
+      "adme_rlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 35,
+            "val_pearson": 0.8032595804315263,
+            "val_predictions_sha256": "a860de87929991d0575f69fd99c07ab6b07de195ad7a692fe21647f3c6b5535f",
+            "fit_sha256": "87ff6541fe345ae57d6ad31a356679aede3e3037ee837215a3296da0d0056382",
+            "test": {
+              "pearson": 0.7280934491669617,
+              "rmse": 0.5253644485391203,
+              "mae": 0.4028026010065554,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.7280934491669617,
+                  "rmse": 0.5253644485391203,
+                  "mae": 0.4028026010065554,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "36e10f4719457c6cbb3b0bc40b4bcea0bf2988c0f746eaff61b7d6f99d1fd11b"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 28,
+            "val_pearson": 0.7852648347935826,
+            "val_predictions_sha256": "347eb631fe9de9a2377d232a7ea00470347b69c6ac2cea45e06bceeb33176fa0",
+            "fit_sha256": "75af1a96118e69a61e268fd31819059703320f71042ad2c46e10fed8830f106e",
+            "test": {
+              "pearson": 0.7280781523458333,
+              "rmse": 0.5234476805126769,
+              "mae": 0.4026374138787883,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.7280781523458333,
+                  "rmse": 0.5234476805126769,
+                  "mae": 0.4026374138787883,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "76740900724e04cf437e9c4fdc0967270e277f62488d370c710c21edacceed3f"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 53,
+            "val_pearson": 0.7925057145904366,
+            "val_predictions_sha256": "511df9944f7782bd687b98f8fb85333394bad3da93bf4e97c903a79307667537",
+            "fit_sha256": "de8182067d5a6ec7eb1e72ea3802e4317925e9770b0d8b3a7717dd87af0edda2",
+            "test": {
+              "pearson": 0.7316526261213762,
+              "rmse": 0.5287652213237939,
+              "mae": 0.4032420559934216,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.7316526261213762,
+                  "rmse": 0.5287652213237939,
+                  "mae": 0.4032420559934216,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a5fdd475f84715bb31017349728b51e32b0fbd3061e0fcda8c6960efd987c862"
+            }
+          }
+        ],
+        "mean": 0.7292747425447237,
+        "sd": 0.002059321787936309
+      },
+      "adme_mdr1_er": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 61,
+            "val_pearson": 0.754318006435911,
+            "val_predictions_sha256": "cd7fe48a4dfcd567477f3a04014cfbf521133f818a764391294ed8f9c24a59b3",
+            "fit_sha256": "42094ecb44d3591e0dffdaab1dcf76b6a8c9316f820b51ad0075870bb665a796",
+            "test": {
+              "pearson": 0.7972153675355701,
+              "rmse": 0.4437540271006823,
+              "mae": 0.3231726834232837,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.7972153675355701,
+                  "rmse": 0.4437540271006823,
+                  "mae": 0.3231726834232837,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f3d059832fa47b7969d9590ee7e7e1cbc65d83f33aee0cb64e5b975c0817eda7"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 54,
+            "val_pearson": 0.7685481144946806,
+            "val_predictions_sha256": "0956b0d20b38d5f506d3130cab46918f5ab60992100d6aa1276ad5fa73814684",
+            "fit_sha256": "ef01bc049f2194b54dd7a718a846ee72a8825e04e135ad85d43ef0993e8d3bb3",
+            "test": {
+              "pearson": 0.7925030148924168,
+              "rmse": 0.45090191577569483,
+              "mae": 0.3354046795376408,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.7925030148924168,
+                  "rmse": 0.45090191577569483,
+                  "mae": 0.3354046795376408,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "7e7eb1568f08dfd58a1a5c231ad0b3517866433f1659f77b7e13507dff7096d1"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 40,
+            "val_pearson": 0.7616233035022054,
+            "val_predictions_sha256": "342d0685587cd53dc067357eb868b4fd039d6d709b8830c1662c46eb63d4aea3",
+            "fit_sha256": "8b8ec32ddcc4443f3e23c44f5c90e78a4d67698acd3e85db0f5cd363cbd220be",
+            "test": {
+              "pearson": 0.8057895450186435,
+              "rmse": 0.427548430203769,
+              "mae": 0.3154078080956999,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.8057895450186435,
+                  "rmse": 0.427548430203769,
+                  "mae": 0.3154078080956999,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "39f252c81ed036d24d18b94ac598379168ed233337755dd0f815159c8ab85584"
+            }
+          }
+        ],
+        "mean": 0.7985026424822101,
+        "sd": 0.006736154562505813
+      },
+      "adme_sol": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 47,
+            "val_pearson": 0.6848531478563159,
+            "val_predictions_sha256": "58055682a79636f7ea13d76ea601d5a50d25aadf844861e2b46ea6f8a0175f73",
+            "fit_sha256": "deb0daa1cc3272ca9318cfa028cd2353551610b5403489d65f27d14b950cf1cf",
+            "test": {
+              "pearson": 0.5954655721556092,
+              "rmse": 0.6131552125415377,
+              "mae": 0.4042754253979055,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5954655721556092,
+                  "rmse": 0.6131552125415377,
+                  "mae": 0.4042754253979055,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "07472e077b3882919aa25ae9f2dfa7b990ca230f3116d8662a21f673b6f415ac"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 73,
+            "val_pearson": 0.6667121674052495,
+            "val_predictions_sha256": "6d7d1058ede83ca27d41cd47e52eb03d1a019ac8b8dd82b9a102d00c22122789",
+            "fit_sha256": "96fcab613f62fd51f9e1aff95a5e97264aadd840e43e34d9dad14bdf1a4b3b55",
+            "test": {
+              "pearson": 0.6275356141619414,
+              "rmse": 0.5882872754321499,
+              "mae": 0.37401807428699896,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6275356141619414,
+                  "rmse": 0.5882872754321499,
+                  "mae": 0.37401807428699896,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "e7913dc4d25871996ffe8ed29f9fd7c7c2f08688de43904e2760794c99cd2eff"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 57,
+            "val_pearson": 0.633193696459926,
+            "val_predictions_sha256": "e58dc200540d52fd4252b71bde9a506e67940ce729e1fa26def051ca2a00df7e",
+            "fit_sha256": "28c8c1a8f228f9c00ada3210d32e0b291c8c74d4e5299c3d1911e3451e1aa0e6",
+            "test": {
+              "pearson": 0.5788747039984342,
+              "rmse": 0.6241682605870262,
+              "mae": 0.39894579998061946,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5788747039984342,
+                  "rmse": 0.6241682605870262,
+                  "mae": 0.39894579998061946,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "84f6e59dd3b3ec43cf398893f599d3872ce933082d498b7c3092e90034e4a789"
+            }
+          }
+        ],
+        "mean": 0.6006252967719949,
+        "sd": 0.0247373829067048
+      },
+      "adme_hppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 49,
+            "val_pearson": 0.753187045912695,
+            "val_predictions_sha256": "c21a452a92e54992431e377d68b286ac90df25b04e79aea93ce9528da6bd2717",
+            "fit_sha256": "68e2408775e6fccc393adf6b5ecf41f1f12f04b5fa843be57880b4525c8fe9df",
+            "test": {
+              "pearson": 0.7859086221002181,
+              "rmse": 0.46348955435850003,
+              "mae": 0.3581778246446786,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7859086221002181,
+                  "rmse": 0.46348955435850003,
+                  "mae": 0.3581778246446786,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "75ba729dff787dd41c8a0b597204328d6c280ec9092ba63f283ceffbaeaca85c"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 85,
+            "val_pearson": 0.7456727425470132,
+            "val_predictions_sha256": "0eb42013b8fe3ce06649203620e7f1243a9236a2fe9dd0f098c5d0509b131a32",
+            "fit_sha256": "da83fe52aedbb19c39151a02201df9a03f0a8035b03d3a5fd524fae2df81bc22",
+            "test": {
+              "pearson": 0.7770569886955856,
+              "rmse": 0.48034305149326356,
+              "mae": 0.36242235201348366,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7770569886955856,
+                  "rmse": 0.48034305149326356,
+                  "mae": 0.36242235201348366,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "fcc7c1f30df5d46ca293e5f2165c4ae0b489d7ef8c6a43aab64c1344d978fb8d"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 44,
+            "val_pearson": 0.7367905213947408,
+            "val_predictions_sha256": "ea4d5cf45d51235c538f08b6b34d26674a871b300e235b0cecf928da4792a8c5",
+            "fit_sha256": "a4124d19c104b0313b38064d3bfd4736b0814f1e5e00107fdd79fa6c88a945f1",
+            "test": {
+              "pearson": 0.7841646709191343,
+              "rmse": 0.4701530250348466,
+              "mae": 0.3585282836751063,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7841646709191343,
+                  "rmse": 0.4701530250348466,
+                  "mae": 0.3585282836751063,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b05bdc64a9ebd2c45376f85000c922043a6742c7221bef90aa430495ca4d0615"
+            }
+          }
+        ],
+        "mean": 0.782376760571646,
+        "sd": 0.0046888507163795725
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 51,
+            "val_pearson": 0.7842792744236734,
+            "val_predictions_sha256": "d207ce2c421a7ef55e3d8271f4c2c161950e3ca5451621cff0e4c9adff79a89b",
+            "fit_sha256": "266a2eb5ba66f0662d3d7324710aa2cc883b064487629c2ea4c03b1bcfa8aa85",
+            "test": {
+              "pearson": 0.7481413173548331,
+              "rmse": 0.49775870985362186,
+              "mae": 0.3805879642085834,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.7481413173548331,
+                  "rmse": 0.49775870985362186,
+                  "mae": 0.3805879642085834,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b20065532798043fe546aab000e9592abc9c2ff8a053fdda668d015894c73a9f"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 74,
+            "val_pearson": 0.7824483926177582,
+            "val_predictions_sha256": "a5f43534c09b2838c0da15e119808c68b05a484848eb795a251a1a6da3c347d1",
+            "fit_sha256": "b8d9889239bc2f2b2ab1633a333eb2fdca99ebe364f4724557ebe946bf779b3c",
+            "test": {
+              "pearson": 0.7850183928195492,
+              "rmse": 0.4681952903950184,
+              "mae": 0.34643998506391244,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.7850183928195492,
+                  "rmse": 0.4681952903950184,
+                  "mae": 0.34643998506391244,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "eaae24f542c0213e4edf20fb4115e0a651e9640d603644829dd78fb43c0284a8"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 44,
+            "val_pearson": 0.794321120501168,
+            "val_predictions_sha256": "be18ecdbf86eb47179f866f86887503df57cd8408848fda1782adfc3ae9b6f94",
+            "fit_sha256": "6c05d2d7893cc31ec3137a40c9222cb5e45e3b4f2e9470c30db9bc8511302120",
+            "test": {
+              "pearson": 0.7436603827373333,
+              "rmse": 0.5027163748866361,
+              "mae": 0.3890766170357066,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.7436603827373333,
+                  "rmse": 0.5027163748866361,
+                  "mae": 0.3890766170357066,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "40211b95245d8f1a44b07c9703b53504c22c0d13346fd966afd97ba6e604b729"
+            }
+          }
+        ],
+        "mean": 0.7589400309705718,
+        "sd": 0.022695383039425112
+      }
+    },
+    "pretraingnn": {
+      "adme_hlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 55,
+            "val_pearson": 0.6431657590121184,
+            "val_predictions_sha256": "fe9fdfada33450e8a82f04596d7becb7acca9089d39a0f8c1d11a5fefe8959c9",
+            "fit_sha256": "3dcba2b3bd10d15ff2c432a67af6723128eb63de82622eed30fe969b8c54b74e",
+            "test": {
+              "pearson": 0.6240049911408859,
+              "rmse": 0.49680907288432524,
+              "mae": 0.4012571323448584,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6240049911408859,
+                  "rmse": 0.49680907288432524,
+                  "mae": 0.4012571323448584,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "5e6452507bc8bf0462e0dc670fa23b2a43f6f8575e3171cc9a1a95e96ce89b61"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 45,
+            "val_pearson": 0.6422268704064036,
+            "val_predictions_sha256": "1d8db26eb6841f0ba2af348002853e3eaddcc0095f40ccc93bb256e200d7da0e",
+            "fit_sha256": "d926ca8883b3d5ca5afc2b93c87ff33186975fd489886b1d990de203e1b99d31",
+            "test": {
+              "pearson": 0.6301387936107073,
+              "rmse": 0.49417150486458844,
+              "mae": 0.39525886324483883,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6301387936107073,
+                  "rmse": 0.49417150486458844,
+                  "mae": 0.39525886324483883,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "67bf56a6652246712a9092c86ef59926c59ca1e8e988fc3d60c5f33fcf6894b8"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 81,
+            "val_pearson": 0.645683999101763,
+            "val_predictions_sha256": "fb317ac2f22b3875f72087230c907e0ddd2950f7dbbba80bb2efc87f0e6916ff",
+            "fit_sha256": "a234a6e4cd085801893d49623911f37a2c8085e189b4bb512cb9de5df993584f",
+            "test": {
+              "pearson": 0.6248734355955764,
+              "rmse": 0.500785675368872,
+              "mae": 0.40470990622047043,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6248734355955764,
+                  "rmse": 0.500785675368872,
+                  "mae": 0.40470990622047043,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "09c3bde2935de12da81ca12e3c125db0a4dd28cfcc04f9e34fe52d224121b653"
+            }
+          }
+        ],
+        "mean": 0.6263390734490565,
+        "sd": 0.0033191797063223767
+      },
+      "adme_rlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 25,
+            "val_pearson": 0.7067276669352128,
+            "val_predictions_sha256": "09ab54f2fbd6ec691e419597ff0ef2815667ddb0a8ae743081e3d7218027d05d",
+            "fit_sha256": "ea2b64776e820b2bb24e857f8533570c837cd8637297b6e90ce46a2d823eb764",
+            "test": {
+              "pearson": 0.6869733092830064,
+              "rmse": 0.5535589577647922,
+              "mae": 0.43833368301293657,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6869733092830064,
+                  "rmse": 0.5535589577647922,
+                  "mae": 0.43833368301293657,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "557c00bc53e7c1b679397381fd3eab80ae2bd9cbd53121918819e9a9b98cf133"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 42,
+            "val_pearson": 0.718623471679737,
+            "val_predictions_sha256": "9a08dff33cd8e840f9b3c689dce79235be70948368950e24e8137fa278f2f7ca",
+            "fit_sha256": "fc0c955b2c231a45b92c2171d3a2db803ed18958ef21fc9c3a17a512fe00ab15",
+            "test": {
+              "pearson": 0.6964477700985883,
+              "rmse": 0.5471390013835118,
+              "mae": 0.4331810016853271,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6964477700985883,
+                  "rmse": 0.5471390013835118,
+                  "mae": 0.4331810016853271,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b96947234f30635235ed2a27548b5f051e8a7e7ed3717f0cb0cf689e3413ee2d"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 46,
+            "val_pearson": 0.7149563461865939,
+            "val_predictions_sha256": "d5f306bce36226359397b6e7dd2102820204a8330afa6081ed14174f03a74f01",
+            "fit_sha256": "89eaa9eed749fcdd6288ac5f2bc60c74c52a99176011c3f3da34b21403e93789",
+            "test": {
+              "pearson": 0.6953288847517519,
+              "rmse": 0.5481518107617266,
+              "mae": 0.4348291037308057,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6953288847517519,
+                  "rmse": 0.5481518107617266,
+                  "mae": 0.4348291037308057,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f7f3cecfe55adf3c0474d3f04076004cb1e15ca45fbbc3cac93999b87f5bd87b"
+            }
+          }
+        ],
+        "mean": 0.6929166547111155,
+        "sd": 0.005177402076641403
+      },
+      "adme_mdr1_er": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 38,
+            "val_pearson": 0.6863991519403757,
+            "val_predictions_sha256": "a34232c1388e6bbec820c7fa0dac7988768a1722ff3355fc960040317267f555",
+            "fit_sha256": "29f28cd43448195ff5cb4e555f8b66667446aa1cce756b8b4da7dec184b14357",
+            "test": {
+              "pearson": 0.6566314876459307,
+              "rmse": 0.5397655645389247,
+              "mae": 0.435177599150404,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6566314876459307,
+                  "rmse": 0.5397655645389247,
+                  "mae": 0.435177599150404,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "961521a2b72a7623f5919c0674a584c5b5f117748482e4c4d25919ade7e5cfd0"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 51,
+            "val_pearson": 0.6811364880061795,
+            "val_predictions_sha256": "ed3bcdf2558c86ee975dddd48691bafbfb66ea60d5fd12f332b8edfc13178ade",
+            "fit_sha256": "bc07e92837184e1dd8aeb80a231e1bd395261ebd5c8677c79961120cd0773c3b",
+            "test": {
+              "pearson": 0.6474976722490757,
+              "rmse": 0.546268429808364,
+              "mae": 0.4333947780335789,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6474976722490757,
+                  "rmse": 0.546268429808364,
+                  "mae": 0.4333947780335789,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b003c6584928cfc99e597f1842b1112c558b93a8786ae071ce0c13cb387331ec"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 67,
+            "val_pearson": 0.6751362424916636,
+            "val_predictions_sha256": "7fbe512989d95d47e1b4ac91846254da7bb3c5e7c6116236dae61c72277ffcb3",
+            "fit_sha256": "36e6e6e2fc3a0f6b6f448676e5ab3a151e8138c9d2df3ab9a951eda302fc19bb",
+            "test": {
+              "pearson": 0.6587203767668481,
+              "rmse": 0.5422551284934753,
+              "mae": 0.43181128875828234,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6587203767668481,
+                  "rmse": 0.5422551284934753,
+                  "mae": 0.43181128875828234,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f58e7ccd95f654e7c24de18dcf4aed3c204847a5a50a513225c7b757024f795c"
+            }
+          }
+        ],
+        "mean": 0.6542831788872848,
+        "sd": 0.005968516540377259
+      },
+      "adme_sol": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 15,
+            "val_pearson": 0.5132497834103417,
+            "val_predictions_sha256": "224d4b253f2df3d86c1e74a7222e8f368bf7def1c8a7676bba72334deab42e9b",
+            "fit_sha256": "cca760e31d66ea2a70bb17be3830d6fe76d64a8396568c14d3d95ec4f03d0070",
+            "test": {
+              "pearson": 0.6206969814803368,
+              "rmse": 0.5952792669267281,
+              "mae": 0.42867974876369674,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6206969814803368,
+                  "rmse": 0.5952792669267281,
+                  "mae": 0.42867974876369674,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "e47f2812a1fffa92758065380184def0e666f2a4a172954c82691bda558db563"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 6,
+            "val_pearson": 0.49396520082456824,
+            "val_predictions_sha256": "a4604f1cc73cb0d0ae64c1eb90828f6fcc4f7d63d9b532831a44fcd41a619ffe",
+            "fit_sha256": "649ef92043878a8dbac1eee39210e9ef8d9412be40e2466fcc157f836999f474",
+            "test": {
+              "pearson": 0.5852940899804578,
+              "rmse": 0.6189486502931911,
+              "mae": 0.4471127116815167,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5852940899804578,
+                  "rmse": 0.6189486502931911,
+                  "mae": 0.4471127116815167,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ad721448925e32a43ddd56dfeefa62389943e67e3deb5864c7a7d7a8e7045f6c"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 7,
+            "val_pearson": 0.5112499555159792,
+            "val_predictions_sha256": "aeedbf10b28393c7aecdeee8326494480db19387cd19f685be251e620d40d4c7",
+            "fit_sha256": "8c2b4e95be313b456c3d2aeaf769e35b6c206cfe6c08f3d85946a18a58ce219d",
+            "test": {
+              "pearson": 0.5968815055687089,
+              "rmse": 0.6058006907615545,
+              "mae": 0.4430485026496409,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5968815055687089,
+                  "rmse": 0.6058006907615545,
+                  "mae": 0.4430485026496409,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "e19f3f33e8fbcbc0ddf9b9fab5dfa51435249f22b90a0df14e081890cc71f6b6"
+            }
+          }
+        ],
+        "mean": 0.6009575256765012,
+        "sd": 0.018049976082460492
+      },
+      "adme_hppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 57,
+            "val_pearson": 0.6820884275049572,
+            "val_predictions_sha256": "d59344939d48010cd2f2d6c93f41b70ae1bce4205ac1f386db5a176fae5c7ebb",
+            "fit_sha256": "06f422774cb97db1ce8176feb8261265b135d9eb0e80e0950f6a9ba7bf0dfa84",
+            "test": {
+              "pearson": 0.7546147806433277,
+              "rmse": 0.4989203690938432,
+              "mae": 0.3918925223137328,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7546147806433277,
+                  "rmse": 0.4989203690938432,
+                  "mae": 0.3918925223137328,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "17f842c69be9495970574994c3fc05ced0784187afa4eddc7b807238cce92d64"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 21,
+            "val_pearson": 0.6735706679020024,
+            "val_predictions_sha256": "a7f21f9133d1a54fc6aec6c2e6d231464519d71ccd9b64c790409be9a9343d12",
+            "fit_sha256": "a8cb75e42d085fc89092e55d64905e8045f78b14502a1220181f2bcb5d19a49f",
+            "test": {
+              "pearson": 0.7505505355123994,
+              "rmse": 0.502752177762849,
+              "mae": 0.3952806529117079,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7505505355123994,
+                  "rmse": 0.502752177762849,
+                  "mae": 0.3952806529117079,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "386c36f31ebca8aec373fda1dc40cf99205b3d236df0d17e7c9856e3663b5c9e"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 11,
+            "val_pearson": 0.6659748892587867,
+            "val_predictions_sha256": "b99610a509f4625038ca9fa455c094a879b67089841994d72cac3c5abbd05785",
+            "fit_sha256": "08e51a83165ecad2746c3ba4af6537cb9e55dca0836a227aed0e151ac61a2fbd",
+            "test": {
+              "pearson": 0.7322255945530012,
+              "rmse": 0.5146107727817657,
+              "mae": 0.40405314556818833,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7322255945530012,
+                  "rmse": 0.5146107727817657,
+                  "mae": 0.40405314556818833,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0ddbd6567b7261a92d28d76866df4c805cd69281dd706622281334bd403386ee"
+            }
+          }
+        ],
+        "mean": 0.7457969702362428,
+        "sd": 0.01192753958588395
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 13,
+            "val_pearson": 0.6385753578222598,
+            "val_predictions_sha256": "da7e92266b8457601e18fa5b106fd381ffec3389f47a76ef0015a753b216419d",
+            "fit_sha256": "99912f7135f542bb2d31364d062bbea8c7e5c01e04a74aa5b76b2f8a36430295",
+            "test": {
+              "pearson": 0.680880904052847,
+              "rmse": 0.5484702299378373,
+              "mae": 0.41720303226354466,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.680880904052847,
+                  "rmse": 0.5484702299378373,
+                  "mae": 0.41720303226354466,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "6fa1d059dfb48989544add87b58ae4651c10662df71762e73f6a8f0de407460c"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 18,
+            "val_pearson": 0.6462437984871547,
+            "val_predictions_sha256": "563880dafa0f6c8dde3cf304fa46384c904421ce2115438d689bfaa86584078d",
+            "fit_sha256": "d998dde9a63c48cdb0a7710a418beb7d6d4a733ef30c3eaca2073ddd4b07cb49",
+            "test": {
+              "pearson": 0.7121528673722266,
+              "rmse": 0.5247370681805463,
+              "mae": 0.3982321714273167,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.7121528673722266,
+                  "rmse": 0.5247370681805463,
+                  "mae": 0.3982321714273167,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "713f6c7f9963e08e202237ee8c9600dac25c072ede7f5d3a9ce17603fcea563b"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 12,
+            "val_pearson": 0.6254366503266946,
+            "val_predictions_sha256": "4d4602abdb2a36620c7d306726f358ada5b36bd7689dd9f02271a89abce152c4",
+            "fit_sha256": "8ca14723b51cbd376b5cc2e4f68a66ce337b982a571e41963ac5b06c99c2b9d3",
+            "test": {
+              "pearson": 0.6802466446848916,
+              "rmse": 0.5495408509408921,
+              "mae": 0.43232044756574806,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6802466446848916,
+                  "rmse": 0.5495408509408921,
+                  "mae": 0.43232044756574806,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "184d528b54c82d9d341fdb9deb594ccf34716475d2603f9c9262f53e2cb1a094"
+            }
+          }
+        ],
+        "mean": 0.691093472036655,
+        "sd": 0.01824072833418061
+      }
+    },
+    "graphmvp": {
+      "adme_hlm": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 91,
+            "val_pearson": 0.6423827041961037,
+            "val_predictions_sha256": "97b3cdaed34f1c72df16b743c1ab31747b3d92beb1be582137b3cec4b3590f50",
+            "fit_sha256": "da738fd023c45743781740d79c7422b335b9eaf857f85245a0d6a1497b1b8c08",
+            "test": {
+              "pearson": 0.6242221319054758,
+              "rmse": 0.4970409088328876,
+              "mae": 0.39245502440042995,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6242221319054758,
+                  "rmse": 0.4970409088328876,
+                  "mae": 0.39245502440042995,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "df9c42315d21107f1da8771559627662db3079a67acdbb9ef0c4c09596b5a1e8"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 95,
+            "val_pearson": 0.645984826085084,
+            "val_predictions_sha256": "57d980a3ca076bab161ccf1ba011a5d867cfcd0481e07d8438fca38de7ad46be",
+            "fit_sha256": "992455521bbc503bf84dafd6e07145496911b465c52539ee463504a069d5cb1c",
+            "test": {
+              "pearson": 0.62136295170971,
+              "rmse": 0.48937309143735064,
+              "mae": 0.39248977162297166,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.62136295170971,
+                  "rmse": 0.48937309143735064,
+                  "mae": 0.39248977162297166,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "9c861523958e15c232910708d6080934e3231c13c71258ee95044f8283d97824"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 96,
+            "val_pearson": 0.6409912740665792,
+            "val_predictions_sha256": "13a2fde40ca84f6990658cdb197d0d290c2e808d75e276ea788a6b7b8113009b",
+            "fit_sha256": "11c9b663febc6065b3a73f54dcbff1479241dc227b673cf9ec2dd9e378b4a480",
+            "test": {
+              "pearson": 0.6192393852046519,
+              "rmse": 0.4929152540760369,
+              "mae": 0.3973583077868634,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6192393852046519,
+                  "rmse": 0.4929152540760369,
+                  "mae": 0.3973583077868634,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "aa6ac8c44381774f1ceacda7f7c7ad4da70ffa7a812203c1a05c5247738ecfd7"
+            }
+          }
+        ],
+        "mean": 0.6216081562732793,
+        "sd": 0.0025004069927992137
+      },
+      "adme_rlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 30,
+            "val_pearson": 0.7148721468696593,
+            "val_predictions_sha256": "bc14e2f682f258a3143326e820db38f05b739a5dca61a7b788da56135655d287",
+            "fit_sha256": "0a6f516f664593560d46ab6c0c3bca52c7d712a4378edff58245bdf0988914d5",
+            "test": {
+              "pearson": 0.6714099911449444,
+              "rmse": 0.5751939628817034,
+              "mae": 0.45931123796291123,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6714099911449444,
+                  "rmse": 0.5751939628817034,
+                  "mae": 0.45931123796291123,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "58171e75926f0e417966d0fa2102d7489acf95cc99e082b078c7b12f52a9a2a4"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 23,
+            "val_pearson": 0.7164582458328033,
+            "val_predictions_sha256": "31f8e9efd1073dde238c6b307b9d293946f96969cff7fb7a9e761712482ae935",
+            "fit_sha256": "36a6b4025a80a8ef1e124997b02de0e8c5d2315870e489ba6474a3faea819b83",
+            "test": {
+              "pearson": 0.6768625733820932,
+              "rmse": 0.59434882674739,
+              "mae": 0.47880574824514643,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6768625733820932,
+                  "rmse": 0.59434882674739,
+                  "mae": 0.47880574824514643,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c9eb1100c85304e41f6e12e222558d4f643617f22f4d0af62a8d266dad6fd00a"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 39,
+            "val_pearson": 0.7234422282545806,
+            "val_predictions_sha256": "927442e2c92f29cf368e9d4b3d883690062f414f6812db24baf239f98b85b292",
+            "fit_sha256": "3a9aabb45241d40d977a482a8fa02f7eb3cdf5fbccebafe14cd6add34e0f672e",
+            "test": {
+              "pearson": 0.6973372604274762,
+              "rmse": 0.5552861895608103,
+              "mae": 0.4348718960793682,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6973372604274762,
+                  "rmse": 0.5552861895608103,
+                  "mae": 0.4348718960793682,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "4d7553dccf3279ea4076271df9afd4e6f5378c09a86043564f727b745eaf0876"
+            }
+          }
+        ],
+        "mean": 0.6818699416515046,
+        "sd": 0.013669715646324217
+      },
+      "adme_mdr1_er": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 37,
+            "val_pearson": 0.6955320838405143,
+            "val_predictions_sha256": "136fc212f1ece4ca369f038092d3f75ae92416103d753eb1fda5c48cbdc111bc",
+            "fit_sha256": "1517868fde2f8531600517b901fe2235d975c289cd149fd1ba903f8e626bf1ba",
+            "test": {
+              "pearson": 0.6890474885967677,
+              "rmse": 0.5405321331086231,
+              "mae": 0.4139833931751684,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6890474885967677,
+                  "rmse": 0.5405321331086231,
+                  "mae": 0.4139833931751684,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ed4423bcb13753f34b59540feddf6c80a15ab71fa800288ab4008acc5f471fdd"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 24,
+            "val_pearson": 0.69031341250957,
+            "val_predictions_sha256": "b6d93e3c075ef37506f9b121b6b782985cb9861d6f502fb0b6414f115292f611",
+            "fit_sha256": "ed586ea9c0f12363872c413f5336fb16bda5123d7baa52d085fddb8b9d10c1e6",
+            "test": {
+              "pearson": 0.7042556843907538,
+              "rmse": 0.5185288183225157,
+              "mae": 0.3966691028434792,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.7042556843907538,
+                  "rmse": 0.5185288183225157,
+                  "mae": 0.3966691028434792,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "3fdeeb07df4a748acaea5e4dcdc61c9d6abdf45bd813ee1de14add2dc0dc92c1"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 54,
+            "val_pearson": 0.7076862268060725,
+            "val_predictions_sha256": "646670119fda7196bd51af4d5e882dc9517fb1aa8fac4594c451a6e9b681dd1a",
+            "fit_sha256": "60abfaa4837c21313e1ed9e19265082b5af4e80be79fde0f0a308b2ce8ec31dd",
+            "test": {
+              "pearson": 0.7153285819690909,
+              "rmse": 0.507062555949343,
+              "mae": 0.3961912063334372,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.7153285819690909,
+                  "rmse": 0.507062555949343,
+                  "mae": 0.3961912063334372,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "559299d6792f97d2b4fdefd0f026c8a7a74229d029eb378a62ea46011c82cf32"
+            }
+          }
+        ],
+        "mean": 0.7028772516522043,
+        "sd": 0.013194658950583827
+      },
+      "adme_sol": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 69,
+            "val_pearson": 0.6191846799826748,
+            "val_predictions_sha256": "9438b9e842f59474a488e96f80e9123d48fc08619186caa2958effb6f68cd8b4",
+            "fit_sha256": "0863c0a96a7a96d479e41a8ff0a6eb10db9dbff3c6953a3f3e8e1467978b3d29",
+            "test": {
+              "pearson": 0.6018493653685811,
+              "rmse": 0.6170060442870114,
+              "mae": 0.445631803334698,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6018493653685811,
+                  "rmse": 0.6170060442870114,
+                  "mae": 0.445631803334698,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ec60085b995b4746578bc6c490aceaec02f5078010c35b319169d76bb9abe33b"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 47,
+            "val_pearson": 0.6296878267637744,
+            "val_predictions_sha256": "4dc0a8a1acc807eac16f9a6a33efdde64642a0468708d3809908c3f201631a9c",
+            "fit_sha256": "440957cf72883097f95c95b8b4d899a5c3df4305bf32e0a1c00b4a23676340a6",
+            "test": {
+              "pearson": 0.6389314390466923,
+              "rmse": 0.5765050453884538,
+              "mae": 0.4176771545158844,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6389314390466923,
+                  "rmse": 0.5765050453884538,
+                  "mae": 0.4176771545158844,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "d370f9df82eb3f9b99502bbd6930515083a87d04c9840eb39656c21d8df69cc3"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 49,
+            "val_pearson": 0.6245409495205476,
+            "val_predictions_sha256": "1d9f7252b03058402f7c91b6228841f0457c114a17e5949086d5171f1d69ea28",
+            "fit_sha256": "253df091e6224e4235f2138933a41a87d2b21934c74e8930798f2fab12f3d7e7",
+            "test": {
+              "pearson": 0.6233134169585143,
+              "rmse": 0.5886220376094032,
+              "mae": 0.436285921272372,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6233134169585143,
+                  "rmse": 0.5886220376094032,
+                  "mae": 0.436285921272372,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "30cd642b0ffb9e5d1040a886d7119ebd595492ab14113683b737a59d11b9f5df"
+            }
+          }
+        ],
+        "mean": 0.6213647404579293,
+        "sd": 0.01861768116992996
+      },
+      "adme_hppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 42,
+            "val_pearson": 0.7332099741345662,
+            "val_predictions_sha256": "e54d3b6e8a0e4dd1154297f098e4a4fa98bd18d9ff64d087f241e3d0016592bb",
+            "fit_sha256": "d9b44451a310c34481576c21cbb746f78f4d0616b4bd1af9fd6f313c0b66004c",
+            "test": {
+              "pearson": 0.7543661995637402,
+              "rmse": 0.5015447122925806,
+              "mae": 0.3783040394075185,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7543661995637402,
+                  "rmse": 0.5015447122925806,
+                  "mae": 0.3783040394075185,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b134a9b335477580d7395db3b4aa1ff3a3337e3e6b06c4addda63b2fd479c35c"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 43,
+            "val_pearson": 0.7402455078864641,
+            "val_predictions_sha256": "2e9d87eb826f27a1446f35d0d6c4c6a3b61dd14f22360dff3060bd91fb6208b8",
+            "fit_sha256": "bcd2d171ac5456a3e9d8f6018603796c9293a376f5f43e78e1fb32557358bc1d",
+            "test": {
+              "pearson": 0.7608266246312192,
+              "rmse": 0.4862855241922298,
+              "mae": 0.38006530458452614,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7608266246312192,
+                  "rmse": 0.4862855241922298,
+                  "mae": 0.38006530458452614,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f9e6908c624174ba299ce2fd7c80fd386e96188bdae12163446a05a9c390aa8f"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 45,
+            "val_pearson": 0.7250671299697012,
+            "val_predictions_sha256": "0782a55ab516c281ca535055d012b7964a66355cff50e0e3e37c21ae21003632",
+            "fit_sha256": "b3baafd85a5eec02040799c6ab8afe5742e4d5587a9363946fc8dc6c684cde4c",
+            "test": {
+              "pearson": 0.7312873478147818,
+              "rmse": 0.529419226336228,
+              "mae": 0.4010356010705451,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7312873478147818,
+                  "rmse": 0.529419226336228,
+                  "mae": 0.4010356010705451,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "69e48b4e8b2190f4cfe131235625155fc853db4ea8720bb536cce9c88c1a17c4"
+            }
+          }
+        ],
+        "mean": 0.748826724003247,
+        "sd": 0.015529216362183407
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 32,
+            "val_pearson": 0.7246750065223694,
+            "val_predictions_sha256": "96eccd351ea90ff88f8d9321baa5b968100b82bc4d8f179615ee61e2a3a294ff",
+            "fit_sha256": "8e69c710afc396877bbb43c2aac1129a57a7a50369f4b6b76e2fd92ce25072d9",
+            "test": {
+              "pearson": 0.6330296546715034,
+              "rmse": 0.5891870007301724,
+              "mae": 0.4438707525166738,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6330296546715034,
+                  "rmse": 0.5891870007301724,
+                  "mae": 0.4438707525166738,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f934a85925f73c22f7bd7d18d8616d0979b004c00e2ec59a0456b43da3c66f86"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 31,
+            "val_pearson": 0.6986162887967174,
+            "val_predictions_sha256": "6f36e0ec82510035d7f92caa51fffb96fbee7ee0c7593c8e702d7b77c712c203",
+            "fit_sha256": "ea56d1518563364d4c63ccdb2b25d807ba916cc108a31819b63f1e4c538815c5",
+            "test": {
+              "pearson": 0.6598562642771605,
+              "rmse": 0.5707664023837997,
+              "mae": 0.42435632082485575,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6598562642771605,
+                  "rmse": 0.5707664023837997,
+                  "mae": 0.42435632082485575,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a340845c85de1a752f2819dc81f82b581eced2caf0c28d1a4501887a670401e5"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 61,
+            "val_pearson": 0.676209659496648,
+            "val_predictions_sha256": "39aded728ffe631461b86ed6e70201f4e397d75b959050da0b535badef816e4a",
+            "fit_sha256": "bc4a6dd1fd6a0c680b525272ff0cc204b6f4cf23b89ab5ff8e2b8067948501b6",
+            "test": {
+              "pearson": 0.6776379110776205,
+              "rmse": 0.5708858734293806,
+              "mae": 0.4227456398823893,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6776379110776205,
+                  "rmse": 0.5708858734293806,
+                  "mae": 0.4227456398823893,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "936b312c632a09c439311e2c87242bfc2a916d6b7d732ea20549b29e02efa931"
+            }
+          }
+        ],
+        "mean": 0.6568412766754281,
+        "sd": 0.02245644111557799
+      }
+    },
+    "molclr_gcn": {
+      "adme_hlm": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 100,
+            "val_pearson": 0.5714737161372306,
+            "val_predictions_sha256": "6ee3e747e024a8e9b74c6cef85c951ad1fc672c5f984caa682c2f2e6d3c718ca",
+            "fit_sha256": "9dce89e3f6451070b1909f777604b54e335e4e723b752d83b98a2bd327ed5217",
+            "test": {
+              "pearson": 0.527280373946713,
+              "rmse": 0.5419041557075225,
+              "mae": 0.4415246634231604,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.527280373946713,
+                  "rmse": 0.5419041557075225,
+                  "mae": 0.4415246634231604,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0c2f817fc7bc0bfd6e2da182ce283c0356dda0567d1b8003bdd5b6c9a259f8e2"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 97,
+            "val_pearson": 0.5662095346514922,
+            "val_predictions_sha256": "5fabc09e312c8a4af2537904f3f49c27a78d758017c1f87ece4874524dc24158",
+            "fit_sha256": "375cbaa6b3e9b7a9a7d83a224ca19d88ba35c20149798619cb14e52c5330e8ba",
+            "test": {
+              "pearson": 0.5170853522156065,
+              "rmse": 0.5327419654676714,
+              "mae": 0.4281913698671038,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5170853522156065,
+                  "rmse": 0.5327419654676714,
+                  "mae": 0.4281913698671038,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "4076ea44ada9c8834c45c20d8eae9cfbafa867b3107948a2965c80c6a8da86f1"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 97,
+            "val_pearson": 0.5595602254109364,
+            "val_predictions_sha256": "3a267adfb38de5980fafabc87432d544ef05406e28ac0dc29972ddbd38b4f5c1",
+            "fit_sha256": "fccc92ea53b252bc2d322859186c9609432d8865aad2afdc32018778c4af0326",
+            "test": {
+              "pearson": 0.5225484790037296,
+              "rmse": 0.5308877867866953,
+              "mae": 0.4269265422005971,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5225484790037296,
+                  "rmse": 0.5308877867866953,
+                  "mae": 0.4269265422005971,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "5828ec358b40c8e6d0aa381d0e8d20b7c7d239599b7686de226afe0dff7bf34a"
+            }
+          }
+        ],
+        "mean": 0.5223047350553497,
+        "sd": 0.0051018795907697085
+      },
+      "adme_rlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 90,
+            "val_pearson": 0.7399424629426066,
+            "val_predictions_sha256": "fe4161ccf845c45cc95cd03f9db05163e39c35146fc9aa28b79f73f759ac9ccb",
+            "fit_sha256": "6824fefef0262ee93866209dcfc094ff68f2c756e40f20b2fd17214afe70073d",
+            "test": {
+              "pearson": 0.6483146464459003,
+              "rmse": 0.6099800098589236,
+              "mae": 0.47950339559563465,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6483146464459003,
+                  "rmse": 0.6099800098589236,
+                  "mae": 0.47950339559563465,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "e4abf1b27c74f943abe64136703df5bb8b4029da4b0f0f000e8339ea9491db06"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 92,
+            "val_pearson": 0.7401848213196268,
+            "val_predictions_sha256": "e8148d56bb9556258a293256683509077baa123405b8816f9e139955e589de9d",
+            "fit_sha256": "5d1335ad92c033d590168bdcad9e8df5961018b0051a78f0df96c22b71586515",
+            "test": {
+              "pearson": 0.6560668551216922,
+              "rmse": 0.5783369689480078,
+              "mae": 0.4571294885589463,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6560668551216922,
+                  "rmse": 0.5783369689480078,
+                  "mae": 0.4571294885589463,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "2fdee2340d3289818bc1daf08a50e145e44ce08b89c6c1d23b46057fb2ac2c7b"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 41,
+            "val_pearson": 0.7105011286612122,
+            "val_predictions_sha256": "d198fc3cac2be95e679d8cf948d098a9a0aa7cb7e3457edaae1c1308e609a46d",
+            "fit_sha256": "e3989b5f3d4b25d90d8727643aa574d07466a89d88c070646a34764a62eb748f",
+            "test": {
+              "pearson": 0.5825613939919265,
+              "rmse": 0.6547438280642424,
+              "mae": 0.5313982962487582,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5825613939919265,
+                  "rmse": 0.6547438280642424,
+                  "mae": 0.5313982962487582,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c602bfba63e08ae02bfdd71d2ad4edaadc674db0c67c6f573c1cbad7de7c0396"
+            }
+          }
+        ],
+        "mean": 0.6289809651865064,
+        "sd": 0.04038696110447966
+      },
+      "adme_mdr1_er": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 42,
+            "val_pearson": 0.587951055418395,
+            "val_predictions_sha256": "70eb5fd5328fd7e69c76f52b5ffe73bf23f1b94204000bf9a72808b72d4190bd",
+            "fit_sha256": "a63d5a83654ac93a66c8ed7aee00923034086b5c372c0fac2b2d1906039643e1",
+            "test": {
+              "pearson": 0.5580699167069207,
+              "rmse": 0.5912267009891607,
+              "mae": 0.4811418587029991,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.5580699167069207,
+                  "rmse": 0.5912267009891607,
+                  "mae": 0.4811418587029991,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "15362c5c3aae52aec91b53ddd5a056fb6422cf5b95cd69c8ff4ab36ede4de59d"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 65,
+            "val_pearson": 0.6002310758516701,
+            "val_predictions_sha256": "74ece193ffa39d97c081470589d76a80e6f898abc4bfb5fecc3c584210747549",
+            "fit_sha256": "57ccdba523e4ac356f39f882829711432a5829ef718dec76e72128940259e4bf",
+            "test": {
+              "pearson": 0.5614876762113655,
+              "rmse": 0.5958513179322721,
+              "mae": 0.48544836981143813,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.5614876762113655,
+                  "rmse": 0.5958513179322721,
+                  "mae": 0.48544836981143813,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "899262c9bc416764fb75c834e4e21da3d16fa68fd3cb34155e597ba79e70ec9c"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 38,
+            "val_pearson": 0.5818141978609188,
+            "val_predictions_sha256": "b860cc0770451fae2ad5b229b81a0b60571fa66cc2f6cc48c26a58e198ea6d4d",
+            "fit_sha256": "5d8f452b6568c66513be05aee093d95289987b22f443603f3e17d71544cfedef",
+            "test": {
+              "pearson": 0.4989247604792035,
+              "rmse": 0.6845373643981602,
+              "mae": 0.5806108217749546,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.4989247604792035,
+                  "rmse": 0.6845373643981602,
+                  "mae": 0.5806108217749546,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "34877dd52e5b6c68e94793bba1d1636b44d2e5bbc886592f78eafae48b65db28"
+            }
+          }
+        ],
+        "mean": 0.5394941177991633,
+        "sd": 0.0351756284240024
+      },
+      "adme_sol": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 92,
+            "val_pearson": 0.5963026371320096,
+            "val_predictions_sha256": "66ea1f02e44d61ff3142af70cd8b9b062a2839760badbf6adc5e961d1e4a6cf3",
+            "fit_sha256": "3b67ae3a097ffcb7e75de146f3d831276a7579f943c9fb430d40aa4fdefa49c9",
+            "test": {
+              "pearson": 0.5909273150005221,
+              "rmse": 0.6172635202875558,
+              "mae": 0.4061875095309333,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5909273150005221,
+                  "rmse": 0.6172635202875558,
+                  "mae": 0.4061875095309333,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "5fa1f46b4f18ad22d8b53bebc461a3a7d01564d350b87fee2e3a2d894bbbd227"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 87,
+            "val_pearson": 0.615217344837478,
+            "val_predictions_sha256": "798606e73a286c1480039e6cdb478a8b65ad342e44115b5afc39210ada7d7d4f",
+            "fit_sha256": "e7a07961b6d36e35c4e843c5bd11d2dd694d16486bbfe247f77dede5144253e7",
+            "test": {
+              "pearson": 0.5724586678574686,
+              "rmse": 0.6158402784515382,
+              "mae": 0.4195633588899716,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5724586678574686,
+                  "rmse": 0.6158402784515382,
+                  "mae": 0.4195633588899716,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "691c7b72897423bce9db9b34f48256f209a4dbe76e967772d3a2eda65b898743"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 87,
+            "val_pearson": 0.6368794269444649,
+            "val_predictions_sha256": "171d1eff4f8c49bf1243369b22e10232216a6266e4099c99378081afc8021c2c",
+            "fit_sha256": "17efb724c4cd75a80579040abd41ee1bb8b6e4c5d4dc52711b123ae8a7c11be5",
+            "test": {
+              "pearson": 0.542128361731635,
+              "rmse": 0.6651494475884554,
+              "mae": 0.4180299131244484,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.542128361731635,
+                  "rmse": 0.6651494475884554,
+                  "mae": 0.4180299131244484,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f675813514b006df63dd506255ddf5ad86bff4baacad5292ddc4e1ebcef840d5"
+            }
+          }
+        ],
+        "mean": 0.5685047815298753,
+        "sd": 0.02463857489493666
+      },
+      "adme_hppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 96,
+            "val_pearson": 0.6674357040476511,
+            "val_predictions_sha256": "5c692ca308fdadaf3ab4d9a1e1942153e2b568b0ee11dd32dea4014294c8d7c5",
+            "fit_sha256": "c4dfe23c988b6e08325f962938d13c1e3c17068f3adfce2602da29340296a577",
+            "test": {
+              "pearson": 0.6921358173082317,
+              "rmse": 0.5418488375825964,
+              "mae": 0.41831711851279774,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6921358173082317,
+                  "rmse": 0.5418488375825964,
+                  "mae": 0.41831711851279774,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0bef36debb150e8485662e41b80bd370816f916f29410daafbc8b7a870ceaee9"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 100,
+            "val_pearson": 0.6857558075660904,
+            "val_predictions_sha256": "25b9801752deb83b1eea997a56cfbf2a1c23b92db908cfce187ff0ea8450f15e",
+            "fit_sha256": "164af15e3e01b37d8d51b80a4262008c998c714afb48e3d0af10b729477412d2",
+            "test": {
+              "pearson": 0.6848602755501215,
+              "rmse": 0.5450449404545697,
+              "mae": 0.42033360142479403,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6848602755501215,
+                  "rmse": 0.5450449404545697,
+                  "mae": 0.42033360142479403,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "80a5a4b5d66dcdc3d5a27fce4dd3029927d52fdd9d470f3a2156ade5cbdfd2d6"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 44,
+            "val_pearson": 0.6320890970959827,
+            "val_predictions_sha256": "d8dd0cf6f6a2b9cb8e7cf4086ce51e3e9175c4ead761361f22b5b6c0d5b9d42b",
+            "fit_sha256": "8f38de51cb3f817af29c6cef8b7a677da2b47551f8e765e0ff287d54cbce4186",
+            "test": {
+              "pearson": 0.6498515644090342,
+              "rmse": 0.5848744958248248,
+              "mae": 0.47017707152084104,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6498515644090342,
+                  "rmse": 0.5848744958248248,
+                  "mae": 0.47017707152084104,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "317be12ccdaa942e7fe7e5a58b188a21089b8a6d61cc9a50b7e19426fcd6ad5d"
+            }
+          }
+        ],
+        "mean": 0.6756158857557958,
+        "sd": 0.022607157446545487
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 87,
+            "val_pearson": 0.570941691132451,
+            "val_predictions_sha256": "8b07886f50a15d7f29227501647376b2256fb05698ee813623fdea5c952e2c60",
+            "fit_sha256": "b1bcdb73c4dd59b7e1592e34cda8f617ad4adc1664a8f64e004a1d90cadf2f25",
+            "test": {
+              "pearson": 0.6382572271004942,
+              "rmse": 0.593840544506267,
+              "mae": 0.4398626902592459,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6382572271004942,
+                  "rmse": 0.593840544506267,
+                  "mae": 0.4398626902592459,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0887ce40693c9a6a2edef16fff14ff61fc70319f6ff69fc6c9b22fb29ea96665"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 81,
+            "val_pearson": 0.5556587246924328,
+            "val_predictions_sha256": "d89d9ee3c02df64c4959286d86f463010dff07cac4be2ec7832265c6861b8d9f",
+            "fit_sha256": "068a42267b7320c2615acaca3e2b3998b464572127a61cf2a928ef7711f17f8b",
+            "test": {
+              "pearson": 0.6350489911171955,
+              "rmse": 0.5824005786494156,
+              "mae": 0.44300689642185376,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6350489911171955,
+                  "rmse": 0.5824005786494156,
+                  "mae": 0.44300689642185376,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "eb63d27895e0215e36d327e058c6fb19b481ff3183b3b6be14bb2f0f776cda9e"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 81,
+            "val_pearson": 0.5529085055035864,
+            "val_predictions_sha256": "2f1f169701670142c98911714fa591c720e7c8768449bf28df1782289390065a",
+            "fit_sha256": "2d870623adbf3db388a73b7d2e118edb146ab6ff3d38f3188df2b6171d0370b9",
+            "test": {
+              "pearson": 0.6468703791851866,
+              "rmse": 0.6301548960391715,
+              "mae": 0.4607810361011897,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6468703791851866,
+                  "rmse": 0.6301548960391715,
+                  "mae": 0.4607810361011897,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ba51ea7e59d47b2e51c2c907535e55fd57d0a46e9cdf14f4c301ec2fe37f89aa"
+            }
+          }
+        ],
+        "mean": 0.6400588658009587,
+        "sd": 0.006113160432114453
+      }
+    },
+    "molgdl": {
+      "adme_hlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 33,
+            "val_pearson": 0.6228805444465241,
+            "val_predictions_sha256": "db15837ca71e03daeacf5a3189ff100ac314ed3f3df16d471081d9696889c842",
+            "fit_sha256": "a3e0df69ee939e4ffcdfcca50a4c160fecb9e168d91748e1f034dd537af8f9cd",
+            "test": {
+              "pearson": 0.5856766052702355,
+              "rmse": 0.5428083388191057,
+              "mae": 0.39849856853077986,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5856766052702355,
+                  "rmse": 0.5428083388191057,
+                  "mae": 0.39849856853077986,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c68ed59dc7cf3fcf72aa2c455b1d215cb5c4099031d0f6de9c0aeb91652d8c17"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 26,
+            "val_pearson": 0.600959758550182,
+            "val_predictions_sha256": "e9956e871748e4a04d9b82f2b9557f36027ed9fba0f19f405f88f96ba36edea6",
+            "fit_sha256": "3499d864f335ed8bc2b8931d69e60f03d2fbc147ddf8d954f57dfafba4efa75c",
+            "test": {
+              "pearson": 0.5570158866221061,
+              "rmse": 0.5559949879041074,
+              "mae": 0.417680723593629,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5570158866221061,
+                  "rmse": 0.5559949879041074,
+                  "mae": 0.417680723593629,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "147d954cdf10c6380abd44a16d620f606e1900c0f5d0d0a554cf25d47ba8b7c5"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 31,
+            "val_pearson": 0.6410058081902357,
+            "val_predictions_sha256": "96d71acbf38b6cf97b318d4392d150613178e110170684d55ea93d812958f73c",
+            "fit_sha256": "282932ff5dbc032d4f92560832bdb5d8176af9197e81ecfd4edd7aeee32cbb5c",
+            "test": {
+              "pearson": 0.5912972237631873,
+              "rmse": 0.5328924635761292,
+              "mae": 0.3958751663529762,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5912972237631873,
+                  "rmse": 0.5328924635761292,
+                  "mae": 0.3958751663529762,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "fddf8ecd7258477965f9d63e729b87c1a34ee5ec7dab1388fcb3647062414d89"
+            }
+          }
+        ],
+        "mean": 0.5779965718851763,
+        "sd": 0.018385856075849052
+      },
+      "adme_rlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 47,
+            "val_pearson": 0.6732357787364189,
+            "val_predictions_sha256": "38e42063eb3b06ad421c556410258a218c260345060eee2f7930b5670717734c",
+            "fit_sha256": "3006473f2a87b326e380ebe1c51c1fb5d72156c7cb4e66760dfe0ea1e51cfcbb",
+            "test": {
+              "pearson": 0.5556901819506779,
+              "rmse": 0.6585580897712819,
+              "mae": 0.5060021525238564,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5556901819506779,
+                  "rmse": 0.6585580897712819,
+                  "mae": 0.5060021525238564,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "565b7eb593c816d279915a99f61ade1f98293175026ce9c6dbe77fb05ddb2285"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 38,
+            "val_pearson": 0.6785101377365629,
+            "val_predictions_sha256": "5a26401fb59268484c22db605d398b6f5004d768b3394517fa03169d0cbbd390",
+            "fit_sha256": "1329234064114fbb656029eeca6daea646b224c20ae2068fbc815b529e8b2a8b",
+            "test": {
+              "pearson": 0.5696474793579834,
+              "rmse": 0.6599408549519453,
+              "mae": 0.5123043389254033,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5696474793579834,
+                  "rmse": 0.6599408549519453,
+                  "mae": 0.5123043389254033,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "73f0416578a41ff62950f1c214160ca0dfd4e407dc58efd368a68cf4dbbda671"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 49,
+            "val_pearson": 0.6581637930364616,
+            "val_predictions_sha256": "264db0e11ba07d19b40b49b1ea3dda79859023be892a937803333ea49cd99280",
+            "fit_sha256": "9827d2768c19b93c57acfe7a0fa3b2b6e59d2ad38e7e4ff39abec0cbd6f43df4",
+            "test": {
+              "pearson": 0.5715782014532838,
+              "rmse": 0.6482525746355994,
+              "mae": 0.4971118107227215,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5715782014532838,
+                  "rmse": 0.6482525746355994,
+                  "mae": 0.4971118107227215,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "37dbb4d477fd4c6fae1092bc2cd153ed0e6d990004bd3a04a09d0e21479ea319"
+            }
+          }
+        ],
+        "mean": 0.5656386209206483,
+        "sd": 0.00866951558085806
+      },
+      "adme_mdr1_er": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 37,
+            "val_pearson": 0.7265659037633493,
+            "val_predictions_sha256": "741241c37f4e6bfef62fdc6e775f7c72069774034f1e53d8a5f7ba96c1793ebb",
+            "fit_sha256": "3bde7ccdc21da57ce0a4686524b86e676026c7cb043a7c2c1c3ffa08cc95a420",
+            "test": {
+              "pearson": 0.6846373799028851,
+              "rmse": 0.5395023255039892,
+              "mae": 0.40159282954800585,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6846373799028851,
+                  "rmse": 0.5395023255039892,
+                  "mae": 0.40159282954800585,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b56d010c920dff75439d913bcf91b7584272a35108246edd1af866ac64446d28"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 57,
+            "val_pearson": 0.7319256224047515,
+            "val_predictions_sha256": "59729d369977e60dc12d43fd457d97aa7503ebe10c0b4c821237d53c50b97357",
+            "fit_sha256": "a9c3e1a1e7b4c11a3ac75a8fc554f7d9c0ed2965a10ee3e97c16a892b123b469",
+            "test": {
+              "pearson": 0.6811317960794583,
+              "rmse": 0.535418990140522,
+              "mae": 0.38751575397420096,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6811317960794583,
+                  "rmse": 0.535418990140522,
+                  "mae": 0.38751575397420096,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b71e2c0067eb0463df20a9503d1a9b7ec17fb26b4c43cb6007e8d5d5305b8ed9"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 36,
+            "val_pearson": 0.7105679119685142,
+            "val_predictions_sha256": "8498cc54668aadc229af75f4edee4c8077bbbf33a646bd7ca8382383b03a8eda",
+            "fit_sha256": "bfa7ff3406ca609ced847e4230b924f5b7f080c17e0d3f0fc708bbc017681e3b",
+            "test": {
+              "pearson": 0.6750993004199246,
+              "rmse": 0.5380515893976214,
+              "mae": 0.3947980622914819,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6750993004199246,
+                  "rmse": 0.5380515893976214,
+                  "mae": 0.3947980622914819,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "3ea120b905f71b92a4e8e562b33c92f87e57a9de3c36e3bf2ac5080b9b6c8ee2"
+            }
+          }
+        ],
+        "mean": 0.6802894921340893,
+        "sd": 0.004824504845899319
+      },
+      "adme_sol": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 47,
+            "val_pearson": 0.5256657648221027,
+            "val_predictions_sha256": "9a282f692d7ad9c857cce20356aa4a683b370a7ce146cc63f06aba80791b453d",
+            "fit_sha256": "8968c28849ae48a0299ee556b8c2edc780115b5519a7f46d910166806981a319",
+            "test": {
+              "pearson": 0.5056020387575995,
+              "rmse": 0.7219372291129034,
+              "mae": 0.44119248942171685,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5056020387575995,
+                  "rmse": 0.7219372291129034,
+                  "mae": 0.44119248942171685,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0bcff4afd06c51ef41e86d0d390d433db6ce022e2861634d557d42690797679f"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 49,
+            "val_pearson": 0.5596900731056044,
+            "val_predictions_sha256": "87725a98a3d4faf01ca5ab0dd4de0bc45a6264aaef4326da9ab8bb686cc9f96a",
+            "fit_sha256": "4f9dda1a374a7949e74542bd84c301fd2d3a69ee43d8965a8762c7fae927dbf0",
+            "test": {
+              "pearson": 0.5536650482386021,
+              "rmse": 0.6761511996551994,
+              "mae": 0.42183093752918505,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5536650482386021,
+                  "rmse": 0.6761511996551994,
+                  "mae": 0.42183093752918505,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a656fc3c5c01b457db514b31f7e2a8c9bc83dd23117f116a20684229b358e17f"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 40,
+            "val_pearson": 0.4877550290544018,
+            "val_predictions_sha256": "73d41e6c42a8e789610a1c2cdb2e7c818f1db5a8087734378c88a75df937708b",
+            "fit_sha256": "035c9fe9643cc6377b29ae1846e57e028deeb40eacd07183ec50c5c15f899280",
+            "test": {
+              "pearson": 0.5241119812428862,
+              "rmse": 0.6950909602982357,
+              "mae": 0.4355039496646358,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5241119812428862,
+                  "rmse": 0.6950909602982357,
+                  "mae": 0.4355039496646358,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "7743e95b641949ce389ee275aea95fd5e9928de0bd0d333c06922f9bc03a1e10"
+            }
+          }
+        ],
+        "mean": 0.5277930227463625,
+        "sd": 0.024242024874285433
+      },
+      "adme_hppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 58,
+            "val_pearson": 0.725760431715185,
+            "val_predictions_sha256": "74153ade266d9117973668f2abeb5597482004023125fdb05d62beed6c2e397c",
+            "fit_sha256": "8eec6f6df9bc1c7bc095b6fc75236c18b982acdce2f7a785a44435c234733ea9",
+            "test": {
+              "pearson": 0.6639810069959797,
+              "rmse": 0.5694268481017271,
+              "mae": 0.4392452970752518,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6639810069959797,
+                  "rmse": 0.5694268481017271,
+                  "mae": 0.4392452970752518,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "7b5f6b35bd541651fdbe2add93a1d53ae4975a9fb96f05250f255c7811a61fc4"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 35,
+            "val_pearson": 0.7370770633746586,
+            "val_predictions_sha256": "ac023fffaa6c63cc4bbc10871531001c7318554acf9ef004d3f8cb558db4713e",
+            "fit_sha256": "0929a34687875344b246bf8ae225d0d90cf055795e1a1a1fe9746c48368233a1",
+            "test": {
+              "pearson": 0.6765799486027806,
+              "rmse": 0.5837766903303504,
+              "mae": 0.4458483400306919,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6765799486027806,
+                  "rmse": 0.5837766903303504,
+                  "mae": 0.4458483400306919,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a4618ba74c83a02175acc06d20142f5050a4d7047d4e01793bd72cfe38e1a307"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 51,
+            "val_pearson": 0.7565248558858144,
+            "val_predictions_sha256": "23ddbf801f26f760c78984ae9bcb559f68b364024d4bfddbb1e12f3eb19de6f8",
+            "fit_sha256": "759cb37e58230b9537c6ca4858682d483e3edd327d32e842d66f8060106523b2",
+            "test": {
+              "pearson": 0.6998766152089805,
+              "rmse": 0.5412062794188222,
+              "mae": 0.41842960396328616,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6998766152089805,
+                  "rmse": 0.5412062794188222,
+                  "mae": 0.41842960396328616,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "7ab633b8bcffb4c0ac8d8910b9c411053f89d1131948a7e24944290f8e1f1744"
+            }
+          }
+        ],
+        "mean": 0.6801458569359137,
+        "sd": 0.01821154713157403
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 47,
+            "val_pearson": 0.667166438202261,
+            "val_predictions_sha256": "efd40e97e66c7dfe59d1bf78c5ed1e990c928a11d8433934e4c64bc95ca8e2b4",
+            "fit_sha256": "b0ba698162c0532b10678fbf1915e14dc1b82bdd836ad5659addb1bc2065ed1e",
+            "test": {
+              "pearson": 0.6171117235599511,
+              "rmse": 0.6144997782439812,
+              "mae": 0.4802297763597087,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6171117235599511,
+                  "rmse": 0.6144997782439812,
+                  "mae": 0.4802297763597087,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "96b7402f1ad605dbcc816c1397e423bf9e9ae6ff2a7a9197ccdb629f204adf57"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 41,
+            "val_pearson": 0.7126812428029371,
+            "val_predictions_sha256": "a907390f2a303f3388f4831b664cb99acb7b660ca4b63b1fed1315eeb813cf6b",
+            "fit_sha256": "bc9e0dd0233c6e9af6be1ff58c33a681cc91d83ef5d92b797f99842bf3380266",
+            "test": {
+              "pearson": 0.6569544117732867,
+              "rmse": 0.572260651102261,
+              "mae": 0.44203088978181876,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6569544117732867,
+                  "rmse": 0.572260651102261,
+                  "mae": 0.44203088978181876,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ee2dbe467c46e0a854c6fe22c521a8a5b1cfd2e76e332aab4714719f152dc61b"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 35,
+            "val_pearson": 0.7051394562997909,
+            "val_predictions_sha256": "15dd6c13094d29a675ad540e2b042e2cc7b1ab04d9dd7302d70947606a348923",
+            "fit_sha256": "c2784c051711419f54694dbffa2faaedf1e89cb24ba50da490dda71e931aec9a",
+            "test": {
+              "pearson": 0.5898374999494969,
+              "rmse": 0.6128219488517375,
+              "mae": 0.46891091336201024,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.5898374999494969,
+                  "rmse": 0.6128219488517375,
+                  "mae": 0.46891091336201024,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f1c2c06a901e8bd3f252194a29cdbd71fec266405d5b5934ee0843d634e71a48"
+            }
+          }
+        ],
+        "mean": 0.6213012117609116,
+        "sd": 0.033754019341851516
+      }
+    },
+    "graphkan": {
+      "adme_hlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 82,
+            "val_pearson": 0.5186319939488441,
+            "val_predictions_sha256": "8a7c51e043a79ceb194d81920bc1a8d59404bb98c56e37345187a7d7dc18f65d",
+            "fit_sha256": "1f6cc4d6db18e9082cc1819774c4d7a502d003d774e147e1d88db137ffcb9c92",
+            "test": {
+              "pearson": 0.530675130888773,
+              "rmse": 0.5394462111186955,
+              "mae": 0.4178491935820782,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.530675130888773,
+                  "rmse": 0.5394462111186955,
+                  "mae": 0.4178491935820782,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "709c85b8c89bbaf1244cdb6487ad1a8261abdfde4c7bd17e4ce317cbb5168f9a"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 100,
+            "val_pearson": 0.530265761651293,
+            "val_predictions_sha256": "c184a0aa0a3d8215957bfde8aa7e3a945c8745a83e97bb573705175dec03bcab",
+            "fit_sha256": "647daa515658a7e92eeb255154ec3348c50e411579deac0150ad9f4f6b2b0c71",
+            "test": {
+              "pearson": 0.53184918392391,
+              "rmse": 0.5329871900021929,
+              "mae": 0.4183309131262103,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.53184918392391,
+                  "rmse": 0.5329871900021929,
+                  "mae": 0.4183309131262103,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "3f3126ae3d46d9936256b15cf005a09f0b41f42d83924832b362e7e0c13c8c61"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 99,
+            "val_pearson": 0.5136706203888624,
+            "val_predictions_sha256": "c52a1ace2e10b6baa82343829c5e3ea148975c8c3b568c89bbd5fb368a9b24eb",
+            "fit_sha256": "9c1d9051496f9a5a328e6b397ba04918fd69ca6e6454309f2512e061cb1f687e",
+            "test": {
+              "pearson": 0.5114039273266031,
+              "rmse": 0.5356224950236605,
+              "mae": 0.4272817759977275,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5114039273266031,
+                  "rmse": 0.5356224950236605,
+                  "mae": 0.4272817759977275,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "eeb238f950acc4b5e9263953fc0d9db4084d69d167f8a84a3cdc6e8ba946a382"
+            }
+          }
+        ],
+        "mean": 0.524642747379762,
+        "sd": 0.011480172796272323
+      },
+      "adme_rlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 60,
+            "val_pearson": 0.6406773991524259,
+            "val_predictions_sha256": "cc997a2eab9386a59dbb870ca8ae83148b5db57a859e3a96002d4b87c748a907",
+            "fit_sha256": "12687f060562de386e65c22d5e408da8fcb82a7b583bd7e5c444d69aa50f6323",
+            "test": {
+              "pearson": 0.5568074658151346,
+              "rmse": 0.6524734791328363,
+              "mae": 0.511566648405445,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5568074658151346,
+                  "rmse": 0.6524734791328363,
+                  "mae": 0.511566648405445,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "bc81ebf430f95a9280f291cfe5a33b2015c836625e72a65131f25092a0274364"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 52,
+            "val_pearson": 0.6407142390419883,
+            "val_predictions_sha256": "bb0eb91b79121c5dd2151608aa35025b820792605a7bad0b2404c72e09d678ac",
+            "fit_sha256": "72f20c7ac9cb6e83a0297df479a50237f884c41c7a1de503fec215ae8b8925cf",
+            "test": {
+              "pearson": 0.5631737247962998,
+              "rmse": 0.6295298173874235,
+              "mae": 0.5051436008221788,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5631737247962998,
+                  "rmse": 0.6295298173874235,
+                  "mae": 0.5051436008221788,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c7bec4b2ef16620cd4bf639bb621fd6df9a2a055980a077c533806633d79b5cd"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 63,
+            "val_pearson": 0.6519929790432133,
+            "val_predictions_sha256": "034d3f77977063144e44f2214c8e16bd39bc6bcb044b899ccaad0410010671d0",
+            "fit_sha256": "9e48ec10199884919eff5e91d10fa5524b128f10724e7c56145d6a11c0d78313",
+            "test": {
+              "pearson": 0.557292337847536,
+              "rmse": 0.6518351078577158,
+              "mae": 0.511525592568138,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.557292337847536,
+                  "rmse": 0.6518351078577158,
+                  "mae": 0.511525592568138,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ca7c18ef214f9f3b072d9b90aa7b0c932f60ca5cab5109208c395c39ee0305c7"
+            }
+          }
+        ],
+        "mean": 0.5590911761529901,
+        "sd": 0.003543893027546605
+      },
+      "adme_mdr1_er": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 91,
+            "val_pearson": 0.5488950880478859,
+            "val_predictions_sha256": "82afda6e970c00989b2f4f31e772d220a6d0cec4d8aa6b3401810d9dd176d808",
+            "fit_sha256": "202949b1e7d7bb077ff7a547ea0f7f2aa6535eaa4d21451b19269d46aab3be51",
+            "test": {
+              "pearson": 0.5168440262064105,
+              "rmse": 0.6096781509547547,
+              "mae": 0.49294392863923897,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.5168440262064105,
+                  "rmse": 0.6096781509547547,
+                  "mae": 0.49294392863923897,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "bff9577a74545d0c4387f33aa4c727983f573085d78e05e76c07f9c32d4cdff6"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 98,
+            "val_pearson": 0.5869153427306855,
+            "val_predictions_sha256": "20b9f5b3d852ad1ec87dba29390f218ede9681b043eabf57238dab1fb9fbfb28",
+            "fit_sha256": "069bc383d253c6c5e099dc9b0811e155fb10c6acb572fd89d338dd6413d02913",
+            "test": {
+              "pearson": 0.5101016344247852,
+              "rmse": 0.6199706070301026,
+              "mae": 0.5016935233019825,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.5101016344247852,
+                  "rmse": 0.6199706070301026,
+                  "mae": 0.5016935233019825,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "93f74d2cfce846fd29b414c2420ffa21cf70efd00d2431796803c715fc930a58"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 92,
+            "val_pearson": 0.53395575974026,
+            "val_predictions_sha256": "3cd67c721c39b31eff817609badbf14bae089578d4488cccc585e4d52f4569cd",
+            "fit_sha256": "526a6e1e3117cbe890afad2cfbc7474eb12f3eb507b8b7d9da94f749b3d73531",
+            "test": {
+              "pearson": 0.5211042385677995,
+              "rmse": 0.6133340583650728,
+              "mae": 0.5113526639934299,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.5211042385677995,
+                  "rmse": 0.6133340583650728,
+                  "mae": 0.5113526639934299,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f93b018688244e55da761da3d7b1da49ca8baee35acadb15090a325324308e11"
+            }
+          }
+        ],
+        "mean": 0.5160166330663317,
+        "sd": 0.005547770636765379
+      },
+      "adme_sol": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 63,
+            "val_pearson": 0.3693261491699073,
+            "val_predictions_sha256": "45a1573fe0982c6b6fc7c13c8c47118ee15e8bf0136e87f5557ab65915be744a",
+            "fit_sha256": "0b7f4b2683e5e0cc227fdec539b6e799c0af18b8c328c4014a0ee956354db61e",
+            "test": {
+              "pearson": 0.45040362173905485,
+              "rmse": 0.6683830687692548,
+              "mae": 0.4619076584741707,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.45040362173905485,
+                  "rmse": 0.6683830687692548,
+                  "mae": 0.4619076584741707,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "207dd3e595067d1ace78529c02451a7a79848cf9bf94cf46b6f59068a23ccfdc"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 46,
+            "val_pearson": 0.381684911144593,
+            "val_predictions_sha256": "25e2d7a55f399bb51430ab5a41551c89b745ac411d6d7e68e66012445f7f3a4d",
+            "fit_sha256": "7a34d8998bf6e34926768f940d2b3d57cef421b03ef5472dfde421cc0fa3481b",
+            "test": {
+              "pearson": 0.4615723033961877,
+              "rmse": 0.662870163753679,
+              "mae": 0.4904656749145833,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.4615723033961877,
+                  "rmse": 0.662870163753679,
+                  "mae": 0.4904656749145833,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "53186d1fede2fc47dce7deb9354873229bfb3aab901fa95ae324e5cafc3b5d42"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 26,
+            "val_pearson": 0.33235255457602236,
+            "val_predictions_sha256": "5b9b55439e0b9bc433d842b764564e6bcf9327f0eabe9ec50e5fac46bceef4fe",
+            "fit_sha256": "cff2e0d6dfd16cca58d38227de923a3e63b2448d81f04aaea035ecce078afc99",
+            "test": {
+              "pearson": 0.41755570725263264,
+              "rmse": 0.6876231751789841,
+              "mae": 0.545720655450839,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.41755570725263264,
+                  "rmse": 0.6876231751789841,
+                  "mae": 0.545720655450839,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "871e9d13e79d603f1a9bab5183849ef39916da7a12cb10473152a75471d4d4ef"
+            }
+          }
+        ],
+        "mean": 0.4431772107959584,
+        "sd": 0.022880798617073768
+      },
+      "adme_hppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 100,
+            "val_pearson": 0.5505736258345371,
+            "val_predictions_sha256": "4a2de439a427d0e5b2d82eceacc917ae579727143e43ba7369f0dc6ded85e42f",
+            "fit_sha256": "51bc495885c20566b223bff12ce63e5de95cf96081320c3c4b4ee3bcb5639ed5",
+            "test": {
+              "pearson": 0.5816916599170834,
+              "rmse": 0.6101094420949288,
+              "mae": 0.4672518898049687,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.5816916599170834,
+                  "rmse": 0.6101094420949288,
+                  "mae": 0.4672518898049687,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "b5724ad69b6c202e30f8c322cdb419fb67cf393ef71de6f2599f35315b011d99"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 46,
+            "val_pearson": 0.534418931311166,
+            "val_predictions_sha256": "d9f19fdd7e5ed75824e3f4a9f94867bf215945ddcbf83d36308e8ff8e73c3719",
+            "fit_sha256": "fa5586bfab74b25fcd9627a11fd41a3783b5e785bd74d8d0f028f564c641d777",
+            "test": {
+              "pearson": 0.5310629029421946,
+              "rmse": 0.6357404418490121,
+              "mae": 0.5048897450885882,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.5310629029421946,
+                  "rmse": 0.6357404418490121,
+                  "mae": 0.5048897450885882,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "7043f38c5ad674970252d8f9f3a6ec4c8de628ce70fd77b0e2e0eef772f07695"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 76,
+            "val_pearson": 0.5543222056743814,
+            "val_predictions_sha256": "289143d224ba5a951e1cca99ff82e7bbb9b06f2db84fc6ff0fe4529e2438d839",
+            "fit_sha256": "2fe380a45135019741cfb57e49efdcdf332f7fddea59d66d9d76ddc60865c89d",
+            "test": {
+              "pearson": 0.5722923885196425,
+              "rmse": 0.6140078770073873,
+              "mae": 0.4802917885150167,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.5722923885196425,
+                  "rmse": 0.6140078770073873,
+                  "mae": 0.4802917885150167,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "863f85decf19a0d2881fa8655ad3958cd43311ebc035e8a782b2557873671db9"
+            }
+          }
+        ],
+        "mean": 0.5616823171263069,
+        "sd": 0.026930428318805977
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 98,
+            "val_pearson": 0.52206985838267,
+            "val_predictions_sha256": "b718ebb372e58415e51dc0f0d1108f6e54c96f6be1a7d4e9d75fd9a44ba5a325",
+            "fit_sha256": "a34dc33bed7bf2ee5a730bc2b2ee1dd42f5dc5d99bc432a400bff6b159e3b454",
+            "test": {
+              "pearson": 0.4161300115513292,
+              "rmse": 0.7328963342308357,
+              "mae": 0.5805068295142468,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.4161300115513292,
+                  "rmse": 0.7328963342308357,
+                  "mae": 0.5805068295142468,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "7b51756c21b6b58c4f22dab6cceee37a3de7d06508f82def25d5ce9842177ead"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 11,
+            "val_pearson": 0.3896643369207586,
+            "val_predictions_sha256": "862fadd6f8269e55c468f0a943c318afa58103387ffb4ea2df7ff809db00b1a1",
+            "fit_sha256": "f53233a0a408807880861d4e88b48b855e85b02f857eda80e3f04d45aa9bbcec",
+            "test": {
+              "pearson": 0.09474179641267563,
+              "rmse": 0.7593836307350065,
+              "mae": 0.631530740581212,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.09474179641267563,
+                  "rmse": 0.7593836307350065,
+                  "mae": 0.631530740581212,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "19745dcb9c0b01a3d71758840f6f6f674579f81b1ca3afefc89f5628e738cddd"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 16,
+            "val_pearson": 0.4148945233070466,
+            "val_predictions_sha256": "904257d1e8452f3ff6917b1b57931aa2626527115ddbbee82d06f9f18836fab4",
+            "fit_sha256": "ed43f06d8db53e0d957c10dc62142060964a5cc0528e21bb52784ca9c6d8fe89",
+            "test": {
+              "pearson": 0.07772235466880441,
+              "rmse": 0.7552969827497725,
+              "mae": 0.611148981199809,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.07772235466880441,
+                  "rmse": 0.7552969827497725,
+                  "mae": 0.611148981199809,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "319634a42e7ccfc3a7752b343618b498704433bb3a0b966d7b866ae6900f80df"
+            }
+          }
+        ],
+        "mean": 0.19619805421093642,
+        "sd": 0.1906566671900055
+      }
+    },
+    "ka_gcn": {
+      "adme_hlm": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 45,
+            "val_pearson": 0.45081678287512755,
+            "val_predictions_sha256": "a95db6495df00a04f43c6c7f6a7f8812b5f79bd2147a48a7f9079d7f855ba2c6",
+            "fit_sha256": "b6d9b19b41c6c77860400f35d0e5a9337f771c1314c9a2b545587d3fe4eef59c",
+            "test": {
+              "pearson": 0.4318685701227671,
+              "rmse": 0.5692776931446693,
+              "mae": 0.4567976444915163,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.4318685701227671,
+                  "rmse": 0.5692776931446693,
+                  "mae": 0.4567976444915163,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "83f403313c79fd5ec6468208821c25720f8671def71285c01c800c1e674cc67f"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 71,
+            "val_pearson": 0.4899804890018799,
+            "val_predictions_sha256": "eeb75e6fa9103b67b7c1b115898f1cfd027c3d40b47bfd56c421840119f67862",
+            "fit_sha256": "de5289a9d3200ebfa025c42045e405c41dc9ed0e2a0aa4b169ed4ab54d7cafc6",
+            "test": {
+              "pearson": 0.48360411496313904,
+              "rmse": 0.5498239495768716,
+              "mae": 0.4410149048820445,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.48360411496313904,
+                  "rmse": 0.5498239495768716,
+                  "mae": 0.4410149048820445,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "9c82cdd4b950cd01269f7596dc7088dee1418740b4e5a2f7543c1933b1ed8a2b"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 55,
+            "val_pearson": 0.5254975279180115,
+            "val_predictions_sha256": "8e6d952b75b606203cca17b3be0023a96158382b75adbd64c8d1b3e5ba4e618a",
+            "fit_sha256": "4db9832b319ec55c39b388d25aab93285cc0ff7cf3afa6f89644b6198c543815",
+            "test": {
+              "pearson": 0.4532627773636833,
+              "rmse": 0.5583709024056349,
+              "mae": 0.4472308630032728,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.4532627773636833,
+                  "rmse": 0.5583709024056349,
+                  "mae": 0.4472308630032728,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c2235ca4de5535df73dc551370a4fe8ece7c3b0e38a38a9beb024abd9ff8e8ff"
+            }
+          }
+        ],
+        "mean": 0.4562451541498631,
+        "sd": 0.025996395489636493
+      },
+      "adme_rlm": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 100,
+            "val_pearson": 0.61400283126319,
+            "val_predictions_sha256": "c6c1a90de6201897a4f4b342afaff18ef434daccdedd97daaee190538dbf019c",
+            "fit_sha256": "1d1a76b5771ecccb9af30f491cceaa762e8623a424abd3bf9265a79be17406a1",
+            "test": {
+              "pearson": 0.5082316668435154,
+              "rmse": 0.6698126055136616,
+              "mae": 0.528421073228902,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5082316668435154,
+                  "rmse": 0.6698126055136616,
+                  "mae": 0.528421073228902,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f1fc3335abf7618deb42950e4f1cb26e9c5e4b08cc62a5364c742b2568f7bdbc"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 40,
+            "val_pearson": 0.5655522143859667,
+            "val_predictions_sha256": "37e222e2d57e4b1e85f80a6b664d219e4fadfbe5abb799dd87d21f78518dc8b2",
+            "fit_sha256": "2f99c07306ce00ff09e546b6a7162090e51cb7d7b985b21ae141f0efdd976751",
+            "test": {
+              "pearson": 0.5067597356343587,
+              "rmse": 0.6598931755854905,
+              "mae": 0.5408476531992179,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5067597356343587,
+                  "rmse": 0.6598931755854905,
+                  "mae": 0.5408476531992179,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "40a54995dfe7bdd25b8d42259d656c7096d606be8958fb1e1335b4950347769b"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 87,
+            "val_pearson": 0.6724713596562679,
+            "val_predictions_sha256": "2f3b732570fe7227ce41eaec16808a292567178922c343693f7a44ff27e2d109",
+            "fit_sha256": "662b22b2863b9ffd06f5559ae02487e9a32325152c79b14d7c010a03f3b608f7",
+            "test": {
+              "pearson": 0.5262292740966841,
+              "rmse": 0.6528637078522234,
+              "mae": 0.5254436529838508,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.5262292740966841,
+                  "rmse": 0.6528637078522234,
+                  "mae": 0.5254436529838508,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c388295e440d73c7b24fc84376a8274505c36c8a215f257ad511bc5c0c5bbe3d"
+            }
+          }
+        ],
+        "mean": 0.5137402255248528,
+        "sd": 0.010840843880588553
+      },
+      "adme_mdr1_er": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 27,
+            "val_pearson": 0.4586189036948591,
+            "val_predictions_sha256": "05fe72a46ba2848440fca8a243d73609a885bc18e5406037566eab0ec7ed6438",
+            "fit_sha256": "3e531ba08d841f7a09d0b8f8ee851cf0d2e3ab9c7db08b59c764291936867bef",
+            "test": {
+              "pearson": 0.3413456987425898,
+              "rmse": 0.684895653686364,
+              "mae": 0.5551812712471522,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.3413456987425898,
+                  "rmse": 0.684895653686364,
+                  "mae": 0.5551812712471522,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "9fc0e86374c348fb3b6320c8bc07de34b436aefa949643456d530b8ee3bef84d"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 89,
+            "val_pearson": 0.5119569621698955,
+            "val_predictions_sha256": "a7aa8d3871615dff097853c9652f6f5118e6a8ba12e8c51ec9999f29c9bd617d",
+            "fit_sha256": "659b2eb95b7195195b9e32ce123935b76e0f8f13c0765bfca8bc5c597368b252",
+            "test": {
+              "pearson": 0.4707531479952143,
+              "rmse": 0.6351319118759292,
+              "mae": 0.5221120383400628,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.4707531479952143,
+                  "rmse": 0.6351319118759292,
+                  "mae": 0.5221120383400628,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "e66a6306270de3e35206096d78457058a40bb4e0dadd41b8c5cb43267f70a0b7"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 96,
+            "val_pearson": 0.5007017429128555,
+            "val_predictions_sha256": "c734076a35282566aea2e74a9ce0f0be7f382d325bc392c291495f6b269638a8",
+            "fit_sha256": "b32fdc4506c4fa248440f316ac28d7d2ea7c9ecb34210b366b6aa895d7381f80",
+            "test": {
+              "pearson": 0.5358928109013033,
+              "rmse": 0.6040418229037059,
+              "mae": 0.4839153359583324,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.5358928109013033,
+                  "rmse": 0.6040418229037059,
+                  "mae": 0.4839153359583324,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "58f0f9b964edc572b653233edcd9b1d5ee59191014ce19d2573ff31dd23fdc20"
+            }
+          }
+        ],
+        "mean": 0.4493305525463691,
+        "sd": 0.09902696809025013
+      },
+      "adme_sol": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 31,
+            "val_pearson": 0.47905430132249055,
+            "val_predictions_sha256": "97d0fade783e2d848aea9725e9ba519f00e350764c3e07726851b7bc421d402e",
+            "fit_sha256": "e9f4007e92ee0e287b905840ffa40b20cc32ebf07b035e8ed35dbc74ed57279f",
+            "test": {
+              "pearson": 0.46206427615580953,
+              "rmse": 0.6667176777436058,
+              "mae": 0.4836867940488551,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.46206427615580953,
+                  "rmse": 0.6667176777436058,
+                  "mae": 0.4836867940488551,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "6ac53ae27d9059a617c91640e47b8ef6df96b07c0fff3e2a8ef50c4040c7c7e3"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 12,
+            "val_pearson": 0.47296216697554183,
+            "val_predictions_sha256": "1972ab83324c367f106845172ddfc382408f3903af5a38caf180af1c22028490",
+            "fit_sha256": "a9d35ca579007503fb88be7d2c01106b473cf4434993439f7580b95176544311",
+            "test": {
+              "pearson": 0.41399324842003193,
+              "rmse": 0.6917794417113055,
+              "mae": 0.4822296173199646,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.41399324842003193,
+                  "rmse": 0.6917794417113055,
+                  "mae": 0.4822296173199646,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "144ecfc429a567d84f07dab9b2814bd6a93597932e0a7374c16301d926ad1537"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 90,
+            "val_pearson": 0.5827471481165838,
+            "val_predictions_sha256": "10ffcc8193aec0075e414661add1631743dd5bb70d0469e49c71a51c10607581",
+            "fit_sha256": "ae97c9ff5bf90f15bbf810997f327c9cce391e490285c20d2628972d10961b52",
+            "test": {
+              "pearson": 0.580749749234059,
+              "rmse": 0.6100412994189324,
+              "mae": 0.4406717016978125,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.580749749234059,
+                  "rmse": 0.6100412994189324,
+                  "mae": 0.4406717016978125,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a3a90902a8edc7d8d6e544607c7bcd4c58e39e1fe5b1a91b99f57597384bbbf6"
+            }
+          }
+        ],
+        "mean": 0.48560242460330016,
+        "sd": 0.08583394413160057
+      },
+      "adme_hppb": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 94,
+            "val_pearson": 0.5601188581500517,
+            "val_predictions_sha256": "4492a69b99a5860b6dc01399a68e67ec4873a06b41a2aa2c56d5dbb829f33014",
+            "fit_sha256": "4e883972a537a0c3305775b93902cf2b752738f3df31537d50e7739d8f4aee93",
+            "test": {
+              "pearson": 0.6282171555059618,
+              "rmse": 0.5902357501067488,
+              "mae": 0.4632359544987395,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6282171555059618,
+                  "rmse": 0.5902357501067488,
+                  "mae": 0.4632359544987395,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "9b802a4f9d2a8f2e3206c9d1d2bf63c61832caa80c94beadb84c89f9984fe091"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 31,
+            "val_pearson": 0.56435472353155,
+            "val_predictions_sha256": "8de35cdf49cf7998c2e5cf53d629139317309a8c22f6c08fecbd48f72694894e",
+            "fit_sha256": "052e478f193d29d4b60972e52c3e3b03d7982e7a2881673943d01b5239fdc17b",
+            "test": {
+              "pearson": 0.6159543846200771,
+              "rmse": 0.6207202858369031,
+              "mae": 0.5241935782918706,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6159543846200771,
+                  "rmse": 0.6207202858369031,
+                  "mae": 0.5241935782918706,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "8b920f644aa0be995f6b36ca73984bde1866520bfc0fd55a1720c752d3159b72"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 10,
+            "val_pearson": 0.5442423701294112,
+            "val_predictions_sha256": "528e4ba6cafc750416ba66816afc9a71f6decf57de7eaab0ff00998b9052730f",
+            "fit_sha256": "e2cf8ab144eeb563f6486c5ab54a750069d7bc008c91f3b0caf5a97f71d210e5",
+            "test": {
+              "pearson": 0.5253136394971063,
+              "rmse": 0.6405177166940573,
+              "mae": 0.5145323298741862,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.5253136394971063,
+                  "rmse": 0.6405177166940573,
+                  "mae": 0.5145323298741862,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "6c8c17fea20686cb78aedf99503a1b46fd102ad7d18eca53730812d184a3cefd"
+            }
+          }
+        ],
+        "mean": 0.5898283932077151,
+        "sd": 0.056206840973366465
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 49,
+            "val_pearson": 0.5713735181218826,
+            "val_predictions_sha256": "9d40e240f53b48d1e2c4c2376088dd9df972a16a857f2a1d799a851153b64307",
+            "fit_sha256": "690088b2911d2a7be5ac51b3ca5152714fb5b4cfa737844b648f9025c49b9286",
+            "test": {
+              "pearson": 0.26676294469848877,
+              "rmse": 0.7660686030740472,
+              "mae": 0.5741575161384935,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.26676294469848877,
+                  "rmse": 0.7660686030740472,
+                  "mae": 0.5741575161384935,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "74aa706ceaee319660e485ec187376552b29ddbb56b39eac4b316bb2cf3c4eb8"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 29,
+            "val_pearson": 0.5572298449821502,
+            "val_predictions_sha256": "ac73dc8532166b505bcab9ec9eb8f5ebd496e050dad2bf6b2b8c2fd66aee0a22",
+            "fit_sha256": "b4cfdc34fc96324ce8bf01d1a41826ad32ee443fb1877e74ffb2298dad349c5a",
+            "test": {
+              "pearson": 0.3407598023728801,
+              "rmse": 0.7197750327427891,
+              "mae": 0.5713462338484927,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.3407598023728801,
+                  "rmse": 0.7197750327427891,
+                  "mae": 0.5713462338484927,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ae1c59415e8b60a6c4b0a1c0f0aaae9038154cc10fb274601237be26717ec9ec"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 3,
+            "val_pearson": 0.5738720864833297,
+            "val_predictions_sha256": "4fcb54765942be2cef81c974a44614d70b6678b5c722175b8c6508483ba4296a",
+            "fit_sha256": "a30e54af35703bfa5682cd1b02abe32cd7d5eceb93bbc57906a45a770dddf2bf",
+            "test": {
+              "pearson": 0.22206668455405007,
+              "rmse": 0.7369733973573883,
+              "mae": 0.5925476372397442,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.22206668455405007,
+                  "rmse": 0.7369733973573883,
+                  "mae": 0.5925476372397442,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0693362eb4d2a89a5fd720a4eb70bbd2421ba1cbd94fcc97de066ce33ea047ff"
+            }
+          }
+        ],
+        "mean": 0.2765298105418063,
+        "sd": 0.05994629100861612
+      }
+    },
+    "ka_gat": {
+      "adme_hlm": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 76,
+            "val_pearson": 0.6068908803030697,
+            "val_predictions_sha256": "e7d447e1fd81a95ec869abc79c304b9fba8ad443077b4b69175cc47b9ef083a4",
+            "fit_sha256": "a20b5db82bc4c75ac179f50c6962d77e18c5da68b20312fa534beecce52202d5",
+            "test": {
+              "pearson": 0.5593578169499037,
+              "rmse": 0.5302470705835831,
+              "mae": 0.4082396715838108,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5593578169499037,
+                  "rmse": 0.5302470705835831,
+                  "mae": 0.4082396715838108,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a89416e0caa77b628be2fd8c91fd2addf729bd23f41ae5290fb575d4fe1f1a21"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 75,
+            "val_pearson": 0.604325841872599,
+            "val_predictions_sha256": "07f419716496009987ca7d6275109a14083b828598d84d40787afc9358018a92",
+            "fit_sha256": "0ad2b5a4b1882796f48952b686ccdbddc6e751d87cfb6b43bd90fecc0c5c0656",
+            "test": {
+              "pearson": 0.5373907788967043,
+              "rmse": 0.5314076712154604,
+              "mae": 0.4067048755573431,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5373907788967043,
+                  "rmse": 0.5314076712154604,
+                  "mae": 0.4067048755573431,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "4b9d0c03b3552410827bd1c2be48949354668df9882f0abe79270f06cc65faf0"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 73,
+            "val_pearson": 0.6074562964903704,
+            "val_predictions_sha256": "b852b5071d09f8edd737e3eaaebf484212a8495d2075abf6f589185cb166ad1f",
+            "fit_sha256": "988cfc5488780a40ae901bc76e04266416d76322247b98fda060dca9eaaa7321",
+            "test": {
+              "pearson": 0.5557932415487693,
+              "rmse": 0.5358091919604726,
+              "mae": 0.39917320790662597,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.5557932415487693,
+                  "rmse": 0.5358091919604726,
+                  "mae": 0.39917320790662597,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "623df1c30a43b5145461d5a86195fc6f3eab95f6bb50423bf4df9c0b3f2a873e"
+            }
+          }
+        ],
+        "mean": 0.5508472791317924,
+        "sd": 0.011789172930290267
+      },
+      "adme_rlm": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 82,
+            "val_pearson": 0.7103872458268119,
+            "val_predictions_sha256": "e36201b5741bfe43fcd4d1fa07c5a51a2e8eb09aec2ee8371c274e311bf15cdd",
+            "fit_sha256": "214704bde62b2b233adb43cdfcf713e8476f0e45e5a8602bbd17978f5b15ceed",
+            "test": {
+              "pearson": 0.6238954316125058,
+              "rmse": 0.5962767878648544,
+              "mae": 0.47169767720020317,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6238954316125058,
+                  "rmse": 0.5962767878648544,
+                  "mae": 0.47169767720020317,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "6d225cea87fb3f9bd9c971349adfe51b69fc61a8d5a54359adc6649078e13f73"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 71,
+            "val_pearson": 0.7047667808633165,
+            "val_predictions_sha256": "2b9725f81d0709229c672db6d33053186c2f24d506a3f1ee0344a73825f678ec",
+            "fit_sha256": "2b28ca31364fe47a349e6961f174df1047d32e5532862dea82d7b6f37d1798dd",
+            "test": {
+              "pearson": 0.648335861595987,
+              "rmse": 0.5828661219151383,
+              "mae": 0.4629053978560215,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.648335861595987,
+                  "rmse": 0.5828661219151383,
+                  "mae": 0.4629053978560215,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "afaeddf34065d8dd662909eea786878aac5f70779841ad613185d9dcde8c7f6a"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 98,
+            "val_pearson": 0.7073148746448995,
+            "val_predictions_sha256": "5da19640d855597a7fac0379ffb2c7557763bf24b6a344bb2fdb3e68054f14ac",
+            "fit_sha256": "77d65e79151803d5e8f22b11a629ca16749409c2587fada313bee90fb4e670d9",
+            "test": {
+              "pearson": 0.6392347247298898,
+              "rmse": 0.5924160015475973,
+              "mae": 0.47308743875070947,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6392347247298898,
+                  "rmse": 0.5924160015475973,
+                  "mae": 0.47308743875070947,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "4f976a6d1771cd87437798d1c3ac68358341faa20304376804de09d055b8d4e8"
+            }
+          }
+        ],
+        "mean": 0.6371553393127942,
+        "sd": 0.012352187548324541
+      },
+      "adme_mdr1_er": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 84,
+            "val_pearson": 0.6423856635238168,
+            "val_predictions_sha256": "45da799b9f5963e595ad94e8934e7ffdbf9d6aaede085da8276a19b167efb0c1",
+            "fit_sha256": "fc397c846fcd1d07b81f480aa72bf4fca261b08ec33813067a8108b3edcef9cb",
+            "test": {
+              "pearson": 0.6592151231069131,
+              "rmse": 0.5565706802335942,
+              "mae": 0.4192265005834102,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6592151231069131,
+                  "rmse": 0.5565706802335942,
+                  "mae": 0.4192265005834102,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "6227790a405ffb550b08a82a4eb58da5de0128b593fa55d79619a0ce02b6543f"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 58,
+            "val_pearson": 0.5938021850692737,
+            "val_predictions_sha256": "c58816c8372e513a68afacdb7f4442f78dccb76c79b9a590e30aff2c6565dc1f",
+            "fit_sha256": "827e4d871e17fbb004d0134435d27f6bdb98c7abd2d6297970fe33ccf9fe266a",
+            "test": {
+              "pearson": 0.568197994127645,
+              "rmse": 0.5866243393410273,
+              "mae": 0.46664073023646363,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.568197994127645,
+                  "rmse": 0.5866243393410273,
+                  "mae": 0.46664073023646363,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ca720b2e5f881a400ed173b4588200b68c49f431cbddbab55c8eda92e149eefd"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 88,
+            "val_pearson": 0.5765711719459213,
+            "val_predictions_sha256": "cc6df7b3920f3d530494512a62739db3f5f77a44c87a4dc8705c762b52376fd4",
+            "fit_sha256": "220acebcc2d9cbc8cf4522f81cf2dfb6d2c8f35ebc8d395308e8e797ccbfebde",
+            "test": {
+              "pearson": 0.6264282216968098,
+              "rmse": 0.557371635487242,
+              "mae": 0.4456978278399396,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.6264282216968098,
+                  "rmse": 0.557371635487242,
+                  "mae": 0.4456978278399396,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ba4362d8cdc4d3e43dd7e5cc84bc8366fb1407df722ae1752f0514a366f4715b"
+            }
+          }
+        ],
+        "mean": 0.6179471129771227,
+        "sd": 0.04609746571931633
+      },
+      "adme_sol": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 100,
+            "val_pearson": 0.5968147670429664,
+            "val_predictions_sha256": "4e20d0bfe59c00a01886acf25a2a6919d3307feef37250795ea2a3daa82a1dd7",
+            "fit_sha256": "3163684b44228aa373671225ff3b6126e81cc9e49973047820ea84cb0ba587df",
+            "test": {
+              "pearson": 0.5620047962916593,
+              "rmse": 0.6240137885147492,
+              "mae": 0.4710222172336649,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5620047962916593,
+                  "rmse": 0.6240137885147492,
+                  "mae": 0.4710222172336649,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a824a090a9bb94cfd225b1cab98237be0318a5fcb1e61d18cb1e11e33442b5e0"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 91,
+            "val_pearson": 0.6453875855207701,
+            "val_predictions_sha256": "b20392fb90936ee81318dc971f66cd7aa423e1c93af75381af1ba0b9501ff4ef",
+            "fit_sha256": "5b1128174937eccd20ae6aeb7b769311880de7b12cf1bd51641a2f65338db50a",
+            "test": {
+              "pearson": 0.550800117653752,
+              "rmse": 0.6397169270872484,
+              "mae": 0.4330522303614775,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.550800117653752,
+                  "rmse": 0.6397169270872484,
+                  "mae": 0.4330522303614775,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "5d8d367ef9200195ac17d8e49e80151f3f4c0d860dc841e8cb442d1a7651500e"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 98,
+            "val_pearson": 0.6129410250330266,
+            "val_predictions_sha256": "8346dae201fac6ac11b10c316983e623487fd5de618377923428e67acb3cb06a",
+            "fit_sha256": "c3c0c299ac8cabb9ab4dce4376271c367bb49249e0fecf5092cb8cfaa66912dd",
+            "test": {
+              "pearson": 0.5317860907253829,
+              "rmse": 0.6378284726280811,
+              "mae": 0.4525909406617617,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.5317860907253829,
+                  "rmse": 0.6378284726280811,
+                  "mae": 0.4525909406617617,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "cab7f199698bd685d62ee529cda7fbfe5a0ba5a4a0b4686e371ff5869c3960dc"
+            }
+          }
+        ],
+        "mean": 0.5481970015569314,
+        "sd": 0.015276606350412787
+      },
+      "adme_hppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 83,
+            "val_pearson": 0.6511093740933664,
+            "val_predictions_sha256": "0f93877a38a6456ee7c41c6c564a077b6891b6f08d5c3d1b3fe0aa08c41bc965",
+            "fit_sha256": "8b1f68105c888217afcd3ebd79948d508dbd3abc52156db88b2b6ed4318dbf66",
+            "test": {
+              "pearson": 0.6962419243150362,
+              "rmse": 0.554034885994736,
+              "mae": 0.4407149947891937,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.6962419243150362,
+                  "rmse": 0.554034885994736,
+                  "mae": 0.4407149947891937,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "09651743427107f0a31efd83fa2095fd65b2a38ddf39bdac91999c0058ff4e87"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 96,
+            "val_pearson": 0.6756189914523101,
+            "val_predictions_sha256": "449247e174f1dc982ec991aebf8e33aca776f1fe3194578fc880e017b736a96f",
+            "fit_sha256": "9349a672cc1aa0fbd6d680132e9cb359419e5843d13754df6ba94ef972b3d2f1",
+            "test": {
+              "pearson": 0.7071007494192975,
+              "rmse": 0.5306107050483599,
+              "mae": 0.41435284246673915,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7071007494192975,
+                  "rmse": 0.5306107050483599,
+                  "mae": 0.41435284246673915,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "43e572950f5beb18661e851ec9462a369b4cee5a874213f29dd2c768da8fb36f"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 99,
+            "val_pearson": 0.6566655603910047,
+            "val_predictions_sha256": "686c1caa5bf9517c1d40ac7a3640733e9d4a7a2840122f59a10eb2a2af0029bf",
+            "fit_sha256": "c9acf8804f3406a481a5a8ae68f698a8a58e1eaee22c1cb6181f98d6637ab07c",
+            "test": {
+              "pearson": 0.7068284747802619,
+              "rmse": 0.5464114650249574,
+              "mae": 0.436888332204784,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7068284747802619,
+                  "rmse": 0.5464114650249574,
+                  "mae": 0.436888332204784,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c474e21e02d031151d4257fca3fa25eb96501bfc8d5986f47f66ab46a1d0fdce"
+            }
+          }
+        ],
+        "mean": 0.7033903828381985,
+        "sd": 0.006192243358654007
+      },
+      "adme_rppb": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 94,
+            "val_pearson": 0.6119023396808603,
+            "val_predictions_sha256": "88e5945c344c199a3e5dfd297aa4eda40acd0f39b880f4b74f0d41e2bfdead7b",
+            "fit_sha256": "b7a2a307b63e92790bcf1aca51cb11b13bc468a94c4fa9d18000e1b045ed4da9",
+            "test": {
+              "pearson": 0.6012087350807931,
+              "rmse": 0.6153937313324993,
+              "mae": 0.4918277096365083,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6012087350807931,
+                  "rmse": 0.6153937313324993,
+                  "mae": 0.4918277096365083,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "3c55fd8c783a057321b49b30196008e9e64e69677b8b4b738407f5f425222d2f"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 66,
+            "val_pearson": 0.5845270766736824,
+            "val_predictions_sha256": "cbcf56f4a8e5261161af00394a2aefd5cc204aea8a0aec427379fc846c8bed58",
+            "fit_sha256": "e9df937e172eaf7494f848fe733c41f9a906a4dcb27ecd7953f02a560378c678",
+            "test": {
+              "pearson": 0.528108510264371,
+              "rmse": 0.650021645713514,
+              "mae": 0.5304709705589374,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.528108510264371,
+                  "rmse": 0.650021645713514,
+                  "mae": 0.5304709705589374,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0b2a31cd85aa76caf2ca3ce3e982534f475b74327d497160353d70268948b031"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 67,
+            "val_pearson": 0.5507293450464135,
+            "val_predictions_sha256": "40f78fa8f398cca287b633fea7b450a1af62d1fcfbebf136be1c77667026251e",
+            "fit_sha256": "1f1651b8f956a3fa3fdca1a5280f110fddcb982a7f48bc5310eb0083c6849efe",
+            "test": {
+              "pearson": 0.5747183176458012,
+              "rmse": 0.6571001830383649,
+              "mae": 0.5416576682809765,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.5747183176458012,
+                  "rmse": 0.6571001830383649,
+                  "mae": 0.5416576682809765,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "e8888dcf1ba4915cd2716ab19da51fc9779723d70d587495687aa31127f8ca65"
+            }
+          }
+        ],
+        "mean": 0.5680118543303218,
+        "sd": 0.037008690934755666
+      }
+    },
+    "umsg": {
+      "adme_hlm": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 97,
+            "val_pearson": 0.6729866459096034,
+            "val_predictions_sha256": "4c1ea9cc3516039aeac69b8561b508ccb3de5523b19dab44131d5292fb3fcc26",
+            "fit_sha256": "f9a2e56ae1a2c1d6f0b74a7f66b4686d321737cf49e65d6ad9d059bfa7937075",
+            "test": {
+              "pearson": 0.6583243423064293,
+              "rmse": 0.4881112521338272,
+              "mae": 0.36733248762266535,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6583243423064293,
+                  "rmse": 0.4881112521338272,
+                  "mae": 0.36733248762266535,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "0860ede30620320c2b9b3edca33526ba492d37056954c45b6a63b838de7dd4a0"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 81,
+            "val_pearson": 0.6676148094253813,
+            "val_predictions_sha256": "d417baaa215a564c194e3e97fe2909a31a6f082a590053ad32a7267d958a575a",
+            "fit_sha256": "1e85df2e5d1e3ef2859a9781d9d55935f6df51786a0029fd54a7281915bc4ffc",
+            "test": {
+              "pearson": 0.6451177419470762,
+              "rmse": 0.4790031405279527,
+              "mae": 0.3666394421935776,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6451177419470762,
+                  "rmse": 0.4790031405279527,
+                  "mae": 0.3666394421935776,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "40c148a3d9eedd2e1da84370cd241efb1a479f224494702d497d1b1231c9272d"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 98,
+            "val_pearson": 0.653718814340126,
+            "val_predictions_sha256": "e5e60a30e2c064ce3c2de109fc4a542710e4101babe420bb5ca124925fdc7d87",
+            "fit_sha256": "1fe45848a9b31fdb3d47287778ec749cf78080b0eb206284ebc16581bb14d3e6",
+            "test": {
+              "pearson": 0.6490380964277265,
+              "rmse": 0.5348224497111527,
+              "mae": 0.3955532726368333,
+              "molecules": 618,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 618,
+                  "pearson": 0.6490380964277265,
+                  "rmse": 0.5348224497111527,
+                  "mae": 0.3955532726368333,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "9dd0606789f4256ba863187cc1854037ac587793a421467ff84de81968acf74b"
+            }
+          }
+        ],
+        "mean": 0.650826726893744,
+        "sd": 0.0067825491130467565
+      },
+      "adme_rlm": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 90,
+            "val_pearson": 0.7402255049632811,
+            "val_predictions_sha256": "a1a49b3234b46e2f6c240b1051e49273d74eaed7aad194ff49ad778fbd547c43",
+            "fit_sha256": "c6b6a662f7badbd56b0d256a99be35d60ac575d2a9e3de1e59bbc6c5050ca8c3",
+            "test": {
+              "pearson": 0.6909702363292866,
+              "rmse": 0.6621170426301812,
+              "mae": 0.5280572880749242,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6909702363292866,
+                  "rmse": 0.6621170426301812,
+                  "mae": 0.5280572880749242,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "642106cf66fbfbdd5c02e43844b240203f6f5f5b67aedc9218f36598d8b298ed"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 63,
+            "val_pearson": 0.7305065087071599,
+            "val_predictions_sha256": "29199ec09eb1925ed4218a105fea9a460d3b1fab2dcf3b2723d282df9eed60c7",
+            "fit_sha256": "af20f61bcd2be7a8dccc54704f4dfd425f76bc72c28c13575f1d2e887eea3260",
+            "test": {
+              "pearson": 0.6882690162359165,
+              "rmse": 0.5530588796962167,
+              "mae": 0.4317076459763273,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.6882690162359165,
+                  "rmse": 0.5530588796962167,
+                  "mae": 0.4317076459763273,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "7ce1300832423122f45d39d68fb1646d51341f6b81b15cba95836ac7686c94bb"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 97,
+            "val_pearson": 0.7303771196522929,
+            "val_predictions_sha256": "e9a0451ff77d75ec9bd781f0fa4915223477297782526a2985538ac8d0be10f3",
+            "fit_sha256": "34fa99b4520024681be5045dfaa225ab745bc723944e8f2979835ca25e7d4a3b",
+            "test": {
+              "pearson": 0.7023531093537551,
+              "rmse": 0.5685215505334517,
+              "mae": 0.4471624478564473,
+              "molecules": 611,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 611,
+                  "pearson": 0.7023531093537551,
+                  "rmse": 0.5685215505334517,
+                  "mae": 0.4471624478564473,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "f9035459f3b59496fcd4fda0d62157f2d43f355188ddf80c302e14ed37d9f336"
+            }
+          }
+        ],
+        "mean": 0.6938641206396526,
+        "sd": 0.007474713676076446
+      },
+      "adme_mdr1_er": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 62,
+            "val_pearson": 0.7543661215949641,
+            "val_predictions_sha256": "8d7220ed7962073d8b427046d0bac704310b3c9cfeb0cf4362135fdbac396030",
+            "fit_sha256": "cf1cdd035a4abf5a811c33b7f5a99efcb8b7d7042738d8df7a3addd00ac5e8de",
+            "test": {
+              "pearson": 0.7619704939247703,
+              "rmse": 0.46599802083982506,
+              "mae": 0.3495207424858164,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.7619704939247703,
+                  "rmse": 0.46599802083982506,
+                  "mae": 0.3495207424858164,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "2cd608d60fd788a474607e4c06bfeb461ae51f15bf088b2a61bd568f2d655dfd"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 91,
+            "val_pearson": 0.7544551853861272,
+            "val_predictions_sha256": "10aeec10edbffe4b208d96f1216aa08921c0420c9cef467d7457bb89b81c4b8d",
+            "fit_sha256": "d42f82c448c92dd824f5c7dda89e373b1d870773e71d381fdb503c802a1b9f5d",
+            "test": {
+              "pearson": 0.7678979318823553,
+              "rmse": 0.46532873152359217,
+              "mae": 0.3476228161535869,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.7678979318823553,
+                  "rmse": 0.46532873152359217,
+                  "mae": 0.3476228161535869,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "adc5938aafa19f59d40bfdb2e5699340dfc2a96a8a3cab28ae23221274bc9056"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 85,
+            "val_pearson": 0.7592910158608375,
+            "val_predictions_sha256": "bc94c31bfa337629baf24d139501f5dd440d2607f88ccd62e153799fa9b088ef",
+            "fit_sha256": "7e9c28688f57ce90d564158fcdb768ce7c4f53a3bea59ae6aa5043d7685aa338",
+            "test": {
+              "pearson": 0.7665409019509615,
+              "rmse": 0.46504582788591986,
+              "mae": 0.348058308644923,
+              "molecules": 529,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 529,
+                  "pearson": 0.7665409019509615,
+                  "rmse": 0.46504582788591986,
+                  "mae": 0.348058308644923,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "d8d0ef50989bd7242e67c7c9f72826c0d63fbdc8f2574c9b5030791e68aa435f"
+            }
+          }
+        ],
+        "mean": 0.7654697759193624,
+        "sd": 0.003105497289796232
+      },
+      "adme_sol": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 96,
+            "val_pearson": 0.617102807418993,
+            "val_predictions_sha256": "7d9d1a9d94599c4c0a2f1a99f1e25bfe39e3f31f357bd320e2a274689379e82a",
+            "fit_sha256": "7738bccf845dddc2669cad8586006c7022d9a64da634b0cab418f41364333392",
+            "test": {
+              "pearson": 0.6333497308038198,
+              "rmse": 0.5789712185653201,
+              "mae": 0.3940704202088789,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6333497308038198,
+                  "rmse": 0.5789712185653201,
+                  "mae": 0.3940704202088789,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "c333fa0d0f218d80cb3f785627453599b74622da9b551d05683c3af74a860459"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 100,
+            "val_pearson": 0.6241814953806055,
+            "val_predictions_sha256": "ac71f17515376627394fd5014a08a1fed54ee9378423b05f3af5b02195d03a07",
+            "fit_sha256": "74097d75294416c629091eacc9a53d68e269967e10485d16ca52ab70dbdd7fac",
+            "test": {
+              "pearson": 0.6353716926249453,
+              "rmse": 0.5807780996336392,
+              "mae": 0.38945900643307557,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6353716926249453,
+                  "rmse": 0.5807780996336392,
+                  "mae": 0.38945900643307557,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "d4c4c3508fa56396b32b7703073481590b106d981510a473cebdbfc5c1fe17a3"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 96,
+            "val_pearson": 0.6475999330081399,
+            "val_predictions_sha256": "df4538e3486c85a74041aaf7861534456d4e951836c5d9b64f6652ecc5744c7b",
+            "fit_sha256": "d021a17ca9111af6d7adf5e196ce6c6b496dee120c63018e4e2ccb9e5439bcd6",
+            "test": {
+              "pearson": 0.6203277641002668,
+              "rmse": 0.6239027773534196,
+              "mae": 0.46682961935936257,
+              "molecules": 435,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 435,
+                  "pearson": 0.6203277641002668,
+                  "rmse": 0.6239027773534196,
+                  "mae": 0.46682961935936257,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ca54e7da08b1a51b8e0f2c8f0572537f87a2a896def2cb125a253ac704d4a9f7"
+            }
+          }
+        ],
+        "mean": 0.6296830625096773,
+        "sd": 0.008164758946127035
+      },
+      "adme_hppb": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 72,
+            "val_pearson": 0.757590484117626,
+            "val_predictions_sha256": "17bb7dc7c5918eb556ffac7d2a816fab3e4fe06b6d1ff1eadc050ac0696ae908",
+            "fit_sha256": "eccfb1d79818ae2288872e1e5f16097653f2690ac82d1bfb95d3df8fed7008a6",
+            "test": {
+              "pearson": 0.7459923377066067,
+              "rmse": 0.5047917901475393,
+              "mae": 0.3906436153752314,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7459923377066067,
+                  "rmse": 0.5047917901475393,
+                  "mae": 0.3906436153752314,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "ea67c8230088c3d4f161be6c103084e72317dc5be8fbb8e2f2556aefae8e1c40"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 83,
+            "val_pearson": 0.7702722257337186,
+            "val_predictions_sha256": "30cac329282262c19191708e615b679162c8da618575f9755d647ee0a05a8a22",
+            "fit_sha256": "7fdac32d7494745d11e48776a20b8b1f4932a84f0429af8b310de5117c672319",
+            "test": {
+              "pearson": 0.7470457074610917,
+              "rmse": 0.5406402620359861,
+              "mae": 0.4371202948792734,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7470457074610917,
+                  "rmse": 0.5406402620359861,
+                  "mae": 0.4371202948792734,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a8d528ba5e831afaf4d1f13baa18e086f86f17fd8f016eebbe6a5d2316f27fc8"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 65,
+            "val_pearson": 0.7434033457954372,
+            "val_predictions_sha256": "7d882b97e39f557b1e2a7ec7145536da429c894c5beb519bedc1b90a19313ff2",
+            "fit_sha256": "093acb7bb77f45e2872c52e0ee0c578cc5072d6f152916b01bb7a5f96ea24163",
+            "test": {
+              "pearson": 0.7373352050754984,
+              "rmse": 0.5301697436436739,
+              "mae": 0.42620672978276364,
+              "molecules": 362,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 362,
+                  "pearson": 0.7373352050754984,
+                  "rmse": 0.5301697436436739,
+                  "mae": 0.42620672978276364,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "cba7f18b18800ac75d622d04c69b5fcc053e5c2298bdfcf3ddb861f5cc6fdcfa"
+            }
+          }
+        ],
+        "mean": 0.7434577500810656,
+        "sd": 0.005328373576318804
+      },
+      "adme_rppb": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 85,
+            "val_pearson": 0.7176500532969884,
+            "val_predictions_sha256": "99b383f75eb79371c73a2b60ca1c9c81d03096d89c594aa92fec4cbbc37f845a",
+            "fit_sha256": "ed64d707ab8f399f2060d102bdfdae3a24bc2899b7f71a360d88827e9c621957",
+            "test": {
+              "pearson": 0.6818952974147267,
+              "rmse": 0.6391893138123381,
+              "mae": 0.546981016795027,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6818952974147267,
+                  "rmse": 0.6391893138123381,
+                  "mae": 0.546981016795027,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "d1c98d92eda353ed5ad067c6c16afa7ce513e61cfd5ed6ab8ee73eec0392efda"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 58,
+            "val_pearson": 0.7200035658240632,
+            "val_predictions_sha256": "883e71c0f3a5f1e3562aeaf86c63dc7b3af85becbda1b904bedc12d56435f1b5",
+            "fit_sha256": "59e2ccf16e537bf7b9211746fa141827491cb33ce392570c3f6e38a48bcc1d44",
+            "test": {
+              "pearson": 0.6519649928262923,
+              "rmse": 0.6907033743828466,
+              "mae": 0.6020799543779455,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6519649928262923,
+                  "rmse": 0.6907033743828466,
+                  "mae": 0.6020799543779455,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "89aafbb2c108c1b283e1db8c96509f9417b347afe18c96a68b93c94987d03f58"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 79,
+            "val_pearson": 0.7101857047572715,
+            "val_predictions_sha256": "d400e55784bce8a87afc99aeaa54379593f048e21ed1c490cafa014f36162fc6",
+            "fit_sha256": "ef1a44018185a6eef3ac3110d3a54904fd69c6611a5d8dad0f43ea9946c07823",
+            "test": {
+              "pearson": 0.6294014853531892,
+              "rmse": 0.6078581782996908,
+              "mae": 0.44837803118301794,
+              "molecules": 177,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "activity",
+                  "observed": 177,
+                  "pearson": 0.6294014853531892,
+                  "rmse": 0.6078581782996908,
+                  "mae": 0.44837803118301794,
+                  "constant_prediction": false
+                }
+              ],
+              "prediction_sha256": "a47e826e91f736fc286a82be0e3bff8db94d1d5cbfff7e74384d7b3c51d34828"
+            }
+          }
+        ],
+        "mean": 0.654420591864736,
+        "sd": 0.026332917634895845
+      }
+    }
+  }
+}

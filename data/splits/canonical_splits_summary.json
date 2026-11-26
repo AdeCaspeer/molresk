@@ -1,0 +1,67 @@
+{
+  "adme_hlm": {
+    "train": 2223,
+    "val": 246,
+    "test": 618
+  },
+  "adme_rlm": {
+    "train": 2198,
+    "val": 244,
+    "test": 611
+  },
+  "adme_mdr1_er": {
+    "train": 1902,
+    "val": 211,
+    "test": 529
+  },
+  "adme_sol": {
+    "train": 1565,
+    "val": 173,
+    "test": 435
+  },
+  "adme_hppb": {
+    "train": 1302,
+    "val": 144,
+    "test": 362
+  },
+  "adme_rppb": {
+    "train": 638,
+    "val": 70,
+    "test": 177
+  },
+  "bace": {
+    "train": 1209,
+    "val": 151,
+    "test": 152
+  },
+  "bbbp": {
+    "train": 1572,
+    "val": 197,
+    "test": 197
+  },
+  "clintox": {
+    "train": 1157,
+    "val": 145,
+    "test": 145
+  },
+  "sider": {
+    "train": 1026,
+    "val": 128,
+    "test": 129
+  },
+  "tox21": {
+    "train": 6193,
+    "val": 774,
+    "test": 775
+  },
+  "hiv": {
+    "train": 32241,
+    "val": 4030,
+    "test": 4031
+  },
+  "muv": {
+    "train": 74468,
+    "val": 9309,
+    "test": 9309
+  }
+}

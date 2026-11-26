@@ -1,0 +1,2975 @@
+{
+  "protocol_sha256": "a89c955162486ace57fe65306423b177124dd46d6e2d73b7e90f2fcebdb52828",
+  "models": {
+    "ka_gat": {
+      "bbbp": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 26,
+            "val_auc": 0.9405815423514539,
+            "val_predictions_sha256": "1f7d04d8ddce4185e7e1520c67a1d1057990b906956d26b91d2574ee4bb1332f",
+            "fit_sha256": "a695e271cad6d424f6599d36c07e725ca21c3f1190af3178be5f8fcf7608c725",
+            "test": {
+              "auc": 0.6430934656741107,
+              "molecules": 197,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 104,
+                  "negative": 93,
+                  "auc": 0.6430934656741107
+                }
+              ],
+              "prediction_sha256": "5512fca43e2e3b541ace61e9ea8ef513fd9201bc9479d6389b6c4749ded269a4"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 17,
+            "val_auc": 0.930889169827223,
+            "val_predictions_sha256": "64b96462208a9d385fa7b5fd01e77757cf9a3b07db3fde0772c5ca7f5a8ef5b7",
+            "fit_sha256": "5c9c393d1cae1be3be60d7a6571704c2f0b662967d9575cd713d5d1b20adc931",
+            "test": {
+              "auc": 0.6265508684863523,
+              "molecules": 197,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 104,
+                  "negative": 93,
+                  "auc": 0.6265508684863523
+                }
+              ],
+              "prediction_sha256": "2e663e3a60ccc164e58802eab92733d51efee11542c2ba2c7fa1b7c45351a096"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 6,
+            "val_auc": 0.9233038348082596,
+            "val_predictions_sha256": "effd6170cb1cc5779ff588aa9125948a22d5daedaf543f820ef206e65e4bd4fa",
+            "fit_sha256": "7a87f53745b0624fc7555ba36042f5631f8561161e8338ab278b4fbff65bb243",
+            "test": {
+              "auc": 0.6121794871794871,
+              "molecules": 197,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 104,
+                  "negative": 93,
+                  "auc": 0.6121794871794871
+                }
+              ],
+              "prediction_sha256": "e83cc4c844aeb996e1ce844a2184e06db4cc849bbcb95503d5914c2617348827"
+            }
+          }
+        ],
+        "mean": 0.6272746071133167,
+        "sd": 0.015469691813078673
+      },
+      "tox21": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 48,
+            "val_auc": 0.7622920295095983,
+            "val_predictions_sha256": "8767a85a7289ecf106bc31144f02c421bdbaad8bb5bbf6be557cb30e702907d9",
+            "fit_sha256": "2fbcce023d90dce438b07fde66ef4a82373f2b8767612a3b313b7423d46e39c0",
+            "test": {
+              "auc": 0.7261362813818191,
+              "molecules": 775,
+              "eligible": 12,
+              "endpoints": [
+                {
+                  "endpoint": "NR-AR",
+                  "positive": 31,
+                  "negative": 669,
+                  "auc": 0.8068373595641062
+                },
+                {
+                  "endpoint": "NR-AR-LBD",
+                  "positive": 22,
+                  "negative": 588,
+                  "auc": 0.8151669758812616
+                },
+                {
+                  "endpoint": "NR-AhR",
+                  "positive": 87,
+                  "negative": 525,
+                  "auc": 0.840503557744937
+                },
+                {
+                  "endpoint": "NR-Aromatase",
+                  "positive": 43,
+                  "negative": 461,
+                  "auc": 0.7282954144175958
+                },
+                {
+                  "endpoint": "NR-ER",
+                  "positive": 75,
+                  "negative": 466,
+                  "auc": 0.6368526466380544
+                },
+                {
+                  "endpoint": "NR-ER-LBD",
+                  "positive": 23,
+                  "negative": 617,
+                  "auc": 0.6990345993939822
+                },
+                {
+                  "endpoint": "NR-PPAR-gamma",
+                  "positive": 22,
+                  "negative": 539,
+                  "auc": 0.5591162084668578
+                },
+                {
+                  "endpoint": "SR-ARE",
+                  "positive": 116,
+                  "negative": 351,
+                  "auc": 0.6847185381668142
+                },
+                {
+                  "endpoint": "SR-ATAD5",
+                  "positive": 35,
+                  "negative": 625,
+                  "auc": 0.7009828571428571
+                },
+                {
+                  "endpoint": "SR-HSE",
+                  "positive": 46,
+                  "negative": 516,
+                  "auc": 0.7275867880013481
+                },
+                {
+                  "endpoint": "SR-MMP",
+                  "positive": 95,
+                  "negative": 412,
+                  "auc": 0.8062340316811446
+                },
+                {
+                  "endpoint": "SR-p53",
+                  "positive": 68,
+                  "negative": 546,
+                  "auc": 0.7083063994828701
+                }
+              ],
+              "prediction_sha256": "7287584aad3d073b0af5547f683fc9f32f1db177743b93fd38d94931c635a8df"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 47,
+            "val_auc": 0.7542333660912522,
+            "val_predictions_sha256": "a191d323686fb95b05a6c89ff2bfcb09473c9b86df181d1c95de2e9a2156faf7",
+            "fit_sha256": "1219fa0b7f0f6ca1f5ea3c110a75da3fa5d2aa133cc4181f54a4152060f84a44",
+            "test": {
+              "auc": 0.7231732764676689,
+              "molecules": 775,
+              "eligible": 12,
+              "endpoints": [
+                {
+                  "endpoint": "NR-AR",
+                  "positive": 31,
+                  "negative": 669,
+                  "auc": 0.80172621630744
+                },
+                {
+                  "endpoint": "NR-AR-LBD",
+                  "positive": 22,
+                  "negative": 588,
+                  "auc": 0.8178726035868893
+                },
+                {
+                  "endpoint": "NR-AhR",
+                  "positive": 87,
+                  "negative": 525,
+                  "auc": 0.8392775041050904
+                },
+                {
+                  "endpoint": "NR-Aromatase",
+                  "positive": 43,
+                  "negative": 461,
+                  "auc": 0.6873328961307573
+                },
+                {
+                  "endpoint": "NR-ER",
+                  "positive": 75,
+                  "negative": 466,
+                  "auc": 0.6638912732474964
+                },
+                {
+                  "endpoint": "NR-ER-LBD",
+                  "positive": 23,
+                  "negative": 617,
+                  "auc": 0.6678176308928194
+                },
+                {
+                  "endpoint": "NR-PPAR-gamma",
+                  "positive": 22,
+                  "negative": 539,
+                  "auc": 0.6190757294653398
+                },
+                {
+                  "endpoint": "SR-ARE",
+                  "positive": 116,
+                  "negative": 351,
+                  "auc": 0.7005354160526573
+                },
+                {
+                  "endpoint": "SR-ATAD5",
+                  "positive": 35,
+                  "negative": 625,
+                  "auc": 0.6829257142857142
+                },
+                {
+                  "endpoint": "SR-HSE",
+                  "positive": 46,
+                  "negative": 516,
+                  "auc": 0.7215200539265252
+                },
+                {
+                  "endpoint": "SR-MMP",
+                  "positive": 95,
+                  "negative": 412,
+                  "auc": 0.7809146653040367
+                },
+                {
+                  "endpoint": "SR-p53",
+                  "positive": 68,
+                  "negative": 546,
+                  "auc": 0.6951896143072613
+                }
+              ],
+              "prediction_sha256": "4b3090101e9d6d74268aeb4c5387ace4876d600cdefd4cbf3f589efa268067bc"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 49,
+            "val_auc": 0.7466994415862437,
+            "val_predictions_sha256": "cd8b19f9110ef0c7be0e461294f4b2ed974633e8406728271abf4c1122968ecc",
+            "fit_sha256": "76e3edf537b7fdd227d919e2d9a7eba3f5e3ea1d17d6ed0de3113830acc74bb9",
+            "test": {
+              "auc": 0.7332019287583814,
+              "molecules": 775,
+              "eligible": 12,
+              "endpoints": [
+                {
+                  "endpoint": "NR-AR",
+                  "positive": 31,
+                  "negative": 669,
+                  "auc": 0.7621389652345822
+                },
+                {
+                  "endpoint": "NR-AR-LBD",
+                  "positive": 22,
+                  "negative": 588,
+                  "auc": 0.7986239950525665
+                },
+                {
+                  "endpoint": "NR-AhR",
+                  "positive": 87,
+                  "negative": 525,
+                  "auc": 0.8413574165298303
+                },
+                {
+                  "endpoint": "NR-Aromatase",
+                  "positive": 43,
+                  "negative": 461,
+                  "auc": 0.7232003228572871
+                },
+                {
+                  "endpoint": "NR-ER",
+                  "positive": 75,
+                  "negative": 466,
+                  "auc": 0.6913590844062948
+                },
+                {
+                  "endpoint": "NR-ER-LBD",
+                  "positive": 23,
+                  "negative": 617,
+                  "auc": 0.7385666972024522
+                },
+                {
+                  "endpoint": "NR-PPAR-gamma",
+                  "positive": 22,
+                  "negative": 539,
+                  "auc": 0.693034238488784
+                },
+                {
+                  "endpoint": "SR-ARE",
+                  "positive": 116,
+                  "negative": 351,
+                  "auc": 0.686953531781118
+                },
+                {
+                  "endpoint": "SR-ATAD5",
+                  "positive": 35,
+                  "negative": 625,
+                  "auc": 0.7341257142857144
+                },
+                {
+                  "endpoint": "SR-HSE",
+                  "positive": 46,
+                  "negative": 516,
+                  "auc": 0.6415992585102797
+                },
+                {
+                  "endpoint": "SR-MMP",
+                  "positive": 95,
+                  "negative": 412,
+                  "auc": 0.787991824220746
+                },
+                {
+                  "endpoint": "SR-p53",
+                  "positive": 68,
+                  "negative": 546,
+                  "auc": 0.69947209653092
+                }
+              ],
+              "prediction_sha256": "21d95a037bc7884f20418016428dcf22c042727e0b8177fcc647c0078e82515f"
+            }
+          }
+        ],
+        "mean": 0.7275038288692898,
+        "sd": 0.005152291363060596
+      },
+      "clintox": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 21,
+            "val_auc": 0.7019167523124358,
+            "val_predictions_sha256": "c392cf83765016666e2a50f4178d3dc3ade5fca2b9b12909d99e05b74b1ae63d",
+            "fit_sha256": "c25e1fa3e9078dd161ad2190beb02f4eb6bd4652979ccd99b473e542340f54de",
+            "test": {
+              "auc": 0.5967153284671532,
+              "molecules": 145,
+              "eligible": 2,
+              "endpoints": [
+                {
+                  "endpoint": "FDA_APPROVED",
+                  "positive": 137,
+                  "negative": 8,
+                  "auc": 0.5684306569343065
+                },
+                {
+                  "endpoint": "CT_TOX",
+                  "positive": 9,
+                  "negative": 136,
+                  "auc": 0.625
+                }
+              ],
+              "prediction_sha256": "9587229de243b5060a30ed1896eac5ef25f06519ed310527effe704e074e6ff4"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 10,
+            "val_auc": 0.6571085988352175,
+            "val_predictions_sha256": "0b7cd697ad1fdf52b9707f81d037b7fb5d44e8bbdddc974d496ecc6687f63667",
+            "fit_sha256": "0049b075521d21c78a677d6b154edd6ced9cf19d45592239fb6e228a7bd6587e",
+            "test": {
+              "auc": 0.5730642622012309,
+              "molecules": 145,
+              "eligible": 2,
+              "endpoints": [
+                {
+                  "endpoint": "FDA_APPROVED",
+                  "positive": 137,
+                  "negative": 8,
+                  "auc": 0.5848540145985401
+                },
+                {
+                  "endpoint": "CT_TOX",
+                  "positive": 9,
+                  "negative": 136,
+                  "auc": 0.5612745098039216
+                }
+              ],
+              "prediction_sha256": "1c5bc5cff9bb3a347322c089f57fcbcaa548ae6edd09cc1ecf7e4c6f057e2d4f"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 16,
+            "val_auc": 0.6516238437821171,
+            "val_predictions_sha256": "2ef03c3ff749b52500a82a0ae03cee6951bdc6a096c0e630ddd50a3f6dd1ce2a",
+            "fit_sha256": "02d96e39200235e91253640d8fc786ca68758ccfb4352435714e08389d028d02",
+            "test": {
+              "auc": 0.6309217117503936,
+              "molecules": 145,
+              "eligible": 2,
+              "endpoints": [
+                {
+                  "endpoint": "FDA_APPROVED",
+                  "positive": 137,
+                  "negative": 8,
+                  "auc": 0.5976277372262774
+                },
+                {
+                  "endpoint": "CT_TOX",
+                  "positive": 9,
+                  "negative": 136,
+                  "auc": 0.6642156862745099
+                }
+              ],
+              "prediction_sha256": "edb42c5911f80f48088ef4df65dc815b3b575343597c4ad19cfef247315209fe"
+            }
+          }
+        ],
+        "mean": 0.6002337674729259,
+        "sd": 0.02908875516177143
+      },
+      "sider": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 1,
+            "val_auc": 0.5436522056866557,
+            "val_predictions_sha256": "e0a05f9f612fde12840927c299a018a4055f13763b329ce322336d21fdde5837",
+            "fit_sha256": "e0dc20872e47b7c21087d8d935a4116e0660b77a568c6bb5cd631525dca7dc20",
+            "test": {
+              "auc": 0.4949580141764006,
+              "molecules": 129,
+              "eligible": 27,
+              "endpoints": [
+                {
+                  "endpoint": "Hepatobiliary disorders",
+                  "positive": 70,
+                  "negative": 59,
+                  "auc": 0.5116222760290556
+                },
+                {
+                  "endpoint": "Metabolism and nutrition disorders",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.44074074074074077
+                },
+                {
+                  "endpoint": "Product issues",
+                  "positive": 2,
+                  "negative": 127,
+                  "auc": 0.5472440944881889
+                },
+                {
+                  "endpoint": "Eye disorders",
+                  "positive": 73,
+                  "negative": 56,
+                  "auc": 0.5702054794520548
+                },
+                {
+                  "endpoint": "Investigations",
+                  "positive": 117,
+                  "negative": 12,
+                  "auc": 0.5470085470085471
+                },
+                {
+                  "endpoint": "Musculoskeletal and connective tissue disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.5919377652050919
+                },
+                {
+                  "endpoint": "Gastrointestinal disorders",
+                  "positive": 121,
+                  "negative": 8,
+                  "auc": 0.515495867768595
+                },
+                {
+                  "endpoint": "Social circumstances",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.495995995995996
+                },
+                {
+                  "endpoint": "Immune system disorders",
+                  "positive": 95,
+                  "negative": 34,
+                  "auc": 0.41424148606811145
+                },
+                {
+                  "endpoint": "Reproductive system and breast disorders",
+                  "positive": 79,
+                  "negative": 50,
+                  "auc": 0.4458227848101266
+                },
+                {
+                  "endpoint": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+                  "positive": 36,
+                  "negative": 93,
+                  "auc": 0.543010752688172
+                },
+                {
+                  "endpoint": "General disorders and administration site conditions",
+                  "positive": 114,
+                  "negative": 15,
+                  "auc": 0.3304093567251462
+                },
+                {
+                  "endpoint": "Endocrine disorders",
+                  "positive": 29,
+                  "negative": 100,
+                  "auc": 0.559655172413793
+                },
+                {
+                  "endpoint": "Surgical and medical procedures",
+                  "positive": 15,
+                  "negative": 114,
+                  "auc": 0.591812865497076
+                },
+                {
+                  "endpoint": "Vascular disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.4303394625176803
+                },
+                {
+                  "endpoint": "Blood and lymphatic system disorders",
+                  "positive": 80,
+                  "negative": 49,
+                  "auc": 0.5125000000000001
+                },
+                {
+                  "endpoint": "Skin and subcutaneous tissue disorders",
+                  "positive": 126,
+                  "negative": 3,
+                  "auc": 0.10846560846560847
+                },
+                {
+                  "endpoint": "Congenital, familial and genetic disorders",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.4109109109109109
+                },
+                {
+                  "endpoint": "Infections and infestations",
+                  "positive": 92,
+                  "negative": 37,
+                  "auc": 0.4665099882491187
+                },
+                {
+                  "endpoint": "Respiratory, thoracic and mediastinal disorders",
+                  "positive": 99,
+                  "negative": 30,
+                  "auc": 0.5811447811447811
+                },
+                {
+                  "endpoint": "Psychiatric disorders",
+                  "positive": 93,
+                  "negative": 36,
+                  "auc": 0.577658303464755
+                },
+                {
+                  "endpoint": "Renal and urinary disorders",
+                  "positive": 78,
+                  "negative": 51,
+                  "auc": 0.5358220211161387
+                },
+                {
+                  "endpoint": "Pregnancy, puerperium and perinatal conditions",
+                  "positive": 7,
+                  "negative": 122,
+                  "auc": 0.594847775175644
+                },
+                {
+                  "endpoint": "Ear and labyrinth disorders",
+                  "positive": 47,
+                  "negative": 82,
+                  "auc": 0.46211728074727554
+                },
+                {
+                  "endpoint": "Cardiac disorders",
+                  "positive": 88,
+                  "negative": 41,
+                  "auc": 0.5825942350332594
+                },
+                {
+                  "endpoint": "Nervous system disorders",
+                  "positive": 119,
+                  "negative": 10,
+                  "auc": 0.515126050420168
+                },
+                {
+                  "endpoint": "Injury, poisoning and procedural complications",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.48062678062678055
+                }
+              ],
+              "prediction_sha256": "260950aca0b0d5d0bb1d7665384a6fef5e1f7618343a8814f0d8a2ec4e80e9b6"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 14,
+            "val_auc": 0.5489631801194914,
+            "val_predictions_sha256": "03e1b7c6e2b76464cb5c37e2f7d9cb000a3d74d2ffd622708af6f04aab8a21d8",
+            "fit_sha256": "7a8c37d416fc71c9f8bcc65213d5bb431ad7d95ec5160fc724fe3306c860c1b7",
+            "test": {
+              "auc": 0.5158286856259201,
+              "molecules": 129,
+              "eligible": 27,
+              "endpoints": [
+                {
+                  "endpoint": "Hepatobiliary disorders",
+                  "positive": 70,
+                  "negative": 59,
+                  "auc": 0.5595641646489105
+                },
+                {
+                  "endpoint": "Metabolism and nutrition disorders",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.5789173789173789
+                },
+                {
+                  "endpoint": "Product issues",
+                  "positive": 2,
+                  "negative": 127,
+                  "auc": 0.3031496062992126
+                },
+                {
+                  "endpoint": "Eye disorders",
+                  "positive": 73,
+                  "negative": 56,
+                  "auc": 0.5941780821917808
+                },
+                {
+                  "endpoint": "Investigations",
+                  "positive": 117,
+                  "negative": 12,
+                  "auc": 0.5897435897435898
+                },
+                {
+                  "endpoint": "Musculoskeletal and connective tissue disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.515912305516266
+                },
+                {
+                  "endpoint": "Gastrointestinal disorders",
+                  "positive": 121,
+                  "negative": 8,
+                  "auc": 0.6012396694214877
+                },
+                {
+                  "endpoint": "Social circumstances",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.43743743743743746
+                },
+                {
+                  "endpoint": "Immune system disorders",
+                  "positive": 95,
+                  "negative": 34,
+                  "auc": 0.5854489164086688
+                },
+                {
+                  "endpoint": "Reproductive system and breast disorders",
+                  "positive": 79,
+                  "negative": 50,
+                  "auc": 0.5739240506329113
+                },
+                {
+                  "endpoint": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+                  "positive": 36,
+                  "negative": 93,
+                  "auc": 0.5815412186379928
+                },
+                {
+                  "endpoint": "General disorders and administration site conditions",
+                  "positive": 114,
+                  "negative": 15,
+                  "auc": 0.47543859649122805
+                },
+                {
+                  "endpoint": "Endocrine disorders",
+                  "positive": 29,
+                  "negative": 100,
+                  "auc": 0.6248275862068965
+                },
+                {
+                  "endpoint": "Surgical and medical procedures",
+                  "positive": 15,
+                  "negative": 114,
+                  "auc": 0.431578947368421
+                },
+                {
+                  "endpoint": "Vascular disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.4837340876944837
+                },
+                {
+                  "endpoint": "Blood and lymphatic system disorders",
+                  "positive": 80,
+                  "negative": 49,
+                  "auc": 0.6377551020408162
+                },
+                {
+                  "endpoint": "Skin and subcutaneous tissue disorders",
+                  "positive": 126,
+                  "negative": 3,
+                  "auc": 0.45238095238095233
+                },
+                {
+                  "endpoint": "Congenital, familial and genetic disorders",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.4204204204204204
+                },
+                {
+                  "endpoint": "Infections and infestations",
+                  "positive": 92,
+                  "negative": 37,
+                  "auc": 0.517626321974148
+                },
+                {
+                  "endpoint": "Respiratory, thoracic and mediastinal disorders",
+                  "positive": 99,
+                  "negative": 30,
+                  "auc": 0.4447811447811448
+                },
+                {
+                  "endpoint": "Psychiatric disorders",
+                  "positive": 93,
+                  "negative": 36,
+                  "auc": 0.4767025089605734
+                },
+                {
+                  "endpoint": "Renal and urinary disorders",
+                  "positive": 78,
+                  "negative": 51,
+                  "auc": 0.589492207139266
+                },
+                {
+                  "endpoint": "Pregnancy, puerperium and perinatal conditions",
+                  "positive": 7,
+                  "negative": 122,
+                  "auc": 0.4882903981264637
+                },
+                {
+                  "endpoint": "Ear and labyrinth disorders",
+                  "positive": 47,
+                  "negative": 82,
+                  "auc": 0.4366891541255838
+                },
+                {
+                  "endpoint": "Cardiac disorders",
+                  "positive": 88,
+                  "negative": 41,
+                  "auc": 0.5598669623059868
+                },
+                {
+                  "endpoint": "Nervous system disorders",
+                  "positive": 119,
+                  "negative": 10,
+                  "auc": 0.5294117647058824
+                },
+                {
+                  "endpoint": "Injury, poisoning and procedural complications",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.43732193732193736
+                }
+              ],
+              "prediction_sha256": "dccfda6f645c6c953de0581aaeb2058b3cf2bb02f15b19804ff829ac0551a2c3"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 17,
+            "val_auc": 0.5252236154602087,
+            "val_predictions_sha256": "4c4f633f60297106e6134cf508b5c15fbe69ae874d825365c10154f53d2d70a1",
+            "fit_sha256": "e6415e512c1995deee7b35eec8f9cbd06b47b111fc2b98fbfa7f744d16f71fef",
+            "test": {
+              "auc": 0.523221306650511,
+              "molecules": 129,
+              "eligible": 27,
+              "endpoints": [
+                {
+                  "endpoint": "Hepatobiliary disorders",
+                  "positive": 70,
+                  "negative": 59,
+                  "auc": 0.5566585956416465
+                },
+                {
+                  "endpoint": "Metabolism and nutrition disorders",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.4301994301994302
+                },
+                {
+                  "endpoint": "Product issues",
+                  "positive": 2,
+                  "negative": 127,
+                  "auc": 0.3464566929133859
+                },
+                {
+                  "endpoint": "Eye disorders",
+                  "positive": 73,
+                  "negative": 56,
+                  "auc": 0.7184442270058709
+                },
+                {
+                  "endpoint": "Investigations",
+                  "positive": 117,
+                  "negative": 12,
+                  "auc": 0.4515669515669516
+                },
+                {
+                  "endpoint": "Musculoskeletal and connective tissue disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.5965346534653465
+                },
+                {
+                  "endpoint": "Gastrointestinal disorders",
+                  "positive": 121,
+                  "negative": 8,
+                  "auc": 0.4545454545454546
+                },
+                {
+                  "endpoint": "Social circumstances",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.4674674674674674
+                },
+                {
+                  "endpoint": "Immune system disorders",
+                  "positive": 95,
+                  "negative": 34,
+                  "auc": 0.5458204334365325
+                },
+                {
+                  "endpoint": "Reproductive system and breast disorders",
+                  "positive": 79,
+                  "negative": 50,
+                  "auc": 0.430126582278481
+                },
+                {
+                  "endpoint": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+                  "positive": 36,
+                  "negative": 93,
+                  "auc": 0.519115890083632
+                },
+                {
+                  "endpoint": "General disorders and administration site conditions",
+                  "positive": 114,
+                  "negative": 15,
+                  "auc": 0.6508771929824562
+                },
+                {
+                  "endpoint": "Endocrine disorders",
+                  "positive": 29,
+                  "negative": 100,
+                  "auc": 0.5527586206896551
+                },
+                {
+                  "endpoint": "Surgical and medical procedures",
+                  "positive": 15,
+                  "negative": 114,
+                  "auc": 0.5578947368421052
+                },
+                {
+                  "endpoint": "Vascular disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.5442008486562941
+                },
+                {
+                  "endpoint": "Blood and lymphatic system disorders",
+                  "positive": 80,
+                  "negative": 49,
+                  "auc": 0.6390306122448979
+                },
+                {
+                  "endpoint": "Skin and subcutaneous tissue disorders",
+                  "positive": 126,
+                  "negative": 3,
+                  "auc": 0.656084656084656
+                },
+                {
+                  "endpoint": "Congenital, familial and genetic disorders",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.49699699699699695
+                },
+                {
+                  "endpoint": "Infections and infestations",
+                  "positive": 92,
+                  "negative": 37,
+                  "auc": 0.5866627497062279
+                },
+                {
+                  "endpoint": "Respiratory, thoracic and mediastinal disorders",
+                  "positive": 99,
+                  "negative": 30,
+                  "auc": 0.48249158249158247
+                },
+                {
+                  "endpoint": "Psychiatric disorders",
+                  "positive": 93,
+                  "negative": 36,
+                  "auc": 0.4286140979689367
+                },
+                {
+                  "endpoint": "Renal and urinary disorders",
+                  "positive": 78,
+                  "negative": 51,
+                  "auc": 0.5892408245349422
+                },
+                {
+                  "endpoint": "Pregnancy, puerperium and perinatal conditions",
+                  "positive": 7,
+                  "negative": 122,
+                  "auc": 0.5023419203747073
+                },
+                {
+                  "endpoint": "Ear and labyrinth disorders",
+                  "positive": 47,
+                  "negative": 82,
+                  "auc": 0.41670991177996886
+                },
+                {
+                  "endpoint": "Cardiac disorders",
+                  "positive": 88,
+                  "negative": 41,
+                  "auc": 0.5964523281596452
+                },
+                {
+                  "endpoint": "Nervous system disorders",
+                  "positive": 119,
+                  "negative": 10,
+                  "auc": 0.4336134453781513
+                },
+                {
+                  "endpoint": "Injury, poisoning and procedural complications",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.4760683760683761
+                }
+              ],
+              "prediction_sha256": "85e815a0bd1d43b9f67e54dcd77cc1d0b4a32a8919920ee6b62aa6ae2aa36696"
+            }
+          }
+        ],
+        "mean": 0.5113360021509439,
+        "sd": 0.014657475190974045
+      },
+      "bace": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 3,
+            "val_auc": 0.7191684284707541,
+            "val_predictions_sha256": "3d62fd3be893f1eb81f004760c714ee9ef9bd7d6f364ad2b668ff7755f2dc930",
+            "fit_sha256": "78fcd0b7bc95f410187d95de83dc3ad0c3198d0c42b66a08e4821ae17e144b06",
+            "test": {
+              "auc": 0.698780487804878,
+              "molecules": 152,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 82,
+                  "negative": 70,
+                  "auc": 0.698780487804878
+                }
+              ],
+              "prediction_sha256": "b9e5e10f407d30e4eb76b5131027b0aae803403859aa60c61be786cecc19e076"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 3,
+            "val_auc": 0.6694855532064834,
+            "val_predictions_sha256": "b7c39a61efd47dba3d937bb8fc0a32bdf25ef7eace9a0a7aefbae81a098bd6fa",
+            "fit_sha256": "625176f9e3e88fd613919da40145be0a48e13583d791da24bbaeea45e6fcc5d7",
+            "test": {
+              "auc": 0.6963414634146343,
+              "molecules": 152,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 82,
+                  "negative": 70,
+                  "auc": 0.6963414634146343
+                }
+              ],
+              "prediction_sha256": "21ee7b643790346e0c755e74ba7a9fda6b5925a45f1f9608653338eada21e33d"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 8,
+            "val_auc": 0.6670190274841438,
+            "val_predictions_sha256": "7a6bffef2b357a4ad587925f1013f726bbe43e555d94a5f6da15a203d578ed79",
+            "fit_sha256": "70358da1dcf59005ebc750b51980b00ec3e0db0528bf06581f8d566e2f5bc847",
+            "test": {
+              "auc": 0.7029616724738676,
+              "molecules": 152,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 82,
+                  "negative": 70,
+                  "auc": 0.7029616724738676
+                }
+              ],
+              "prediction_sha256": "947fdcc9e13b4cd5272d23e1a300c37e1dddce2eef7f06340c2ec93feaa780fe"
+            }
+          }
+        ],
+        "mean": 0.6993612078977933,
+        "sd": 0.003348091824715302
+      },
+      "hiv": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 31,
+            "val_auc": 0.7611552162849873,
+            "val_predictions_sha256": "69410fbb67209bd8d22fd55e1a7571333f293fcfb34dd0c2481da24810484de5",
+            "fit_sha256": "d2d783a1335fea04daa82fefa4029f66b2d965006491bf2ee1d23c73fe781550",
+            "test": {
+              "auc": 0.7751709957294468,
+              "molecules": 4031,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 133,
+                  "negative": 3898,
+                  "auc": 0.7751709957294468
+                }
+              ],
+              "prediction_sha256": "ee793898a33b07deddb8b894ed9e14e5568bb23906daf5b0c1492931f0ae2329"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 35,
+            "val_auc": 0.7540788804071248,
+            "val_predictions_sha256": "3d07c317e5c55f0af3ff189dd743163f4074ec56265dcac3c4364c62633f0903",
+            "fit_sha256": "bd76ef5580e9e4f457b9488fb9e6eaec12e32f2452cf6aedc1f0900728e01f4d",
+            "test": {
+              "auc": 0.7705088786615075,
+              "molecules": 4031,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 133,
+                  "negative": 3898,
+                  "auc": 0.7705088786615075
+                }
+              ],
+              "prediction_sha256": "6dd56ffdd00aab28ea9a482e618e45e3560a45b99a35833ef5c595500e5c59eb"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 28,
+            "val_auc": 0.7423104325699745,
+            "val_predictions_sha256": "149592af3812672c3016709eb0fce07417f746b8de093d5b8675b96c86683861",
+            "fit_sha256": "887f3993ba9d89ff46417ee29f342a06bbd6804334e6568eed606fbf63f8bc77",
+            "test": {
+              "auc": 0.7581350760173908,
+              "molecules": 4031,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 133,
+                  "negative": 3898,
+                  "auc": 0.7581350760173908
+                }
+              ],
+              "prediction_sha256": "e5325a0d6474daba7a5beeebb6d3e09e10b741bc11481b142e8416f6e0d72edf"
+            }
+          }
+        ],
+        "mean": 0.7679383168027817,
+        "sd": 0.008804060501328707
+      },
+      "muv": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 10,
+            "val_auc": 0.7152706752759951,
+            "val_predictions_sha256": "b8f912c4d3d61532018be002210854874678299831c0aea07726feff6ed2ff83",
+            "fit_sha256": "418a353e41a05ef5ca30d01847804e838317c1e71c87165529ba432b6dd4996f",
+            "test": {
+              "auc": 0.5998696417763864,
+              "molecules": 9309,
+              "eligible": 15,
+              "endpoints": [
+                {
+                  "endpoint": "MUV-466",
+                  "positive": 0,
+                  "negative": 1489,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-548",
+                  "positive": 6,
+                  "negative": 1703,
+                  "auc": 0.700822078684674
+                },
+                {
+                  "endpoint": "MUV-600",
+                  "positive": 7,
+                  "negative": 1595,
+                  "auc": 0.619077474249888
+                },
+                {
+                  "endpoint": "MUV-644",
+                  "positive": 3,
+                  "negative": 1525,
+                  "auc": 0.7794535519125683
+                },
+                {
+                  "endpoint": "MUV-652",
+                  "positive": 7,
+                  "negative": 1656,
+                  "auc": 0.5183747412008282
+                },
+                {
+                  "endpoint": "MUV-689",
+                  "positive": 2,
+                  "negative": 1497,
+                  "auc": 0.5020040080160321
+                },
+                {
+                  "endpoint": "MUV-692",
+                  "positive": 2,
+                  "negative": 1461,
+                  "auc": 0.4952087611225189
+                },
+                {
+                  "endpoint": "MUV-712",
+                  "positive": 4,
+                  "negative": 1469,
+                  "auc": 0.6958815520762424
+                },
+                {
+                  "endpoint": "MUV-713",
+                  "positive": 2,
+                  "negative": 1354,
+                  "auc": 0.4146971935007385
+                },
+                {
+                  "endpoint": "MUV-733",
+                  "positive": 4,
+                  "negative": 1326,
+                  "auc": 0.5003770739064857
+                },
+                {
+                  "endpoint": "MUV-737",
+                  "positive": 6,
+                  "negative": 1460,
+                  "auc": 0.5815068493150685
+                },
+                {
+                  "endpoint": "MUV-810",
+                  "positive": 4,
+                  "negative": 1301,
+                  "auc": 0.5941583397386625
+                },
+                {
+                  "endpoint": "MUV-832",
+                  "positive": 0,
+                  "negative": 1515,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-846",
+                  "positive": 2,
+                  "negative": 1450,
+                  "auc": 0.8944827586206896
+                },
+                {
+                  "endpoint": "MUV-852",
+                  "positive": 3,
+                  "negative": 1535,
+                  "auc": 0.7700325732899023
+                },
+                {
+                  "endpoint": "MUV-858",
+                  "positive": 2,
+                  "negative": 1443,
+                  "auc": 0.6382536382536383
+                },
+                {
+                  "endpoint": "MUV-859",
+                  "positive": 3,
+                  "negative": 1506,
+                  "auc": 0.29371403275785746
+                }
+              ],
+              "prediction_sha256": "c060f757ea375217eddbf84b87dcb18950ccf80281ae8ebe6e0386ecd8292967"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 12,
+            "val_auc": 0.6460695466875847,
+            "val_predictions_sha256": "49548bfe02ecf8a079985ad1ade7adf11cd96ffb2455b9f663d4cc19e58aac8f",
+            "fit_sha256": "11f079242f961d7bd0bb3f9902feead7d6f9995215e85413328409d92dca0f06",
+            "test": {
+              "auc": 0.6140836762896495,
+              "molecules": 9309,
+              "eligible": 15,
+              "endpoints": [
+                {
+                  "endpoint": "MUV-466",
+                  "positive": 0,
+                  "negative": 1489,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-548",
+                  "positive": 6,
+                  "negative": 1703,
+                  "auc": 0.7025836758661186
+                },
+                {
+                  "endpoint": "MUV-600",
+                  "positive": 7,
+                  "negative": 1595,
+                  "auc": 0.5635467980295567
+                },
+                {
+                  "endpoint": "MUV-644",
+                  "positive": 3,
+                  "negative": 1525,
+                  "auc": 0.4048087431693989
+                },
+                {
+                  "endpoint": "MUV-652",
+                  "positive": 7,
+                  "negative": 1656,
+                  "auc": 0.7108350586611456
+                },
+                {
+                  "endpoint": "MUV-689",
+                  "positive": 2,
+                  "negative": 1497,
+                  "auc": 0.5991983967935872
+                },
+                {
+                  "endpoint": "MUV-692",
+                  "positive": 2,
+                  "negative": 1461,
+                  "auc": 0.24640657084188916
+                },
+                {
+                  "endpoint": "MUV-712",
+                  "positive": 4,
+                  "negative": 1469,
+                  "auc": 0.7780803267528931
+                },
+                {
+                  "endpoint": "MUV-713",
+                  "positive": 2,
+                  "negative": 1354,
+                  "auc": 0.4951994091580503
+                },
+                {
+                  "endpoint": "MUV-733",
+                  "positive": 4,
+                  "negative": 1326,
+                  "auc": 0.47963800904977383
+                },
+                {
+                  "endpoint": "MUV-737",
+                  "positive": 6,
+                  "negative": 1460,
+                  "auc": 0.7947488584474885
+                },
+                {
+                  "endpoint": "MUV-810",
+                  "positive": 4,
+                  "negative": 1301,
+                  "auc": 0.7240584166026134
+                },
+                {
+                  "endpoint": "MUV-832",
+                  "positive": 0,
+                  "negative": 1515,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-846",
+                  "positive": 2,
+                  "negative": 1450,
+                  "auc": 0.8744827586206896
+                },
+                {
+                  "endpoint": "MUV-852",
+                  "positive": 3,
+                  "negative": 1535,
+                  "auc": 0.6201954397394136
+                },
+                {
+                  "endpoint": "MUV-858",
+                  "positive": 2,
+                  "negative": 1443,
+                  "auc": 0.8309078309078309
+                },
+                {
+                  "endpoint": "MUV-859",
+                  "positive": 3,
+                  "negative": 1506,
+                  "auc": 0.38656485170429394
+                }
+              ],
+              "prediction_sha256": "2c062d58942d2a4c62336fe2a8287ccdc12528a5db93d900dcf7fea753e18768"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 12,
+            "val_auc": 0.6915056844600949,
+            "val_predictions_sha256": "6e4b7e33cddf29d9a916489980ff41ddb07958bc5cc615634c3af7144a2c7a63",
+            "fit_sha256": "cd0d1af8e7dcb7b533aec11be5163e8229f834beda1e37c06b455aaf597432be",
+            "test": {
+              "auc": 0.5927807257470437,
+              "molecules": 9309,
+              "eligible": 15,
+              "endpoints": [
+                {
+                  "endpoint": "MUV-466",
+                  "positive": 0,
+                  "negative": 1489,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-548",
+                  "positive": 6,
+                  "negative": 1703,
+                  "auc": 0.8401839890389509
+                },
+                {
+                  "endpoint": "MUV-600",
+                  "positive": 7,
+                  "negative": 1595,
+                  "auc": 0.457680250783699
+                },
+                {
+                  "endpoint": "MUV-644",
+                  "positive": 3,
+                  "negative": 1525,
+                  "auc": 0.6856830601092896
+                },
+                {
+                  "endpoint": "MUV-652",
+                  "positive": 7,
+                  "negative": 1656,
+                  "auc": 0.7013457556935818
+                },
+                {
+                  "endpoint": "MUV-689",
+                  "positive": 2,
+                  "negative": 1497,
+                  "auc": 0.3393453573814295
+                },
+                {
+                  "endpoint": "MUV-692",
+                  "positive": 2,
+                  "negative": 1461,
+                  "auc": 0.4722792607802875
+                },
+                {
+                  "endpoint": "MUV-712",
+                  "positive": 4,
+                  "negative": 1469,
+                  "auc": 0.7484683458134785
+                },
+                {
+                  "endpoint": "MUV-713",
+                  "positive": 2,
+                  "negative": 1354,
+                  "auc": 0.5635155096011817
+                },
+                {
+                  "endpoint": "MUV-733",
+                  "positive": 4,
+                  "negative": 1326,
+                  "auc": 0.31504524886877827
+                },
+                {
+                  "endpoint": "MUV-737",
+                  "positive": 6,
+                  "negative": 1460,
+                  "auc": 0.7474885844748859
+                },
+                {
+                  "endpoint": "MUV-810",
+                  "positive": 4,
+                  "negative": 1301,
+                  "auc": 0.4796310530361261
+                },
+                {
+                  "endpoint": "MUV-832",
+                  "positive": 0,
+                  "negative": 1515,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-846",
+                  "positive": 2,
+                  "negative": 1450,
+                  "auc": 0.7575862068965517
+                },
+                {
+                  "endpoint": "MUV-852",
+                  "positive": 3,
+                  "negative": 1535,
+                  "auc": 0.5930510314875136
+                },
+                {
+                  "endpoint": "MUV-858",
+                  "positive": 2,
+                  "negative": 1443,
+                  "auc": 0.9431739431739431
+                },
+                {
+                  "endpoint": "MUV-859",
+                  "positive": 3,
+                  "negative": 1506,
+                  "auc": 0.2472332890659584
+                }
+              ],
+              "prediction_sha256": "132539c2b5267793d43732e752da37a165e1f14e636e698a180579f0cb46c6a7"
+            }
+          }
+        ],
+        "mean": 0.6022446812710265,
+        "sd": 0.010848250315419701
+      }
+    },
+    "gem": {
+      "bbbp": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 5,
+            "val_auc": 0.9651285292878213,
+            "val_predictions_sha256": "3ff2f63a2170c0dc26c8a5ffba99b9e51a7c7f35fc14d542a63896064dd812f5",
+            "fit_sha256": "5ac33dad40d326c77c97914279a9bccbec014e219491d4f43c55da1e5641ec16",
+            "test": {
+              "auc": 0.6846567411083541,
+              "molecules": 197,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 104,
+                  "negative": 93,
+                  "auc": 0.6846567411083541
+                }
+              ],
+              "prediction_sha256": "cabb52e843ccb613fcfb63630dfff53daab3dfc18011d211859c13feff1b9314"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 6,
+            "val_auc": 0.9618626211546566,
+            "val_predictions_sha256": "097a918697e875247471c9eb5d70c738dbc108ef535d8491f5efeaeb6ea17ad6",
+            "fit_sha256": "f4c70b7eb281e05bac594fcec84a80fbbf8cfb278bf9f4d6fbb620d772d54b6f",
+            "test": {
+              "auc": 0.6809346567411084,
+              "molecules": 197,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 104,
+                  "negative": 93,
+                  "auc": 0.6809346567411084
+                }
+              ],
+              "prediction_sha256": "9bff563aa879fa2cd7855773a9830c53ee40f1ccfad6728988f0eea352f67314"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 17,
+            "val_auc": 0.9664981036662453,
+            "val_predictions_sha256": "ccd60e28d9ba1728e7f1667357435454b6533a93dc66b7f6f221ff42271ff824",
+            "fit_sha256": "199e2e48b7d14733db82af70edb36c9c64c2c429a6eadc9452db1b62fd856842",
+            "test": {
+              "auc": 0.7160876757650951,
+              "molecules": 197,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 104,
+                  "negative": 93,
+                  "auc": 0.7160876757650951
+                }
+              ],
+              "prediction_sha256": "61e26d784ed7e7e8196a128bd147e9d8270020514d84ab92291adb5617b57b02"
+            }
+          }
+        ],
+        "mean": 0.6938930245381858,
+        "sd": 0.01931101720061199
+      },
+      "tox21": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 32,
+            "val_auc": 0.8066132725774328,
+            "val_predictions_sha256": "1ecbe0d26d41659afeeb54b23ac4cd640c3d9843650821aa9df0052b68b461de",
+            "fit_sha256": "d7a994a9e606f0b3b40ae80cf89d606db5593c9fc9bd0a874705081c4ea5b1e4",
+            "test": {
+              "auc": 0.7890424441223282,
+              "molecules": 775,
+              "eligible": 12,
+              "endpoints": [
+                {
+                  "endpoint": "NR-AR",
+                  "positive": 31,
+                  "negative": 669,
+                  "auc": 0.8213510776797338
+                },
+                {
+                  "endpoint": "NR-AR-LBD",
+                  "positive": 22,
+                  "negative": 588,
+                  "auc": 0.8538961038961039
+                },
+                {
+                  "endpoint": "NR-AhR",
+                  "positive": 87,
+                  "negative": 525,
+                  "auc": 0.8163765736179529
+                },
+                {
+                  "endpoint": "NR-Aromatase",
+                  "positive": 43,
+                  "negative": 461,
+                  "auc": 0.7599253392523836
+                },
+                {
+                  "endpoint": "NR-ER",
+                  "positive": 75,
+                  "negative": 466,
+                  "auc": 0.7412303290414878
+                },
+                {
+                  "endpoint": "NR-ER-LBD",
+                  "positive": 23,
+                  "negative": 617,
+                  "auc": 0.7205975618349658
+                },
+                {
+                  "endpoint": "NR-PPAR-gamma",
+                  "positive": 22,
+                  "negative": 539,
+                  "auc": 0.7684263788159892
+                },
+                {
+                  "endpoint": "SR-ARE",
+                  "positive": 116,
+                  "negative": 351,
+                  "auc": 0.7943560271146477
+                },
+                {
+                  "endpoint": "SR-ATAD5",
+                  "positive": 35,
+                  "negative": 625,
+                  "auc": 0.7771428571428571
+                },
+                {
+                  "endpoint": "SR-HSE",
+                  "positive": 46,
+                  "negative": 516,
+                  "auc": 0.7827350859453994
+                },
+                {
+                  "endpoint": "SR-MMP",
+                  "positive": 95,
+                  "negative": 412,
+                  "auc": 0.8596320899335718
+                },
+                {
+                  "endpoint": "SR-p53",
+                  "positive": 68,
+                  "negative": 546,
+                  "auc": 0.7728399051928463
+                }
+              ],
+              "prediction_sha256": "f02e78e019a7fa6fa78619d5cbc9209ec3f593d9dc89e3fb8cde61e71433a5ac"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 30,
+            "val_auc": 0.8129754122946925,
+            "val_predictions_sha256": "e7daedad3912af0f8accc280e596b578b6328a5f778fe128db9d3bf2e833b0ba",
+            "fit_sha256": "5f19cca4ace4cf47bfae61fc4328677422a33d2007e62e0e30b540bfa62c1f38",
+            "test": {
+              "auc": 0.7853165010520468,
+              "molecules": 775,
+              "eligible": 12,
+              "endpoints": [
+                {
+                  "endpoint": "NR-AR",
+                  "positive": 31,
+                  "negative": 669,
+                  "auc": 0.8185061960557404
+                },
+                {
+                  "endpoint": "NR-AR-LBD",
+                  "positive": 22,
+                  "negative": 588,
+                  "auc": 0.8215058750773037
+                },
+                {
+                  "endpoint": "NR-AhR",
+                  "positive": 87,
+                  "negative": 525,
+                  "auc": 0.839824849480022
+                },
+                {
+                  "endpoint": "NR-Aromatase",
+                  "positive": 43,
+                  "negative": 461,
+                  "auc": 0.7576048025021439
+                },
+                {
+                  "endpoint": "NR-ER",
+                  "positive": 75,
+                  "negative": 466,
+                  "auc": 0.7446638054363376
+                },
+                {
+                  "endpoint": "NR-ER-LBD",
+                  "positive": 23,
+                  "negative": 617,
+                  "auc": 0.7637234867169332
+                },
+                {
+                  "endpoint": "NR-PPAR-gamma",
+                  "positive": 22,
+                  "negative": 539,
+                  "auc": 0.7479338842975207
+                },
+                {
+                  "endpoint": "SR-ARE",
+                  "positive": 116,
+                  "negative": 351,
+                  "auc": 0.7596767855388545
+                },
+                {
+                  "endpoint": "SR-ATAD5",
+                  "positive": 35,
+                  "negative": 625,
+                  "auc": 0.7761828571428572
+                },
+                {
+                  "endpoint": "SR-HSE",
+                  "positive": 46,
+                  "negative": 516,
+                  "auc": 0.786948095719582
+                },
+                {
+                  "endpoint": "SR-MMP",
+                  "positive": 95,
+                  "negative": 412,
+                  "auc": 0.838400613183444
+                },
+                {
+                  "endpoint": "SR-p53",
+                  "positive": 68,
+                  "negative": 546,
+                  "auc": 0.7688267614738203
+                }
+              ],
+              "prediction_sha256": "22d6db74497ac0e62537bc05cf918942b7f9aa6342d0872e2d77dd44cc052a51"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 29,
+            "val_auc": 0.8130587334702004,
+            "val_predictions_sha256": "91d659cb175a684efbc59efcb9eae85dd4a3c1a3fe00623daed6bb3cf94e147e",
+            "fit_sha256": "d3eb81cdd201ae380e240409d0eb916d874261c75c194cc9cfa039110efd348f",
+            "test": {
+              "auc": 0.7690831336466505,
+              "molecules": 775,
+              "eligible": 12,
+              "endpoints": [
+                {
+                  "endpoint": "NR-AR",
+                  "positive": 31,
+                  "negative": 669,
+                  "auc": 0.7808958966198949
+                },
+                {
+                  "endpoint": "NR-AR-LBD",
+                  "positive": 22,
+                  "negative": 588,
+                  "auc": 0.843382807668522
+                },
+                {
+                  "endpoint": "NR-AhR",
+                  "positive": 87,
+                  "negative": 525,
+                  "auc": 0.8252435686918446
+                },
+                {
+                  "endpoint": "NR-Aromatase",
+                  "positive": 43,
+                  "negative": 461,
+                  "auc": 0.7575543560510518
+                },
+                {
+                  "endpoint": "NR-ER",
+                  "positive": 75,
+                  "negative": 466,
+                  "auc": 0.7086981402002861
+                },
+                {
+                  "endpoint": "NR-ER-LBD",
+                  "positive": 23,
+                  "negative": 617,
+                  "auc": 0.7456134169544076
+                },
+                {
+                  "endpoint": "NR-PPAR-gamma",
+                  "positive": 22,
+                  "negative": 539,
+                  "auc": 0.723815145893068
+                },
+                {
+                  "endpoint": "SR-ARE",
+                  "positive": 116,
+                  "negative": 351,
+                  "auc": 0.7671185774634052
+                },
+                {
+                  "endpoint": "SR-ATAD5",
+                  "positive": 35,
+                  "negative": 625,
+                  "auc": 0.7360914285714286
+                },
+                {
+                  "endpoint": "SR-HSE",
+                  "positive": 46,
+                  "negative": 516,
+                  "auc": 0.7673576002696325
+                },
+                {
+                  "endpoint": "SR-MMP",
+                  "positive": 95,
+                  "negative": 412,
+                  "auc": 0.8370975983648441
+                },
+                {
+                  "endpoint": "SR-p53",
+                  "positive": 68,
+                  "negative": 546,
+                  "auc": 0.73612906701142
+                }
+              ],
+              "prediction_sha256": "bf8240cd8cb4bd1dc09734959380d95b8f85826206c321d47741aea9d9af46d1"
+            }
+          }
+        ],
+        "mean": 0.7811473596070084,
+        "sd": 0.010612719913277467
+      },
+      "clintox": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 21,
+            "val_auc": 0.9890047961630695,
+            "val_predictions_sha256": "2bbff91c8d3a082541ea3bd671e6b754a71a0e84ad62a2fae80e8d4de84f02f3",
+            "fit_sha256": "6e8ee170fa685aab0b91b39957cfd7a0dda4805b5c6b384c1194166a15d63aee",
+            "test": {
+              "auc": 0.8628256046944325,
+              "molecules": 145,
+              "eligible": 2,
+              "endpoints": [
+                {
+                  "endpoint": "FDA_APPROVED",
+                  "positive": 137,
+                  "negative": 8,
+                  "auc": 0.8531021897810219
+                },
+                {
+                  "endpoint": "CT_TOX",
+                  "positive": 9,
+                  "negative": 136,
+                  "auc": 0.872549019607843
+                }
+              ],
+              "prediction_sha256": "adaf3aec65ff1668dfd4e3b5497f230b471791ab5d77a48b729205d17f3acb8a"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 19,
+            "val_auc": 0.9867471736896198,
+            "val_predictions_sha256": "441646fb6605369fa0309c9de05c28a7ee97e7549e4651ae84d4aad853dbbc4c",
+            "fit_sha256": "764cc44045a4cab3dbbd9942616b98a5178bd8ed0eca4530ca7670b0daf56364",
+            "test": {
+              "auc": 0.8776686465340394,
+              "molecules": 145,
+              "eligible": 2,
+              "endpoints": [
+                {
+                  "endpoint": "FDA_APPROVED",
+                  "positive": 137,
+                  "negative": 8,
+                  "auc": 0.8713503649635037
+                },
+                {
+                  "endpoint": "CT_TOX",
+                  "positive": 9,
+                  "negative": 136,
+                  "auc": 0.8839869281045751
+                }
+              ],
+              "prediction_sha256": "adef5e3f1c4f0b29148e32aaa33dd2f4f9bc96943b6d50378d4e341f376180ac"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 10,
+            "val_auc": 0.9800376841384035,
+            "val_predictions_sha256": "32a904187dc7e8a004383a0f7bf69f0b700999d390e2f77dc681d0da59d8e677",
+            "fit_sha256": "0eab2a41cba6124123050d4a7e1fb4117ab638407357dd84f4f956bd70bc7e25",
+            "test": {
+              "auc": 0.8910685320356853,
+              "molecules": 145,
+              "eligible": 2,
+              "endpoints": [
+                {
+                  "endpoint": "FDA_APPROVED",
+                  "positive": 137,
+                  "negative": 8,
+                  "auc": 0.8932481751824817
+                },
+                {
+                  "endpoint": "CT_TOX",
+                  "positive": 9,
+                  "negative": 136,
+                  "auc": 0.8888888888888888
+                }
+              ],
+              "prediction_sha256": "57e811bf16cce3f4a519ecedd8b2eac6793ca02e39027a081ef5dffc09f8d98c"
+            }
+          }
+        ],
+        "mean": 0.8771875944213857,
+        "sd": 0.01412760753107678
+      },
+      "sider": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 37,
+            "val_auc": 0.6166355936477664,
+            "val_predictions_sha256": "f1b34112e7459606ce9d6e7ce9964aeb2627ab5d66f5dfd1510ca5f1e3c105ba",
+            "fit_sha256": "db2004bf6b514e59fea1a7c639dcbef6f44acb7d64e2fcd010119c71b0036c9c",
+            "test": {
+              "auc": 0.6470275888601039,
+              "molecules": 129,
+              "eligible": 27,
+              "endpoints": [
+                {
+                  "endpoint": "Hepatobiliary disorders",
+                  "positive": 70,
+                  "negative": 59,
+                  "auc": 0.6210653753026635
+                },
+                {
+                  "endpoint": "Metabolism and nutrition disorders",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.554985754985755
+                },
+                {
+                  "endpoint": "Product issues",
+                  "positive": 2,
+                  "negative": 127,
+                  "auc": 0.7598425196850394
+                },
+                {
+                  "endpoint": "Eye disorders",
+                  "positive": 73,
+                  "negative": 56,
+                  "auc": 0.7294520547945205
+                },
+                {
+                  "endpoint": "Investigations",
+                  "positive": 117,
+                  "negative": 12,
+                  "auc": 0.6168091168091168
+                },
+                {
+                  "endpoint": "Musculoskeletal and connective tissue disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.7079207920792079
+                },
+                {
+                  "endpoint": "Gastrointestinal disorders",
+                  "positive": 121,
+                  "negative": 8,
+                  "auc": 0.7489669421487604
+                },
+                {
+                  "endpoint": "Social circumstances",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.5720720720720721
+                },
+                {
+                  "endpoint": "Immune system disorders",
+                  "positive": 95,
+                  "negative": 34,
+                  "auc": 0.5829721362229102
+                },
+                {
+                  "endpoint": "Reproductive system and breast disorders",
+                  "positive": 79,
+                  "negative": 50,
+                  "auc": 0.6964556962025317
+                },
+                {
+                  "endpoint": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+                  "positive": 36,
+                  "negative": 93,
+                  "auc": 0.6594982078853047
+                },
+                {
+                  "endpoint": "General disorders and administration site conditions",
+                  "positive": 114,
+                  "negative": 15,
+                  "auc": 0.6456140350877193
+                },
+                {
+                  "endpoint": "Endocrine disorders",
+                  "positive": 29,
+                  "negative": 100,
+                  "auc": 0.6331034482758621
+                },
+                {
+                  "endpoint": "Surgical and medical procedures",
+                  "positive": 15,
+                  "negative": 114,
+                  "auc": 0.49064327485380116
+                },
+                {
+                  "endpoint": "Vascular disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.6025459688826025
+                },
+                {
+                  "endpoint": "Blood and lymphatic system disorders",
+                  "positive": 80,
+                  "negative": 49,
+                  "auc": 0.7607142857142858
+                },
+                {
+                  "endpoint": "Skin and subcutaneous tissue disorders",
+                  "positive": 126,
+                  "negative": 3,
+                  "auc": 0.4894179894179895
+                },
+                {
+                  "endpoint": "Congenital, familial and genetic disorders",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.6256256256256256
+                },
+                {
+                  "endpoint": "Infections and infestations",
+                  "positive": 92,
+                  "negative": 37,
+                  "auc": 0.562867215041128
+                },
+                {
+                  "endpoint": "Respiratory, thoracic and mediastinal disorders",
+                  "positive": 99,
+                  "negative": 30,
+                  "auc": 0.6919191919191919
+                },
+                {
+                  "endpoint": "Psychiatric disorders",
+                  "positive": 93,
+                  "negative": 36,
+                  "auc": 0.6359020310633213
+                },
+                {
+                  "endpoint": "Renal and urinary disorders",
+                  "positive": 78,
+                  "negative": 51,
+                  "auc": 0.6895424836601307
+                },
+                {
+                  "endpoint": "Pregnancy, puerperium and perinatal conditions",
+                  "positive": 7,
+                  "negative": 122,
+                  "auc": 0.6592505854800936
+                },
+                {
+                  "endpoint": "Ear and labyrinth disorders",
+                  "positive": 47,
+                  "negative": 82,
+                  "auc": 0.6562013492475349
+                },
+                {
+                  "endpoint": "Cardiac disorders",
+                  "positive": 88,
+                  "negative": 41,
+                  "auc": 0.6593680709534367
+                },
+                {
+                  "endpoint": "Nervous system disorders",
+                  "positive": 119,
+                  "negative": 10,
+                  "auc": 0.8394957983193277
+                },
+                {
+                  "endpoint": "Injury, poisoning and procedural complications",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.5774928774928775
+                }
+              ],
+              "prediction_sha256": "f52d3038109beb5085357124a35e61660e8f0d30998e49e5e171196106c6a71e"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 40,
+            "val_auc": 0.6268551945310876,
+            "val_predictions_sha256": "abe37a0277dd9f9cdd62f0d13720a973d37e33bb3ceda83517e03b262c556420",
+            "fit_sha256": "3930ce21141f1a55c0b8a80f9ae83b9f84132d0bcde141145c02b406e1c8f427",
+            "test": {
+              "auc": 0.6325909363510851,
+              "molecules": 129,
+              "eligible": 27,
+              "endpoints": [
+                {
+                  "endpoint": "Hepatobiliary disorders",
+                  "positive": 70,
+                  "negative": 59,
+                  "auc": 0.587409200968523
+                },
+                {
+                  "endpoint": "Metabolism and nutrition disorders",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.5350427350427351
+                },
+                {
+                  "endpoint": "Product issues",
+                  "positive": 2,
+                  "negative": 127,
+                  "auc": 0.6181102362204725
+                },
+                {
+                  "endpoint": "Eye disorders",
+                  "positive": 73,
+                  "negative": 56,
+                  "auc": 0.6695205479452055
+                },
+                {
+                  "endpoint": "Investigations",
+                  "positive": 117,
+                  "negative": 12,
+                  "auc": 0.594017094017094
+                },
+                {
+                  "endpoint": "Musculoskeletal and connective tissue disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.6506364922206507
+                },
+                {
+                  "endpoint": "Gastrointestinal disorders",
+                  "positive": 121,
+                  "negative": 8,
+                  "auc": 0.759297520661157
+                },
+                {
+                  "endpoint": "Social circumstances",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.4954954954954955
+                },
+                {
+                  "endpoint": "Immune system disorders",
+                  "positive": 95,
+                  "negative": 34,
+                  "auc": 0.556656346749226
+                },
+                {
+                  "endpoint": "Reproductive system and breast disorders",
+                  "positive": 79,
+                  "negative": 50,
+                  "auc": 0.6653164556962026
+                },
+                {
+                  "endpoint": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+                  "positive": 36,
+                  "negative": 93,
+                  "auc": 0.6239545997610514
+                },
+                {
+                  "endpoint": "General disorders and administration site conditions",
+                  "positive": 114,
+                  "negative": 15,
+                  "auc": 0.7450292397660819
+                },
+                {
+                  "endpoint": "Endocrine disorders",
+                  "positive": 29,
+                  "negative": 100,
+                  "auc": 0.5658620689655172
+                },
+                {
+                  "endpoint": "Surgical and medical procedures",
+                  "positive": 15,
+                  "negative": 114,
+                  "auc": 0.5087719298245614
+                },
+                {
+                  "endpoint": "Vascular disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.5944130127298444
+                },
+                {
+                  "endpoint": "Blood and lymphatic system disorders",
+                  "positive": 80,
+                  "negative": 49,
+                  "auc": 0.713265306122449
+                },
+                {
+                  "endpoint": "Skin and subcutaneous tissue disorders",
+                  "positive": 126,
+                  "negative": 3,
+                  "auc": 0.7301587301587301
+                },
+                {
+                  "endpoint": "Congenital, familial and genetic disorders",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.6246246246246246
+                },
+                {
+                  "endpoint": "Infections and infestations",
+                  "positive": 92,
+                  "negative": 37,
+                  "auc": 0.5608108108108107
+                },
+                {
+                  "endpoint": "Respiratory, thoracic and mediastinal disorders",
+                  "positive": 99,
+                  "negative": 30,
+                  "auc": 0.6663299663299663
+                },
+                {
+                  "endpoint": "Psychiatric disorders",
+                  "positive": 93,
+                  "negative": 36,
+                  "auc": 0.6221624850657109
+                },
+                {
+                  "endpoint": "Renal and urinary disorders",
+                  "positive": 78,
+                  "negative": 51,
+                  "auc": 0.7046254399195575
+                },
+                {
+                  "endpoint": "Pregnancy, puerperium and perinatal conditions",
+                  "positive": 7,
+                  "negative": 122,
+                  "auc": 0.6592505854800936
+                },
+                {
+                  "endpoint": "Ear and labyrinth disorders",
+                  "positive": 47,
+                  "negative": 82,
+                  "auc": 0.5695381421899325
+                },
+                {
+                  "endpoint": "Cardiac disorders",
+                  "positive": 88,
+                  "negative": 41,
+                  "auc": 0.6649113082039911
+                },
+                {
+                  "endpoint": "Nervous system disorders",
+                  "positive": 119,
+                  "negative": 10,
+                  "auc": 0.7907563025210084
+                },
+                {
+                  "endpoint": "Injury, poisoning and procedural complications",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.6039886039886039
+                }
+              ],
+              "prediction_sha256": "868770d172636a65b47cf5e7f8f1ce1cc47e95c01d4edb0d2fcfd599b752f20f"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 37,
+            "val_auc": 0.6343481253119719,
+            "val_predictions_sha256": "81e6c2ec5fa64815b97f40592ca3645b5c065f2ab9a9c729495ecee10f1c09f0",
+            "fit_sha256": "80392c89df81038e60b0d29ae246436a5814d45678ae42251acd587d46395b8e",
+            "test": {
+              "auc": 0.6543922559027381,
+              "molecules": 129,
+              "eligible": 27,
+              "endpoints": [
+                {
+                  "endpoint": "Hepatobiliary disorders",
+                  "positive": 70,
+                  "negative": 59,
+                  "auc": 0.6389830508474577
+                },
+                {
+                  "endpoint": "Metabolism and nutrition disorders",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.5125356125356126
+                },
+                {
+                  "endpoint": "Product issues",
+                  "positive": 2,
+                  "negative": 127,
+                  "auc": 0.7755905511811024
+                },
+                {
+                  "endpoint": "Eye disorders",
+                  "positive": 73,
+                  "negative": 56,
+                  "auc": 0.7250489236790606
+                },
+                {
+                  "endpoint": "Investigations",
+                  "positive": 117,
+                  "negative": 12,
+                  "auc": 0.6566951566951567
+                },
+                {
+                  "endpoint": "Musculoskeletal and connective tissue disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.6753889674681754
+                },
+                {
+                  "endpoint": "Gastrointestinal disorders",
+                  "positive": 121,
+                  "negative": 8,
+                  "auc": 0.8264462809917354
+                },
+                {
+                  "endpoint": "Social circumstances",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.57007007007007
+                },
+                {
+                  "endpoint": "Immune system disorders",
+                  "positive": 95,
+                  "negative": 34,
+                  "auc": 0.5693498452012384
+                },
+                {
+                  "endpoint": "Reproductive system and breast disorders",
+                  "positive": 79,
+                  "negative": 50,
+                  "auc": 0.6678481012658228
+                },
+                {
+                  "endpoint": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+                  "positive": 36,
+                  "negative": 93,
+                  "auc": 0.586021505376344
+                },
+                {
+                  "endpoint": "General disorders and administration site conditions",
+                  "positive": 114,
+                  "negative": 15,
+                  "auc": 0.8204678362573099
+                },
+                {
+                  "endpoint": "Endocrine disorders",
+                  "positive": 29,
+                  "negative": 100,
+                  "auc": 0.6306896551724138
+                },
+                {
+                  "endpoint": "Surgical and medical procedures",
+                  "positive": 15,
+                  "negative": 114,
+                  "auc": 0.5035087719298246
+                },
+                {
+                  "endpoint": "Vascular disorders",
+                  "positive": 101,
+                  "negative": 28,
+                  "auc": 0.6156294200848657
+                },
+                {
+                  "endpoint": "Blood and lymphatic system disorders",
+                  "positive": 80,
+                  "negative": 49,
+                  "auc": 0.7650510204081633
+                },
+                {
+                  "endpoint": "Skin and subcutaneous tissue disorders",
+                  "positive": 126,
+                  "negative": 3,
+                  "auc": 0.5396825396825398
+                },
+                {
+                  "endpoint": "Congenital, familial and genetic disorders",
+                  "positive": 18,
+                  "negative": 111,
+                  "auc": 0.6126126126126126
+                },
+                {
+                  "endpoint": "Infections and infestations",
+                  "positive": 92,
+                  "negative": 37,
+                  "auc": 0.5966509988249119
+                },
+                {
+                  "endpoint": "Respiratory, thoracic and mediastinal disorders",
+                  "positive": 99,
+                  "negative": 30,
+                  "auc": 0.7090909090909091
+                },
+                {
+                  "endpoint": "Psychiatric disorders",
+                  "positive": 93,
+                  "negative": 36,
+                  "auc": 0.6639784946236559
+                },
+                {
+                  "endpoint": "Renal and urinary disorders",
+                  "positive": 78,
+                  "negative": 51,
+                  "auc": 0.6950729009552539
+                },
+                {
+                  "endpoint": "Pregnancy, puerperium and perinatal conditions",
+                  "positive": 7,
+                  "negative": 122,
+                  "auc": 0.6721311475409836
+                },
+                {
+                  "endpoint": "Ear and labyrinth disorders",
+                  "positive": 47,
+                  "negative": 82,
+                  "auc": 0.5973015049299429
+                },
+                {
+                  "endpoint": "Cardiac disorders",
+                  "positive": 88,
+                  "negative": 41,
+                  "auc": 0.6394124168514412
+                },
+                {
+                  "endpoint": "Nervous system disorders",
+                  "positive": 119,
+                  "negative": 10,
+                  "auc": 0.8050420168067227
+                },
+                {
+                  "endpoint": "Injury, poisoning and procedural complications",
+                  "positive": 90,
+                  "negative": 39,
+                  "auc": 0.5982905982905983
+                }
+              ],
+              "prediction_sha256": "3b72fd92fb80e44661d424cbdd8c9215dc76723f50fb8404e2b1bd4b9685a252"
+            }
+          }
+        ],
+        "mean": 0.644670260371309,
+        "sd": 0.01109018177269357
+      },
+      "bace": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 1,
+            "val_auc": 0.7850599013389711,
+            "val_predictions_sha256": "afbe08ed217613e744234e25c6f4041018879d4cae975dc04c6a1a645d72b5c3",
+            "fit_sha256": "244c57a8de6508d115292b4a7c4b28f7d8fee0b8392ed1777ce7ebbf4a7c104f",
+            "test": {
+              "auc": 0.7761324041811847,
+              "molecules": 152,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 82,
+                  "negative": 70,
+                  "auc": 0.7761324041811847
+                }
+              ],
+              "prediction_sha256": "e74ce85d512569520b56920046559561158ef99add58d74b714ed333e8789d2d"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 3,
+            "val_auc": 0.7699083861874559,
+            "val_predictions_sha256": "9073fa36868ac4d0d9fa3a5d27b4d7a40dadb41c2b24ce9c05f7709860549e98",
+            "fit_sha256": "2698663c8778a63b6aa3e6e0ea62a3a7872c3c9d3880e959eb85dbaa2fca3bc3",
+            "test": {
+              "auc": 0.8008710801393728,
+              "molecules": 152,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 82,
+                  "negative": 70,
+                  "auc": 0.8008710801393728
+                }
+              ],
+              "prediction_sha256": "66bd5c2b3c761e0eef1352b9ee1fabd3ff8970b6577f798cb061baf4028496fd"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 7,
+            "val_auc": 0.7505285412262157,
+            "val_predictions_sha256": "62826d009e40d8500bebe3d6d1c3a478343973110b69b1a9ffaa5f60083abaa5",
+            "fit_sha256": "00bbc3a9af89d7484fba6a71f4e9b13976f2b1029c4b2529e25d51e18222cfaf",
+            "test": {
+              "auc": 0.7963414634146342,
+              "molecules": 152,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 82,
+                  "negative": 70,
+                  "auc": 0.7963414634146342
+                }
+              ],
+              "prediction_sha256": "5acbd3881f7ac6d35377c859e89343aaba15e7e5adbafd6b01ff9c8c7551ebb6"
+            }
+          }
+        ],
+        "mean": 0.7911149825783972,
+        "sd": 0.013171469109014492
+      },
+      "hiv": {
+        "selected": "c1",
+        "runs": [
+          {
+            "config": "c1",
+            "seed": 42,
+            "epoch": 5,
+            "val_auc": 0.7338880407124682,
+            "val_predictions_sha256": "8bb5b2ae05e8abdbf18385715f78209cd3f46ea9b101fd48a03060b206e133a4",
+            "fit_sha256": "7c7babab4237f1042a0dadd3c789fe8063cee37ff62eaf2dd0995509fdfe0db1",
+            "test": {
+              "auc": 0.8024242237198947,
+              "molecules": 4031,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 133,
+                  "negative": 3898,
+                  "auc": 0.8024242237198947
+                }
+              ],
+              "prediction_sha256": "b0eb2b5106599b13bf29f1d8d1edadf4b6df08f36aadf3538c2f769cb0a17e3d"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 43,
+            "epoch": 5,
+            "val_auc": 0.7349465648854961,
+            "val_predictions_sha256": "95a743c37cbc923d74f365338a324412ec814d5f0df9a02db24f35f6eef1fb50",
+            "fit_sha256": "efcfd026de2acf186a993e0d03c309987d806d1e9b66b314d18828042c8d0ce8",
+            "test": {
+              "auc": 0.7783015774428375,
+              "molecules": 4031,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 133,
+                  "negative": 3898,
+                  "auc": 0.7783015774428375
+                }
+              ],
+              "prediction_sha256": "1d9b38ad4e2ff1793619519a25364b23af193c20930677259d5e60400f4713d9"
+            }
+          },
+          {
+            "config": "c1",
+            "seed": 44,
+            "epoch": 2,
+            "val_auc": 0.7380381679389314,
+            "val_predictions_sha256": "ebd8273d56ef9318f663fb2b747c448971b1a13139f91e45dea81d590607c57b",
+            "fit_sha256": "91d48328ee721a8391ec0f65b6f0c4ab9b23f007c25635d171a01116a54077aa",
+            "test": {
+              "auc": 0.7565341007727117,
+              "molecules": 4031,
+              "eligible": 1,
+              "endpoints": [
+                {
+                  "endpoint": "label",
+                  "positive": 133,
+                  "negative": 3898,
+                  "auc": 0.7565341007727117
+                }
+              ],
+              "prediction_sha256": "c6c6644b76742d5f255126529d1abf11c8a0de0001b54531fd29bfeeb7638b96"
+            }
+          }
+        ],
+        "mean": 0.7790866339784813,
+        "sd": 0.02295513191750404
+      },
+      "muv": {
+        "selected": "c0",
+        "runs": [
+          {
+            "config": "c0",
+            "seed": 42,
+            "epoch": 20,
+            "val_auc": 0.8362523505684423,
+            "val_predictions_sha256": "e3ff6a74082909b50d6dda81aae9ed2f2fd2e95b2bdb94c6d919836a88e3463c",
+            "fit_sha256": "e0d2d4b96429943aadd5995370dce5b8a352b6b8a496eb41ca2d556e8a1a6086",
+            "test": {
+              "auc": 0.8089111407035293,
+              "molecules": 9309,
+              "eligible": 15,
+              "endpoints": [
+                {
+                  "endpoint": "MUV-466",
+                  "positive": 0,
+                  "negative": 1489,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-548",
+                  "positive": 6,
+                  "negative": 1703,
+                  "auc": 0.9846349579174006
+                },
+                {
+                  "endpoint": "MUV-600",
+                  "positive": 7,
+                  "negative": 1595,
+                  "auc": 0.6677115987460814
+                },
+                {
+                  "endpoint": "MUV-644",
+                  "positive": 3,
+                  "negative": 1525,
+                  "auc": 0.9783606557377048
+                },
+                {
+                  "endpoint": "MUV-652",
+                  "positive": 7,
+                  "negative": 1656,
+                  "auc": 0.8802622498274673
+                },
+                {
+                  "endpoint": "MUV-689",
+                  "positive": 2,
+                  "negative": 1497,
+                  "auc": 0.7027388109552439
+                },
+                {
+                  "endpoint": "MUV-692",
+                  "positive": 2,
+                  "negative": 1461,
+                  "auc": 0.5331964407939767
+                },
+                {
+                  "endpoint": "MUV-712",
+                  "positive": 4,
+                  "negative": 1469,
+                  "auc": 0.9972770592239619
+                },
+                {
+                  "endpoint": "MUV-713",
+                  "positive": 2,
+                  "negative": 1354,
+                  "auc": 0.8312407680945347
+                },
+                {
+                  "endpoint": "MUV-733",
+                  "positive": 4,
+                  "negative": 1326,
+                  "auc": 0.6772247360482655
+                },
+                {
+                  "endpoint": "MUV-737",
+                  "positive": 6,
+                  "negative": 1460,
+                  "auc": 0.7930365296803653
+                },
+                {
+                  "endpoint": "MUV-810",
+                  "positive": 4,
+                  "negative": 1301,
+                  "auc": 0.808608762490392
+                },
+                {
+                  "endpoint": "MUV-832",
+                  "positive": 0,
+                  "negative": 1515,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-846",
+                  "positive": 2,
+                  "negative": 1450,
+                  "auc": 0.9979310344827587
+                },
+                {
+                  "endpoint": "MUV-852",
+                  "positive": 3,
+                  "negative": 1535,
+                  "auc": 0.7283387622149837
+                },
+                {
+                  "endpoint": "MUV-858",
+                  "positive": 2,
+                  "negative": 1443,
+                  "auc": 0.9625779625779626
+                },
+                {
+                  "endpoint": "MUV-859",
+                  "positive": 3,
+                  "negative": 1506,
+                  "auc": 0.5905267817618416
+                }
+              ],
+              "prediction_sha256": "e4164fed0e897814ea8fa9902af1f91927b1f80cbcc6f131a737e81be2f38211"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 43,
+            "epoch": 17,
+            "val_auc": 0.8256274254968207,
+            "val_predictions_sha256": "b79acae4c3ee65fb4803b2c75a80c45c9b97f0e22e6aa478e7efe1c8e66b2e79",
+            "fit_sha256": "c84683201c44a7d477b4be49cd4d3fd6ed9fb17542c5402ff7634e7e690ea2d4",
+            "test": {
+              "auc": 0.7985478526927364,
+              "molecules": 9309,
+              "eligible": 15,
+              "endpoints": [
+                {
+                  "endpoint": "MUV-466",
+                  "positive": 0,
+                  "negative": 1489,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-548",
+                  "positive": 6,
+                  "negative": 1703,
+                  "auc": 0.9584067332158935
+                },
+                {
+                  "endpoint": "MUV-600",
+                  "positive": 7,
+                  "negative": 1595,
+                  "auc": 0.6888490819525303
+                },
+                {
+                  "endpoint": "MUV-644",
+                  "positive": 3,
+                  "negative": 1525,
+                  "auc": 0.9665573770491803
+                },
+                {
+                  "endpoint": "MUV-652",
+                  "positive": 7,
+                  "negative": 1656,
+                  "auc": 0.7507763975155279
+                },
+                {
+                  "endpoint": "MUV-689",
+                  "positive": 2,
+                  "negative": 1497,
+                  "auc": 0.9552438209752839
+                },
+                {
+                  "endpoint": "MUV-692",
+                  "positive": 2,
+                  "negative": 1461,
+                  "auc": 0.5995893223819302
+                },
+                {
+                  "endpoint": "MUV-712",
+                  "positive": 4,
+                  "negative": 1469,
+                  "auc": 0.9960857726344451
+                },
+                {
+                  "endpoint": "MUV-713",
+                  "positive": 2,
+                  "negative": 1354,
+                  "auc": 0.5535450516986706
+                },
+                {
+                  "endpoint": "MUV-733",
+                  "positive": 4,
+                  "negative": 1326,
+                  "auc": 0.5156485671191553
+                },
+                {
+                  "endpoint": "MUV-737",
+                  "positive": 6,
+                  "negative": 1460,
+                  "auc": 0.7752283105022831
+                },
+                {
+                  "endpoint": "MUV-810",
+                  "positive": 4,
+                  "negative": 1301,
+                  "auc": 0.8551114527286703
+                },
+                {
+                  "endpoint": "MUV-832",
+                  "positive": 0,
+                  "negative": 1515,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-846",
+                  "positive": 2,
+                  "negative": 1450,
+                  "auc": 0.9968965517241379
+                },
+                {
+                  "endpoint": "MUV-852",
+                  "positive": 3,
+                  "negative": 1535,
+                  "auc": 0.8684039087947883
+                },
+                {
+                  "endpoint": "MUV-858",
+                  "positive": 2,
+                  "negative": 1443,
+                  "auc": 0.9015939015939016
+                },
+                {
+                  "endpoint": "MUV-859",
+                  "positive": 3,
+                  "negative": 1506,
+                  "auc": 0.5962815405046481
+                }
+              ],
+              "prediction_sha256": "65659275f89471da7b499604b0543dfe1f3fb876bf4c3a9972e853aad739e5eb"
+            }
+          },
+          {
+            "config": "c0",
+            "seed": 44,
+            "epoch": 17,
+            "val_auc": 0.8106140147699612,
+            "val_predictions_sha256": "0d985d9db40b1326bfeed1ed26c29cb702bc688f70aa0504bcc14b7adb278cf5",
+            "fit_sha256": "ca9e86395c65cb5f082588b696f8da953a5daf0baaf9ed70a8e6be8ffc572da4",
+            "test": {
+              "auc": 0.8145232348755304,
+              "molecules": 9309,
+              "eligible": 15,
+              "endpoints": [
+                {
+                  "endpoint": "MUV-466",
+                  "positive": 0,
+                  "negative": 1489,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-548",
+                  "positive": 6,
+                  "negative": 1703,
+                  "auc": 0.9648659228811901
+                },
+                {
+                  "endpoint": "MUV-600",
+                  "positive": 7,
+                  "negative": 1595,
+                  "auc": 0.6924317062248097
+                },
+                {
+                  "endpoint": "MUV-644",
+                  "positive": 3,
+                  "negative": 1525,
+                  "auc": 0.9565027322404371
+                },
+                {
+                  "endpoint": "MUV-652",
+                  "positive": 7,
+                  "negative": 1656,
+                  "auc": 0.8675810904071772
+                },
+                {
+                  "endpoint": "MUV-689",
+                  "positive": 2,
+                  "negative": 1497,
+                  "auc": 0.8944555778223113
+                },
+                {
+                  "endpoint": "MUV-692",
+                  "positive": 2,
+                  "negative": 1461,
+                  "auc": 0.5995893223819302
+                },
+                {
+                  "endpoint": "MUV-712",
+                  "positive": 4,
+                  "negative": 1469,
+                  "auc": 0.9824710687542546
+                },
+                {
+                  "endpoint": "MUV-713",
+                  "positive": 2,
+                  "negative": 1354,
+                  "auc": 0.78397341211226
+                },
+                {
+                  "endpoint": "MUV-733",
+                  "positive": 4,
+                  "negative": 1326,
+                  "auc": 0.5620286576168929
+                },
+                {
+                  "endpoint": "MUV-737",
+                  "positive": 6,
+                  "negative": 1460,
+                  "auc": 0.8226027397260274
+                },
+                {
+                  "endpoint": "MUV-810",
+                  "positive": 4,
+                  "negative": 1301,
+                  "auc": 0.6485395849346656
+                },
+                {
+                  "endpoint": "MUV-832",
+                  "positive": 0,
+                  "negative": 1515,
+                  "auc": null
+                },
+                {
+                  "endpoint": "MUV-846",
+                  "positive": 2,
+                  "negative": 1450,
+                  "auc": 0.9972413793103447
+                },
+                {
+                  "endpoint": "MUV-852",
+                  "positive": 3,
+                  "negative": 1535,
+                  "auc": 0.7292073832790444
+                },
+                {
+                  "endpoint": "MUV-858",
+                  "positive": 2,
+                  "negative": 1443,
+                  "auc": 0.9788634788634788
+                },
+                {
+                  "endpoint": "MUV-859",
+                  "positive": 3,
+                  "negative": 1506,
+                  "auc": 0.7374944665781319
+                }
+              ],
+              "prediction_sha256": "cee588966b1cb205b510ee3d3e79da4248af6466f18b4a8738383455c68b61e6"
+            }
+          }
+        ],
+        "mean": 0.807327409423932,
+        "sd": 0.008104588980698749
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "protocol_sha256": "57dc9e94e1c5f32992c29006dd9121d861bf21679edf2e44269b7dc99262397b",
+  "parent_input_lock_sha256": "0e760a655571ec9c06ccc357b7054a4dd5b34f4077ead98678cc429b16b990a1",
+  "datasets": {
+    "adme_hlm": {
+      "retained": 3087,
+      "endpoints": [
+        "activity"
+      ],
+      "sizes": {
+        "train": 2223,
+        "val": 246,
+        "test": 618
+      },
+      "cohort_sha256": "506f133bc032dffd0d9bb9768704b5622b49e03df9a6219e87e9fc967f2e7624",
+      "raw_sha256": "472b96e47122246dbe852c407281122d5cbce9b75635ae54b97347f547647647",
+      "split_sha256": "7be3fefbd4135ad2923e966210e9ffd45c44249d95bf4902a14a210e036c8b0a",
+      "processed_sha256": "634315b5f00beb9fa39966ea1bd8e7f3b1362d93980b1f516889e1e3204e63ec",
+      "parent_cohort_sha256": "3bee35e89504172ce9d02a949e1cfa8e06578edde47bb780fc6c29d3ce2c8820"
+    },
+    "adme_rlm": {
+      "retained": 3053,
+      "endpoints": [
+        "activity"
+      ],
+      "sizes": {
+        "train": 2198,
+        "val": 244,
+        "test": 611
+      },
+      "cohort_sha256": "dc5230a53dfc23a1953cc341735003c3e02b6dbadfc73595f1da037175df7c52",
+      "raw_sha256": "ca54a913b464271493144d796710fafd7ed1ac633a5668edcffc02f30498c474",
+      "split_sha256": "1e862598f864697edd0dae15632fa47430a09b7fd7739ea174ffa97a803a2136",
+      "processed_sha256": "bc5d3456f43e8c3762a950ab36eca75642dc1dcda35950988182ba5efd3da810",
+      "parent_cohort_sha256": "570aed0f73e6fd3d17854c52beaf3a06753aae09f299ae5a9365a88cf2c95f9a"
+    },
+    "adme_mdr1_er": {
+      "retained": 2642,
+      "endpoints": [
+        "activity"
+      ],
+      "sizes": {
+        "train": 1902,
+        "val": 211,
+        "test": 529
+      },
+      "cohort_sha256": "6e3f9d1d0f00d0efd84670b64304dad3a7022fdb34af464191362283fb80fdd1",
+      "raw_sha256": "6173a35436897dc30712528be706f36cb417d1f4d61af937250cfa9612983dfc",
+      "split_sha256": "5ad40abaa208fce427065313ba43bb19b8f465ad641952bdba307246045633f7",
+      "processed_sha256": "c6b73737dae15e8481d13e53494af919cd1110876bc0c3740f7c44befee3b706",
+      "parent_cohort_sha256": "1b98ca88f35d4de76ab63cadd1beec44bb731ffe3f874dbf6483a17bc19d5c14"
+    },
+    "adme_sol": {
+      "retained": 2173,
+      "endpoints": [
+        "activity"
+      ],
+      "sizes": {
+        "train": 1565,
+        "val": 173,
+        "test": 435
+      },
+      "cohort_sha256": "a1294cc2e8bd2b3b416eb494e4906b3dbe86ee8a6f51e89ec1fb35dbf1984b4e",
+      "raw_sha256": "827ef7fbabb88f2e846b858ac31c0eecf82cf822454e63652e17b848a8a28378",
+      "split_sha256": "fedc2a8ff65805f0f74f4b1ad3b25ec4bc43edbfa298413239917ca2d6e566aa",
+      "processed_sha256": "f444f0833cd06b02ed0c5c735dcdf5348f44f82352dbaba3bad814089a4177a5",
+      "parent_cohort_sha256": "19a5a36256cddd11dff97d55c7850369bf2b14e1355e0eba5bb74ea91dbd3bde"
+    },
+    "adme_hppb": {
+      "retained": 1808,
+      "endpoints": [
+        "activity"
+      ],
+      "sizes": {
+        "train": 1302,
+        "val": 144,
+        "test": 362
+      },
+      "cohort_sha256": "4feb6dffb3544afd4e7fa7c19bd34064752fda82ef4afc8956ba11ee51c855bc",
+      "raw_sha256": "6cb880c659b29531db7e56805232df38e9211da07a2320ec56a6ed37ec9513c7",
+      "split_sha256": "d6017ab26ddc2aac0bd07f1e8b2808e58ae7edaf9a31095df23cd560955bdae3",
+      "processed_sha256": "59202abb03f5b5e0ab6903c959ae62c7862bf4843f877a5dec2b124d0a8a992a",
+      "parent_cohort_sha256": "6fafa8275def249649b7e1c79327a9073ed8a87d89b15eee20cffea8e0edc8b4"
+    },
+    "adme_rppb": {
+      "retained": 885,
+      "endpoints": [
+        "activity"
+      ],
+      "sizes": {
+        "train": 638,
+        "val": 70,
+        "test": 177
+      },
+      "cohort_sha256": "881f41c82e7ea5ec3fc345983528c1026ee7e4db9101d622147ea3cb7383d9e7",
+      "raw_sha256": "5c79357e0b609ba8d10380697eee74263c9441364c3ddb2a322ac3c2c75b0c14",
+      "split_sha256": "bc010aeab2b320ad420922835b2e65e0c96b81a304b298f723571158aa8aad85",
+      "processed_sha256": "d66422015ac3304ca8b28e279f7b2cfacc80da4ab33e1683457e76e0af805531",
+      "parent_cohort_sha256": "8e028e0f771611964bcf97a66e5ea52efb777cdc7cfd623b2226cf8265d4ae42"
+    }
+  }
+}

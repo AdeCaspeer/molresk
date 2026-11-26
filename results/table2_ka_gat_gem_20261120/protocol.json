@@ -1,0 +1,33 @@
+{
+  "comparison": "MolResK Table 2, MoleculeNet classification",
+  "datasets": ["bbbp", "tox21", "clintox", "sider", "bace", "hiv", "muv"],
+  "seeds": [42, 43, 44],
+  "tuning_seed": 42,
+  "candidate_order": ["c0", "c1"],
+  "split": "Original raw CSV rows and fixed MolResK train/val/test memberships from data/processed/<dataset>/data.npz; no resplitting or deletion.",
+  "selection": "In each model and dataset, fit both candidates on seed 42, each with early stopping on validation observed-endpoint macro ROC-AUC. Recompute the saved validation predictions and choose the larger value; exact ties prefer c0. Train seeds 43 and 44 only with this configuration, selecting their checkpoints on validation. Earliest epoch wins an exact tie. No test scores are used in selection. Training data are not merged with validation.",
+  "metric": "Compute ROC-AUC per endpoint on observed labels with positive and negative examples, then take the unweighted mean across eligible endpoints. Score every registered test molecule. Report the arithmetic mean of the three seed metrics and their sample SD (ddof=1); do not ensemble predictions.",
+  "ka_gat": {
+    "model": "KA-GAT; two GAT layers, 2 heads, Fourier grid 3, 64 hidden / 32 readout, mean pooling",
+    "optimizer": "Adam",
+    "loss": "binary cross entropy over observed training labels",
+    "c0": {"learning_rate": 0.0001},
+    "c1": {"learning_rate": 0.0003},
+    "batch_size": 128,
+    "epochs": 50,
+    "patience": 10
+  },
+  "gem": {
+    "model": "GEM, pretrained GeoGNN L8 encoder with classification weights and downstream MLP2, end-to-end fine-tuning",
+    "optimizer": "Adam, separate encoder and head learning rates",
+    "loss": "binary cross entropy over observed training labels",
+    "c0": {"encoder_lr": 0.0001, "head_lr": 0.001},
+    "c1": {"encoder_lr": 0.001, "head_lr": 0.001},
+    "dropout": 0.2,
+    "batch_size_by_dataset": {"bbbp": 32, "tox21": 128, "clintox": 32, "sider": 32, "bace": 32, "hiv": 128, "muv": 128},
+    "epochs_small": 40,
+    "patience_small": 8,
+    "epochs_hiv_muv": 20,
+    "patience_hiv_muv": 5
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "source_file": "MolResK/results/jctc_survey_m1_m2_single_task.json",
+  "source_script": "MolResK/benchmarks/run_m1_m2_single_task.py (lines 930-982)",
+  "historical_protocol": {
+    "landmark_sampling": "select_stratified_scaffold_landmarks (Bemis-Murcko scaffold proportional stratified sampling on D_train)",
+    "landmark_seeds_tested_at_m2048": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "landmark_counts_tested_at_seed42": [
+      1024,
+      2048,
+      4096
+    ],
+    "ridge_residualization_lambda": 0.01,
+    "solver_in_m1": "legacy PyTorch float32 Strong-Wolfe L-BFGS (max_iter=45 effective cap), fixed selected (mu_star, eta, r, C) from seed 42 refit on each landmark set"
+  },
+  "datasets": {
+    "hiv": {
+      "m1_chosen_Exact_B_TMV": {
+        "mu": 1.0,
+        "C": 10.0,
+        "score_comb": 0.7841388503371334
+      },
+      "v2_chosen_Exact_B_TMV": {
+        "mu": 2.0,
+        "C": 100.0,
+        "score_comb": 0.7879986624367812,
+        "metric_oof": 0.7944979755836221,
+        "metric_val": 0.7360025445292621,
+        "val_refit": 0.7373333333333334
+      },
+      "m1_chosen_MolResK_lam001": {
+        "mu": 1.0,
+        "C": 100.0,
+        "eta": 0.3,
+        "r": 8,
+        "regime": "finite_krylov",
+        "score_comb": 0.7876907171118012
+      },
+      "v2_chosen_MolResK_lam001": {
+        "mu": 2.0,
+        "C": 100.0,
+        "eta": 0.3,
+        "r": 8,
+        "lam": 0.01,
+        "regime": "finite_krylov",
+        "score_comb": 0.7901820354388458,
+        "metric_oof": 0.7947402718938653,
+        "metric_val": 0.7537150127226463,
+        "val_refit": 0.761590330788804
+      },
+      "v2_chosen_MolResK_softlam": {
+        "mu": 2.0,
+        "C": 100.0,
+        "eta": 0.3,
+        "r": 8,
+        "lam": 0.1,
+        "regime": "finite_krylov",
+        "score_comb": 0.7904788105668995,
+        "metric_oof": 0.7964863127009743,
+        "metric_val": 0.7424173027989822,
+        "val_refit": 0.7433944020356233
+      },
+      "m1_seed42_vs_v2_seed42_scores": {
+        "Exact_B_TMV_m1": 0.797,
+        "Exact_B_TMV_v2": 0.7803,
+        "MolResK_lam001_m1": 0.7729,
+        "MolResK_lam001_v2": 0.7695,
+        "MolResK_softlam_v2": 0.7724
+      },
+      "m1_nystrom_5seed_summary_m2048": {
+        "B_only": {
+          "seed42": 0.789,
+          "mean_5seed": 0.7829,
+          "sd_5seed": 0.0044,
+          "ens_5seed_auc": 0.7851
+        },
+        "Exact_B_Tbin": {
+          "seed42": 0.7933,
+          "mean_5seed": 0.791,
+          "sd_5seed": 0.0023,
+          "ens_5seed_auc": 0.7928
+        },
+        "Exact_B_TMV": {
+          "seed42": 0.797,
+          "mean_5seed": 0.7943,
+          "sd_5seed": 0.0023,
+          "ens_5seed_auc": 0.7964
+        },
+        "CoBGT_FM_MolDeBERTa_mtr": {
+          "seed42": 0.7729,
+          "mean_5seed": 0.7715,
+          "sd_5seed": 0.0019,
+          "ens_5seed_auc": 0.7763
+        },
+        "CoBGT_FM_DistilBERT_MLM": {
+          "seed42": 0.797,
+          "mean_5seed": 0.7943,
+          "sd_5seed": 0.0023,
+          "ens_5seed_auc": 0.7964
+        }
+      },
+      "m1_landmark_m_sensitivity_seed42": {
+        "2048": {
+          "Exact_B_TMV": 0.797,
+          "CoBGT_FM_MolDeBERTa_mtr": 0.7729
+        },
+        "1024": {
+          "Exact_B_TMV": 0.7956,
+          "CoBGT_FM_MolDeBERTa_mtr": 0.7721
+        },
+        "4096": {
+          "Exact_B_TMV": 0.7985,
+          "CoBGT_FM_MolDeBERTa_mtr": 0.7795
+        }
+      }
+    },
+    "muv": {
+      "m1_chosen_Exact_B_TMV": {
+        "mu": 1.0,
+        "C": 100.0,
+        "score_comb": 0.7695108018574548
+      },
+      "v2_chosen_Exact_B_TMV": {
+        "mu": 2.0,
+        "C": 100.0,
+        "score_comb": 0.7733917268734332,
+        "metric_oof": 0.7734792810881521,
+        "metric_val": 0.7726913307770009,
+        "val_refit": 0.7718445241378233
+      },
+      "m1_chosen_MolResK_lam001": {
+        "mu": 1.0,
+        "C": 100.0,
+        "eta": 0.15,
+        "r": "inf",
+        "regime": "full_rank_fm",
+        "score_comb": 0.7754071466112474
+      },
+      "v2_chosen_MolResK_lam001": {
+        "mu": 2.0,
+        "C": 100.0,
+        "eta": 0.3,
+        "r": "inf",
+        "lam": 0.01,
+        "regime": "full_rank_fm",
+        "score_comb": 0.776728516795526,
+        "metric_oof": 0.7790534901731935,
+        "metric_val": 0.7581297287959415,
+        "val_refit": 0.7572314127926314
+      },
+      "v2_chosen_MolResK_softlam": {
+        "mu": 2.0,
+        "C": 100.0,
+        "eta": 0.3,
+        "r": "inf",
+        "lam": 0.1,
+        "regime": "full_rank_fm",
+        "score_comb": 0.778411546524346,
+        "metric_oof": 0.7800880617696906,
+        "metric_val": 0.7650001449462696,
+        "val_refit": 0.7641627059904648
+      },
+      "m1_seed42_vs_v2_seed42_scores": {
+        "Exact_B_TMV_m1": 0.8254,
+        "Exact_B_TMV_v2": 0.84,
+        "MolResK_lam001_m1": 0.8355,
+        "MolResK_lam001_v2": 0.8466,
+        "MolResK_softlam_v2": 0.854
+      },
+      "m1_nystrom_5seed_summary_m2048": {
+        "B_only": {
+          "seed42": 0.7872,
+          "mean_5seed": 0.7848,
+          "sd_5seed": 0.0019,
+          "ens_5seed_auc": 0.7849
+        },
+        "Exact_B_Tbin": {
+          "seed42": 0.8297,
+          "mean_5seed": 0.8199,
+          "sd_5seed": 0.0131,
+          "ens_5seed_auc": 0.824
+        },
+        "Exact_B_TMV": {
+          "seed42": 0.8254,
+          "mean_5seed": 0.8231,
+          "sd_5seed": 0.0015,
+          "ens_5seed_auc": 0.8238
+        },
+        "CoBGT_FM_MolDeBERTa_mtr": {
+          "seed42": 0.8355,
+          "mean_5seed": 0.8327,
+          "sd_5seed": 0.0022,
+          "ens_5seed_auc": 0.8356
+        },
+        "CoBGT_FM_DistilBERT_MLM": {
+          "seed42": 0.8254,
+          "mean_5seed": 0.8231,
+          "sd_5seed": 0.0015,
+          "ens_5seed_auc": 0.8238
+        }
+      },
+      "m1_landmark_m_sensitivity_seed42": {
+        "2048": {
+          "Exact_B_TMV": 0.8254,
+          "CoBGT_FM_MolDeBERTa_mtr": 0.8355
+        },
+        "1024": {
+          "Exact_B_TMV": 0.8235,
+          "CoBGT_FM_MolDeBERTa_mtr": 0.8013
+        },
+        "4096": {
+          "Exact_B_TMV": 0.8155,
+          "CoBGT_FM_MolDeBERTa_mtr": 0.8181
+        }
+      }
+    }
+  }
+}

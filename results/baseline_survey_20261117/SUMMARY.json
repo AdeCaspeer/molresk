@@ -1,0 +1,2332 @@
+{
+  "scope": "actual Mol-ME and UMSGFNet on locked survey Table4/5",
+  "complete": true,
+  "datasets": {
+    "bbbp": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/bbbp_s42",
+            "source_predictions_sha256": "d8fd338f6ee9a43ef00d55eb104889bd1779ac5b052449f6114e73ad391a0bce",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7167080231596361,
+              "best_test_epoch": 39,
+              "validation_selected_backbone_epoch": 29,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "bbbp",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.9774546986936367,
+              "test_primary": 0.7071960297766748,
+              "same_selected_pooled_fillzero": 0.7071960297766748
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/bbbp_s43",
+            "source_predictions_sha256": "2159291b7331564f7178d7b5d1f7cd627b49d48237aadeb0127865f0c51fdfe9",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.7399710504549215,
+              "best_test_epoch": 86,
+              "validation_selected_backbone_epoch": 25,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "bbbp",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.9791930046354825,
+              "test_primary": 0.7353184449958643,
+              "same_selected_pooled_fillzero": 0.7353184449958643
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/bbbp_s44",
+            "source_predictions_sha256": "33564d7e1fe99424299b86520f62aa5e45dae2f735c2ba3ee7c9327d15f998a9",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.7302522746071134,
+              "best_test_epoch": 39,
+              "validation_selected_backbone_epoch": 26,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "bbbp",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.981826801517067,
+              "test_primary": 0.7213089330024813,
+              "same_selected_pooled_fillzero": 0.7213089330024813
+            }
+          }
+        ],
+        "individual_mean": 0.7212744692583403,
+        "individual_sample_sd": 0.014061239285794473,
+        "ensemble_3_primary": 0.7302522746071134,
+        "ensemble_same_selected_pooled_fillzero": 0.7302522746071134
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/bbbp_s42",
+            "source_predictions_sha256": "ee3288f8a9bf0e33fcf5009dba9b883bc18cfb72a8157ab5f9985297f174713f",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.6991832092638545,
+              "best_test_epoch": 23,
+              "validation_selected_backbone_epoch": 7,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "bbbp",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.9604930467762326,
+              "test_primary": 0.6827440033085195,
+              "same_selected_pooled_fillzero": 0.6827440033085195
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/bbbp_s43",
+            "source_predictions_sha256": "53170bb6d04bce7e90dfe490374b6cfc5bd3861b598e8057cd11c14f012db2c5",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.7038358147229116,
+              "best_test_epoch": 44,
+              "validation_selected_backbone_epoch": 27,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "bbbp",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.9581753055204383,
+              "test_primary": 0.6854321753515302,
+              "same_selected_pooled_fillzero": 0.6854321753515302
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/bbbp_s44",
+            "source_predictions_sha256": "f562de8e5a5142be1613a15277d15ffdf6f68c14cb06150c68442b9c1d4baadf",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.704766335814723,
+              "best_test_epoch": 84,
+              "validation_selected_backbone_epoch": 13,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "bbbp",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.9629161399072903,
+              "test_primary": 0.6972187758478081,
+              "same_selected_pooled_fillzero": 0.6972187758478081
+            }
+          }
+        ],
+        "individual_mean": 0.6884649848359526,
+        "individual_sample_sd": 0.007699234380289891,
+        "ensemble_3_primary": 0.6894644334160464,
+        "ensemble_same_selected_pooled_fillzero": 0.6894644334160464
+      }
+    },
+    "tox21": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/tox21_s42",
+            "source_predictions_sha256": "6819f252154a4049cf2df8fcb0aee86ad8936126672db19fc6d881a520f015e4",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7782630797975177,
+              "best_test_epoch": 47,
+              "validation_selected_backbone_epoch": 44,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "tox21",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.8099404082738713,
+              "test_primary": 0.7700929445438663,
+              "same_selected_pooled_fillzero": 0.7817106625516409
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/tox21_s43",
+            "source_predictions_sha256": "02dec732aed43d9e27cf50fdae827dc2d213791b47dae4cdc0da531df322eaf3",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7662520730988132,
+              "best_test_epoch": 64,
+              "validation_selected_backbone_epoch": 39,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "tox21",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.8100477074077844,
+              "test_primary": 0.7589322606322999,
+              "same_selected_pooled_fillzero": 0.7738887256080725
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/tox21_s44",
+            "source_predictions_sha256": "590fb307b63a2aa2522c694fb5b8cd2ff5799e01aeb446c09691a2da4fd96b68",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7788538594782592,
+              "best_test_epoch": 72,
+              "validation_selected_backbone_epoch": 64,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "tox21",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.8076581469871407,
+              "test_primary": 0.7715456311117852,
+              "same_selected_pooled_fillzero": 0.7845702597352475
+            }
+          }
+        ],
+        "individual_mean": 0.7668569454293171,
+        "individual_sample_sd": 0.006901307587349672,
+        "ensemble_3_primary": 0.7682729349025168,
+        "ensemble_same_selected_pooled_fillzero": 0.782340385143646
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/tox21_s42",
+            "source_predictions_sha256": "4e1478543d36c57996fe6de7bf939bd14fe79c19a6d9eb567a927987a5357db7",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.7743428558356128,
+              "best_test_epoch": 26,
+              "validation_selected_backbone_epoch": 51,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "tox21",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.8040804137097032,
+              "test_primary": 0.7595303457140364,
+              "same_selected_pooled_fillzero": 0.767978833217989
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/tox21_s43",
+            "source_predictions_sha256": "d5c9a4d0d437d03ac629d4475b25407d1965790e2b836925ac5587382d7ad088",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.7729052861247455,
+              "best_test_epoch": 45,
+              "validation_selected_backbone_epoch": 70,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "tox21",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.8035848807965871,
+              "test_primary": 0.7479928833044792,
+              "same_selected_pooled_fillzero": 0.7635768871900699
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/tox21_s44",
+            "source_predictions_sha256": "25bb43e852f0411c1ee60a187942cd6ea2360fca79eb9a4365d1267621f4563f",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.7627548948881928,
+              "best_test_epoch": 51,
+              "validation_selected_backbone_epoch": 58,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "tox21",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7951666611385758,
+              "test_primary": 0.736427054002347,
+              "same_selected_pooled_fillzero": 0.7548699158326684
+            }
+          }
+        ],
+        "individual_mean": 0.7479834276736209,
+        "individual_sample_sd": 0.011551648758318912,
+        "ensemble_3_primary": 0.7517590936735185,
+        "ensemble_same_selected_pooled_fillzero": 0.7683969019604351
+      }
+    },
+    "clintox": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/clintox_s42",
+            "source_predictions_sha256": "9068b5edb36834edea7d1d229d0931bbed476b0ada3a0dda9d5b1baa1617930e",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.9999524353120244,
+              "best_test_epoch": 31,
+              "validation_selected_backbone_epoch": 27,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "clintox",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.9992857142857143,
+              "test_primary": 0.9990875912408759,
+              "same_selected_pooled_fillzero": 0.9993816590563167
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/clintox_s43",
+            "source_predictions_sha256": "9b3a6111df710d1ae9da5e9ffc96f60aeb170df087dfcefceb0a862aa765ffc4",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.9995719178082192,
+              "best_test_epoch": 89,
+              "validation_selected_backbone_epoch": 29,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "clintox",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.9992857142857143,
+              "test_primary": 0.9990875912408759,
+              "same_selected_pooled_fillzero": 0.9997146118721462
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/clintox_s44",
+            "source_predictions_sha256": "672ecec41489e849a8e5bbf96593bf2bb5e35669a6c0473957355bd200716b81",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.9997146118721462,
+              "best_test_epoch": 83,
+              "validation_selected_backbone_epoch": 14,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "clintox",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.9971300102774923,
+              "test_primary": 0.9977189781021898,
+              "same_selected_pooled_fillzero": 0.99890601217656
+            }
+          }
+        ],
+        "individual_mean": 0.9986313868613138,
+        "individual_sample_sd": 0.0007901691640368676,
+        "ensemble_3_primary": 0.9990875912408759,
+        "ensemble_same_selected_pooled_fillzero": 0.9995719178082191
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/clintox_s42",
+            "source_predictions_sha256": "c74cb4d8fc852279eef30cede831e183821eb9e2a311a13d146c9356fd33b7b0",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.98492199391172,
+              "best_test_epoch": 98,
+              "validation_selected_backbone_epoch": 31,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "clintox",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.9198064405618362,
+              "test_primary": 0.8526131863937789,
+              "same_selected_pooled_fillzero": 0.98087899543379
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/clintox_s43",
+            "source_predictions_sha256": "2fe36a296a9b053c93542642915be7545115b6a54d1e94d972ac93395f0dc958",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.9837804414003043,
+              "best_test_epoch": 82,
+              "validation_selected_backbone_epoch": 71,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "clintox",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.9081603288797533,
+              "test_primary": 0.864984375745432,
+              "same_selected_pooled_fillzero": 0.9822583713850837
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/clintox_s44",
+            "source_predictions_sha256": "373a663803e316a625ab2419ba3e1201cb74f3b4d6d925a31760ad57a8e455b7",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.9843512176560122,
+              "best_test_epoch": 43,
+              "validation_selected_backbone_epoch": 24,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "clintox",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.9218345323741006,
+              "test_primary": 0.8307779924621916,
+              "same_selected_pooled_fillzero": 0.9778824200913242
+            }
+          }
+        ],
+        "individual_mean": 0.8494585182004674,
+        "individual_sample_sd": 0.017320020579878186,
+        "ensemble_3_primary": 0.8562896569820142,
+        "ensemble_same_selected_pooled_fillzero": 0.9809265601217656
+      }
+    },
+    "sider": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/sider_s42",
+            "source_predictions_sha256": "75d899903e9490a4e66708eca0c865f0fce29cf7635221fe926551f27f4d93e7",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.7476365254143033,
+              "best_test_epoch": 90,
+              "validation_selected_backbone_epoch": 92,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "sider",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.6419338540937678,
+              "test_primary": 0.6175575775171767,
+              "same_selected_pooled_fillzero": 0.8398523102226806
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/sider_s43",
+            "source_predictions_sha256": "7b99f74df96b9148a8c24545d5ecdc474ddc71badbfafda6b916d69daef65e98",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7433241322130211,
+              "best_test_epoch": 66,
+              "validation_selected_backbone_epoch": 90,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "sider",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.623847555408733,
+              "test_primary": 0.6172865227847618,
+              "same_selected_pooled_fillzero": 0.8373006002635632
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/sider_s44",
+            "source_predictions_sha256": "1e3f43d758f0e361320260cc4c9f3e8fadde654fa0c4c90361b2d37653f6a490",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7665968999302333,
+              "best_test_epoch": 86,
+              "validation_selected_backbone_epoch": 78,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "sider",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.6264553988806976,
+              "test_primary": 0.618277198174858,
+              "same_selected_pooled_fillzero": 0.8353757798202243
+            }
+          }
+        ],
+        "individual_mean": 0.6177070994922655,
+        "individual_sample_sd": 0.0005119834449583614,
+        "ensemble_3_primary": 0.6218635719199287,
+        "ensemble_same_selected_pooled_fillzero": 0.8413423524534634
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/sider_s42",
+            "source_predictions_sha256": "5b144a15d7142d187b2f8ca6ce4998b1fef52da81340594b69c101c27f0af87f",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.8567929882744697,
+              "best_test_epoch": 22,
+              "validation_selected_backbone_epoch": 92,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "sider",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.6447782428700735,
+              "test_primary": 0.654253267585413,
+              "same_selected_pooled_fillzero": 0.8441502108168775
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/sider_s43",
+            "source_predictions_sha256": "405eddd1f13c45f03eb6493311bba290196e582a2a7ea402610ef56337661f73",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.8582520230668378,
+              "best_test_epoch": 47,
+              "validation_selected_backbone_epoch": 21,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "sider",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.643432276120703,
+              "test_primary": 0.6754497759793581,
+              "same_selected_pooled_fillzero": 0.8532175272916014
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/sider_s44",
+            "source_predictions_sha256": "043840867425caff2e147c3d337ae9166c398aef584134247a29245f165bf1ff",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.8592730777915963,
+              "best_test_epoch": 51,
+              "validation_selected_backbone_epoch": 92,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "sider",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.6311845912335063,
+              "test_primary": 0.6531161944852777,
+              "same_selected_pooled_fillzero": 0.8520372224075927
+            }
+          }
+        ],
+        "individual_mean": 0.6609397460166829,
+        "individual_sample_sd": 0.012578909370333369,
+        "ensemble_3_primary": 0.6683384456657643,
+        "ensemble_same_selected_pooled_fillzero": 0.8549930401782255
+      }
+    },
+    "bace": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/bace_s42",
+            "source_predictions_sha256": "154eb997fb109287a9d2f0bbdfe79854f908e361d633660a23b6cdbb99581980",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.8365853658536585,
+              "best_test_epoch": 20,
+              "validation_selected_backbone_epoch": 22,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "bace",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7133544749823819,
+              "test_primary": 0.7797909407665505,
+              "same_selected_pooled_fillzero": 0.7797909407665505
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/bace_s43",
+            "source_predictions_sha256": "ae6e0fd616c1085e180f7297d5b9ef1dc4b888b45b96cc0017d04963c4c69dfc",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.8346689895470384,
+              "best_test_epoch": 30,
+              "validation_selected_backbone_epoch": 21,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "bace",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7489429175475687,
+              "test_primary": 0.7452961672473867,
+              "same_selected_pooled_fillzero": 0.7452961672473867
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/bace_s44",
+            "source_predictions_sha256": "47cf4442af498a00695a3bb6b6578c9c15dfc47b0eaaeb93699e71b6a24e22ca",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.8418118466898954,
+              "best_test_epoch": 34,
+              "validation_selected_backbone_epoch": 27,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "bace",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7031360112755463,
+              "test_primary": 0.7686411149825784,
+              "same_selected_pooled_fillzero": 0.7686411149825784
+            }
+          }
+        ],
+        "individual_mean": 0.7645760743321719,
+        "individual_sample_sd": 0.017603004477977476,
+        "ensemble_3_primary": 0.7744773519163762,
+        "ensemble_same_selected_pooled_fillzero": 0.7744773519163762
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/bace_s42",
+            "source_predictions_sha256": "a11836d16cbb77fa3271c1985be78bd7a36b80dba5ba0d0a33afc3e4e4241b96",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.8522648083623693,
+              "best_test_epoch": 22,
+              "validation_selected_backbone_epoch": 7,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "bace",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7417195207892883,
+              "test_primary": 0.8353658536585367,
+              "same_selected_pooled_fillzero": 0.8353658536585367
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/bace_s43",
+            "source_predictions_sha256": "2177e6c1039ff46db40393cff5ae3998091f78b15542d19bdd0aa8256fd51dc1",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.8468641114982578,
+              "best_test_epoch": 16,
+              "validation_selected_backbone_epoch": 9,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "bace",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7494714587737843,
+              "test_primary": 0.8381533101045295,
+              "same_selected_pooled_fillzero": 0.8381533101045295
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/bace_s44",
+            "source_predictions_sha256": "e122f72bfcd3dadc47dddaf4b8d92067579fb2b4a628d2f481436ee5e2027d3b",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.8632404181184669,
+              "best_test_epoch": 31,
+              "validation_selected_backbone_epoch": 2,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "bace",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7536997885835095,
+              "test_primary": 0.832404181184669,
+              "same_selected_pooled_fillzero": 0.832404181184669
+            }
+          }
+        ],
+        "individual_mean": 0.8353077816492451,
+        "individual_sample_sd": 0.0028750043657343656,
+        "ensemble_3_primary": 0.837979094076655,
+        "ensemble_same_selected_pooled_fillzero": 0.837979094076655
+      }
+    },
+    "hiv": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/hiv_s42",
+            "source_predictions_sha256": "43ba613c378540db029b32fcb42c810cd9d9ba45190c719fcdbc53173273bce4",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.8133918685888656,
+              "best_test_epoch": 14,
+              "validation_selected_backbone_epoch": 4,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "hiv",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7219796437659033,
+              "test_primary": 0.7877261136422379,
+              "same_selected_pooled_fillzero": 0.7877261136422379
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/hiv_s43",
+            "source_predictions_sha256": "19705cb5a8fd557ca3785c987cf7c02f50b9fa734cbcf2167cc8b992a35c60f9",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7991161845095036,
+              "best_test_epoch": 19,
+              "validation_selected_backbone_epoch": 7,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "hiv",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7232111959287533,
+              "test_primary": 0.7734446429053651,
+              "same_selected_pooled_fillzero": 0.7734446429053651
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/hiv_s44",
+            "source_predictions_sha256": "f31bc9ba9734fa0bef59aa6e0c2b941e3e49193a99d73b090c6e6240bb31936f",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7930575540956033,
+              "best_test_epoch": 17,
+              "validation_selected_backbone_epoch": 10,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "hiv",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7284681933842239,
+              "test_primary": 0.7382019697782167,
+              "same_selected_pooled_fillzero": 0.7382019697782167
+            }
+          }
+        ],
+        "individual_mean": 0.7664575754419399,
+        "individual_sample_sd": 0.025490675553423593,
+        "ensemble_3_primary": 0.7725380665619925,
+        "ensemble_same_selected_pooled_fillzero": 0.7725380665619925
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/hiv_s42",
+            "source_predictions_sha256": "51e3ea080f510bac3b3036d62a88bbcac5e4542425ba3312f9973f697ab34c44",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.8226833116655158,
+              "best_test_epoch": 21,
+              "validation_selected_backbone_epoch": 21,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "hiv",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7412290076335878,
+              "test_primary": 0.8226833116655158,
+              "same_selected_pooled_fillzero": 0.8226833116655158
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/hiv_s43",
+            "source_predictions_sha256": "e14036023a8f13bf3189e49865cb3d319f959b514daf528b034c97cb059b002c",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.8240142428930202,
+              "best_test_epoch": 14,
+              "validation_selected_backbone_epoch": 19,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "hiv",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7442620865139948,
+              "test_primary": 0.8226968138663744,
+              "same_selected_pooled_fillzero": 0.8226968138663744
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/umsg/hiv_s44",
+            "source_predictions_sha256": "1da98b657363bc2a7577e25dbe4ce0fbbc57f0017b9061eb03c60a46d6ec54bd",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "native_network",
+            "trajectory_reference": {
+              "best_test_score": 0.8230517288603756,
+              "best_test_epoch": 22,
+              "validation_selected_backbone_epoch": 26,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "hiv",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7402213740458016,
+              "test_primary": 0.8186654424671221,
+              "same_selected_pooled_fillzero": 0.8186654424671221
+            }
+          }
+        ],
+        "individual_mean": 0.8213485226663374,
+        "individual_sample_sd": 0.0023236254203125996,
+        "ensemble_3_primary": 0.8227373204689508,
+        "ensemble_same_selected_pooled_fillzero": 0.8227373204689508
+      }
+    },
+    "muv": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/muv_s42",
+            "source_predictions_sha256": "08c5fd801c227afed2182bc071b120aef622121f945d936d87bd7e8061a4aaff",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7646080167928482,
+              "best_test_epoch": 98,
+              "validation_selected_backbone_epoch": 40,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "muv",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7526157203961789,
+              "test_primary": 0.6906588467202879,
+              "same_selected_pooled_fillzero": 0.7246807535666393
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/muv_s43",
+            "source_predictions_sha256": "3b7d34ca5e2a7f63a9e4bcea2f3e3cdde5c4a985c05f15d5c0d08ce1a57ca643",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7428305681648304,
+              "best_test_epoch": 38,
+              "validation_selected_backbone_epoch": 48,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "muv",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7879453590692669,
+              "test_primary": 0.6941997748370147,
+              "same_selected_pooled_fillzero": 0.725317094982773
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/muv_s44",
+            "source_predictions_sha256": "19c97293f18e6b646c6301b0172bb6f7437935d236b7d36a29538430f66acef2",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.753340903334216,
+              "best_test_epoch": 26,
+              "validation_selected_backbone_epoch": 13,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "muv",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7213742902093675,
+              "test_primary": 0.6444814204588033,
+              "same_selected_pooled_fillzero": 0.668079581935445
+            }
+          }
+        ],
+        "individual_mean": 0.6764466806720352,
+        "individual_sample_sd": 0.027739285108969197,
+        "ensemble_3_primary": 0.6626477937171326,
+        "ensemble_same_selected_pooled_fillzero": 0.7000406557621393
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/muv_s42",
+            "source_predictions_sha256": "f1d3b2af7cbe639e01e673b81fb8a08b61779b3e44b423d786202bf9bc0513fd",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6524320485402741,
+              "best_test_epoch": 7,
+              "validation_selected_backbone_epoch": 1,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "muv",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7326906331218127,
+              "test_primary": 0.6734887622510094,
+              "same_selected_pooled_fillzero": 0.5538150431199493
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/muv_s43",
+            "source_predictions_sha256": "7465de9471ea9588081cb2a853e5c47bb409ebb2bcf72027a77cf82730ccc298",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6855252400641798,
+              "best_test_epoch": 24,
+              "validation_selected_backbone_epoch": 7,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "muv",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7317423623406332,
+              "test_primary": 0.6648079332926,
+              "same_selected_pooled_fillzero": 0.5605086605867117
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/muv_s44",
+            "source_predictions_sha256": "69c6fa52c4c03e654ee82c976a527448571bd5195ead3f9711b43abb506790ab",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6561031551799166,
+              "best_test_epoch": 15,
+              "validation_selected_backbone_epoch": 6,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "muv",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7308568409039387,
+              "test_primary": 0.6569892579590032,
+              "same_selected_pooled_fillzero": 0.5682142915761172
+            }
+          }
+        ],
+        "individual_mean": 0.6650953178342043,
+        "individual_sample_sd": 0.008253505490187033,
+        "ensemble_3_primary": 0.6631646703072861,
+        "ensemble_same_selected_pooled_fillzero": 0.5635300069689255
+      }
+    },
+    "adme_hlm": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_hlm_s42",
+            "source_predictions_sha256": "90561c7ec83227a6511d80808124698607291987cb8be461c88af4add4924827",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.6866197475761753,
+              "best_test_epoch": 99,
+              "validation_selected_backbone_epoch": 98,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_hlm",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.6961131852470313,
+              "test_primary": 0.6862478570774064,
+              "test_rmse": 0.46333883331084647,
+              "test_mae": 0.3436729666142704
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_hlm_s43",
+            "source_predictions_sha256": "83267aab8941f3c590f05d6d41f24aca4be09c20fc65b48dd49ede56cb7cabe6",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.6685885113690521,
+              "best_test_epoch": 96,
+              "validation_selected_backbone_epoch": 97,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_hlm",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.6898896982555497,
+              "test_primary": 0.6676176196685725,
+              "test_rmse": 0.47574636152798794,
+              "test_mae": 0.3543265543908996
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_hlm_s44",
+            "source_predictions_sha256": "7f26cc7388dca76d252d96d0b520d74cea9014e538efac043db6effbeb94b6b6",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.6664095632570217,
+              "best_test_epoch": 98,
+              "validation_selected_backbone_epoch": 88,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_hlm",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.6728978033272517,
+              "test_primary": 0.6699295261560747,
+              "test_rmse": 0.4666018509752952,
+              "test_mae": 0.35317908995145664
+            }
+          }
+        ],
+        "individual_mean": 0.6745983343006845,
+        "individual_sample_sd": 0.010154790179799896,
+        "ensemble_3_primary": 0.6942094813527082
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_hlm_s42",
+            "source_predictions_sha256": "b1222867359076caa47040c58fd039ad4aa50d5d7fea75167a31369b9dc4f099",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6508962815428148,
+              "best_test_epoch": 79,
+              "validation_selected_backbone_epoch": 91,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_hlm",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.6710906274321186,
+              "test_primary": 0.6442253959990656,
+              "test_rmse": 0.5132210774367414,
+              "test_mae": 0.3853769926516153
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_hlm_s43",
+            "source_predictions_sha256": "4aebabe4207819a015e8cd4b7d3e7baba20ae95e4db2d70916e68571af9dbfcc",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6564886420900654,
+              "best_test_epoch": 100,
+              "validation_selected_backbone_epoch": 93,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_hlm",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.6594036419132915,
+              "test_primary": 0.6460498711947082,
+              "test_rmse": 0.5152034316277214,
+              "test_mae": 0.3853001238028733
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_hlm_s44",
+            "source_predictions_sha256": "ce03644ea6432f6dba5b9a668363b3adb3d9a8b06593722c0e107b86cf3103d0",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6605582620131698,
+              "best_test_epoch": 94,
+              "validation_selected_backbone_epoch": 95,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_hlm",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.6522819128345364,
+              "test_primary": 0.6498146519100014,
+              "test_rmse": 0.509043313980633,
+              "test_mae": 0.37253209296230816
+            }
+          }
+        ],
+        "individual_mean": 0.6466966397012585,
+        "individual_sample_sd": 0.002850206577650411,
+        "ensemble_3_primary": 0.652109432333878
+      }
+    },
+    "adme_rlm": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_rlm_s42",
+            "source_predictions_sha256": "30ccb3bc08ff430823013c84ce6f621d054c2730f83ddae87262436dc4d6464b",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7301891598617796,
+              "best_test_epoch": 88,
+              "validation_selected_backbone_epoch": 82,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_rlm",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.782385768309109,
+              "test_primary": 0.7192812255486903,
+              "test_rmse": 0.5347680766271313,
+              "test_mae": 0.40536398395408474
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_rlm_s43",
+            "source_predictions_sha256": "81a66e8dc5da4e0ba2663115521b56cb87d57e6c7ccb4e4908741e74069b001e",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.7332645519006251,
+              "best_test_epoch": 79,
+              "validation_selected_backbone_epoch": 87,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_rlm",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7911421599086906,
+              "test_primary": 0.7224595553400347,
+              "test_rmse": 0.5295101395005672,
+              "test_mae": 0.40592042898527003
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_rlm_s44",
+            "source_predictions_sha256": "f9cd474f6c62b8e39d2e13755b2f6a63b387003b6fa3dede62983852aab62efa",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.745385757937555,
+              "best_test_epoch": 99,
+              "validation_selected_backbone_epoch": 83,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_rlm",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7937303083053445,
+              "test_primary": 0.7377825535924011,
+              "test_rmse": 0.5158346195809657,
+              "test_mae": 0.3918283104026186
+            }
+          }
+        ],
+        "individual_mean": 0.7265077781603754,
+        "individual_sample_sd": 0.009892717819062395,
+        "ensemble_3_primary": 0.7384687601509453
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_rlm_s42",
+            "source_predictions_sha256": "271eabc66368b6b92455a5fab2d74bb6377cf5aed74e632290818f36b362e952",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7098214329549691,
+              "best_test_epoch": 81,
+              "validation_selected_backbone_epoch": 87,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_rlm",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7385492125564014,
+              "test_primary": 0.7030611834368697,
+              "test_rmse": 0.5462112537553577,
+              "test_mae": 0.425010747050752
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_rlm_s43",
+            "source_predictions_sha256": "a67a35495f5d9fbf2d7cf6f8b49a3621395b337be4f1abfa63e4d3866da684b8",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7018599104786786,
+              "best_test_epoch": 79,
+              "validation_selected_backbone_epoch": 73,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_rlm",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7240632818934009,
+              "test_primary": 0.6982880008994033,
+              "test_rmse": 0.5671983989567088,
+              "test_mae": 0.44294377118418765
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_rlm_s44",
+            "source_predictions_sha256": "b0ca3db0d0cf9dbc8b2e19861a4e601947261a473827047d88e9024fbe4a0cf6",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7036239458135302,
+              "best_test_epoch": 91,
+              "validation_selected_backbone_epoch": 97,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_rlm",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7245553770562628,
+              "test_primary": 0.6985993165169696,
+              "test_rmse": 0.6507397582541706,
+              "test_mae": 0.5207099851726713
+            }
+          }
+        ],
+        "individual_mean": 0.6999828336177476,
+        "individual_sample_sd": 0.0026704695392575284,
+        "ensemble_3_primary": 0.7067419908428936
+      }
+    },
+    "adme_mdr1_er": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_mdr1_er_s42",
+            "source_predictions_sha256": "414affecf41709542cc4bdb301a6f176eb1e2ca81920c8365dc6cc7c4b1f8543",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.8176769475775703,
+              "best_test_epoch": 94,
+              "validation_selected_backbone_epoch": 87,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_mdr1_er",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7460024548109632,
+              "test_primary": 0.8086225428405671,
+              "test_rmse": 0.4194739791462592,
+              "test_mae": 0.3081810908065533
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_mdr1_er_s43",
+            "source_predictions_sha256": "6abce90066b70cd7c36b331e7959bc4647c7db9f5cfc5f84e996233ebe4e3bf7",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.800660495646903,
+              "best_test_epoch": 95,
+              "validation_selected_backbone_epoch": 92,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_mdr1_er",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7639290817792849,
+              "test_primary": 0.7811070342302834,
+              "test_rmse": 0.44721348249174864,
+              "test_mae": 0.32364631300708824
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_mdr1_er_s44",
+            "source_predictions_sha256": "707a0fbefa48100d8eac285c1b28d4986e3c7100cf32ad61985ad2521d55788f",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.8301565963397121,
+              "best_test_epoch": 100,
+              "validation_selected_backbone_epoch": 72,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_mdr1_er",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7664592085224406,
+              "test_primary": 0.8111371855950763,
+              "test_rmse": 0.4166212371110249,
+              "test_mae": 0.31108008209829874
+            }
+          }
+        ],
+        "individual_mean": 0.8002889208886422,
+        "individual_sample_sd": 0.016659514965217215,
+        "ensemble_3_primary": 0.81541394837542
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_mdr1_er_s42",
+            "source_predictions_sha256": "cc69bb4855df1050122bcc662e6822bbcf13af51303dbf36d37af5e1d6ab7f28",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7676196797366037,
+              "best_test_epoch": 82,
+              "validation_selected_backbone_epoch": 73,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_mdr1_er",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7482890903179183,
+              "test_primary": 0.761123541049053,
+              "test_rmse": 0.4681313381529916,
+              "test_mae": 0.3581444523036676
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_mdr1_er_s43",
+            "source_predictions_sha256": "9532a66df241bfa98008a05493fcf0984cb3e12c613255ec02e64365a7779414",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7678088158902717,
+              "best_test_epoch": 84,
+              "validation_selected_backbone_epoch": 81,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_mdr1_er",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7537675961670322,
+              "test_primary": 0.7675652197180209,
+              "test_rmse": 0.45790829523045734,
+              "test_mae": 0.33608554022243947
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_mdr1_er_s44",
+            "source_predictions_sha256": "1336b09c0a7617b07ba1d27f462d0a4d31a64b84f9faf9e03731b6cdc8cfb0cc",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7750139516572041,
+              "best_test_epoch": 92,
+              "validation_selected_backbone_epoch": 98,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_mdr1_er",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7596662447498336,
+              "test_primary": 0.7667162741369897,
+              "test_rmse": 0.46036303486175084,
+              "test_mae": 0.34079796879532526
+            }
+          }
+        ],
+        "individual_mean": 0.7651350116346879,
+        "individual_sample_sd": 0.003499871332556178,
+        "ensemble_3_primary": 0.7694388474251906
+      }
+    },
+    "adme_sol": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_sol_s42",
+            "source_predictions_sha256": "58dd0b7dccf0b50745f9c0b8238b980e4a35cad03fb4ff33de53021e48e115ed",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.6123958629228144,
+              "best_test_epoch": 87,
+              "validation_selected_backbone_epoch": 53,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_sol",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.581899603948933,
+              "test_primary": 0.5629561249314414,
+              "test_rmse": 0.6189940141343329,
+              "test_mae": 0.413677756183908
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_sol_s43",
+            "source_predictions_sha256": "1c3b2a86b90a25ee61e294e4bc780a464ba26490d2f4c0489e9d61c2b0666ba3",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.6141306422126152,
+              "best_test_epoch": 83,
+              "validation_selected_backbone_epoch": 79,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_sol",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.5706431182602459,
+              "test_primary": 0.6089814220133949,
+              "test_rmse": 0.5993650707324238,
+              "test_mae": 0.3869985936398468
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_sol_s44",
+            "source_predictions_sha256": "9c706b07243a9f2704177be89692d178120a537b1913f8cc0d5c7e74c7496707",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.5920334589796229,
+              "best_test_epoch": 62,
+              "validation_selected_backbone_epoch": 60,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_sol",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.6368804677083968,
+              "test_primary": 0.570288762406746,
+              "test_rmse": 0.6197325325976909,
+              "test_mae": 0.4084657691034483
+            }
+          }
+        ],
+        "individual_mean": 0.5807421031171941,
+        "individual_sample_sd": 0.024729258821829914,
+        "ensemble_3_primary": 0.5986294563978649
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_sol_s42",
+            "source_predictions_sha256": "4fc95041253f6830730d91649c98869ab923823720938a7b649b67b0d4daaba1",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6384198648488757,
+              "best_test_epoch": 99,
+              "validation_selected_backbone_epoch": 91,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_sol",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.6173559848526017,
+              "test_primary": 0.6140563586130086,
+              "test_rmse": 0.6065604097605233,
+              "test_mae": 0.42765510709669863
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_sol_s43",
+            "source_predictions_sha256": "2d6dd71e7cb995bb7755a635f6431255a9de3b7963fc92ee3493aa94fd3f85d1",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6310217634048851,
+              "best_test_epoch": 86,
+              "validation_selected_backbone_epoch": 100,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_sol",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.6244854058989282,
+              "test_primary": 0.625324551270884,
+              "test_rmse": 0.61284288789338,
+              "test_mae": 0.4485122762394735
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_sol_s44",
+            "source_predictions_sha256": "6f92546dcc9663ceb4dfa0be2e38024336d8047313eeb2342e55909a40cf2310",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6301615020219733,
+              "best_test_epoch": 94,
+              "validation_selected_backbone_epoch": 97,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_sol",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.6347684283988007,
+              "test_primary": 0.5995968612923445,
+              "test_rmse": 0.6652928424312112,
+              "test_mae": 0.49333233592545245
+            }
+          }
+        ],
+        "individual_mean": 0.612992590392079,
+        "individual_sample_sd": 0.01289679068717703,
+        "ensemble_3_primary": 0.6179081058448694
+      }
+    },
+    "adme_hppb": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_hppb_s42",
+            "source_predictions_sha256": "dd8f3a551729e8173512d4a8e68bba0b92d1a941780c9fbe8e1c971df7ac2b54",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.7940168866060623,
+              "best_test_epoch": 97,
+              "validation_selected_backbone_epoch": 45,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_hppb",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7601867775073414,
+              "test_primary": 0.7754055068434279,
+              "test_rmse": 0.47785911683377486,
+              "test_mae": 0.3692181616904719
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_hppb_s43",
+            "source_predictions_sha256": "2d7e7c7f13e0fbff815f8bbc926a2adf094806c41998d27ca32fe2030e65431b",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.7884983678443477,
+              "best_test_epoch": 96,
+              "validation_selected_backbone_epoch": 96,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_hppb",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7625934906785292,
+              "test_primary": 0.7894142629706288,
+              "test_rmse": 0.45971500754452904,
+              "test_mae": 0.35523975321549606
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_hppb_s44",
+            "source_predictions_sha256": "55130bb7011f04f86447952d7d602f4f7eb1d1582d5d7ae60cde8fc376a9d6dd",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7869610657153615,
+              "best_test_epoch": 89,
+              "validation_selected_backbone_epoch": 100,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_hppb",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7863029519099848,
+              "test_primary": 0.7912874358561387,
+              "test_rmse": 0.45960004443800806,
+              "test_mae": 0.34876122993324976
+            }
+          }
+        ],
+        "individual_mean": 0.7853690685567317,
+        "individual_sample_sd": 0.008679378760940425,
+        "ensemble_3_primary": 0.8032485223680924
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_hppb_s42",
+            "source_predictions_sha256": "77c8375a1c3b2f2986983bc7cc285af401c3f0a090ea98496454f3841139bc37",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7638138835820163,
+              "best_test_epoch": 84,
+              "validation_selected_backbone_epoch": 92,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_hppb",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7494699179343802,
+              "test_primary": 0.7465446750051786,
+              "test_rmse": 0.547235309164962,
+              "test_mae": 0.4382640889789701
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_hppb_s43",
+            "source_predictions_sha256": "8004f2be90215d35690e97513d25e9e17f13ac28ace796be1de435e9141011de",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7568748560660257,
+              "best_test_epoch": 84,
+              "validation_selected_backbone_epoch": 82,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_hppb",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7562781995031583,
+              "test_primary": 0.7491280443928332,
+              "test_rmse": 0.49630521712349773,
+              "test_mae": 0.38660069604506303
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_hppb_s44",
+            "source_predictions_sha256": "4a0e421b8d34ad3393ab2c95eb36f634cf1b9ff36c2c96729f5e5920d841fcfa",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7651707423600038,
+              "best_test_epoch": 67,
+              "validation_selected_backbone_epoch": 85,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_hppb",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7477622977425563,
+              "test_primary": 0.7568216022263456,
+              "test_rmse": 0.5008479650359603,
+              "test_mae": 0.38779034115911787
+            }
+          }
+        ],
+        "individual_mean": 0.7508314405414525,
+        "individual_sample_sd": 0.00534602442069237,
+        "ensemble_3_primary": 0.7578547470655013
+      }
+    },
+    "adme_rppb": {
+      "molme": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_rppb_s42",
+            "source_predictions_sha256": "e7a739061480c5b9f993546c77f1dbff1698fa2d41499c45e88813b488074bc7",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "lgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7309286841644738,
+              "best_test_epoch": 99,
+              "validation_selected_backbone_epoch": 62,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_rppb",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.6977076240332143,
+              "test_primary": 0.7105735459218125,
+              "test_rmse": 0.5296042233801601,
+              "test_mae": 0.38783995843947916
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_rppb_s43",
+            "source_predictions_sha256": "e872c814462b5ef850fe763c065a3dc2a09e74ad873916cb0b670bf101ef2af2",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "xgb",
+            "trajectory_reference": {
+              "best_test_score": 0.7267479732936948,
+              "best_test_epoch": 99,
+              "validation_selected_backbone_epoch": 88,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_rppb",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.6997170629103526,
+              "test_primary": 0.7257171634918154,
+              "test_rmse": 0.5173284187507462,
+              "test_mae": 0.38374055988025024
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/results/experiments/baseline_survey_20261117/runs/molme/adme_rppb_s44",
+            "source_predictions_sha256": "828105aba103835d71715deeb9833d3ffe31d9e811e6bb6c2ee0900dee154de6",
+            "weights_available": true,
+            "reused": false,
+            "selected_predictor": "rf",
+            "trajectory_reference": {
+              "best_test_score": 0.7234673846116482,
+              "best_test_epoch": 100,
+              "validation_selected_backbone_epoch": 64,
+              "deployable_selection": false,
+              "scope": "backbone_only_not_complete_MolME"
+            },
+            "model": "molme",
+            "dataset": "adme_rppb",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7311057582204973,
+              "test_primary": 0.7238930721667169,
+              "test_rmse": 0.5158077902353175,
+              "test_mae": 0.39322972285330804
+            }
+          }
+        ],
+        "individual_mean": 0.7200612605267817,
+        "individual_sample_sd": 0.008267065598480663,
+        "ensemble_3_primary": 0.7396261015698892
+      },
+      "umsg": {
+        "completed_members": 3,
+        "required_members": 3,
+        "complete": true,
+        "members": [
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_rppb_s42",
+            "source_predictions_sha256": "3c82215e48310319826999f55538620127e015dbc140ae0f3bd8851a354e1c65",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7215878089319372,
+              "best_test_epoch": 76,
+              "validation_selected_backbone_epoch": 82,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_rppb",
+            "seed": 42,
+            "scores": {
+              "val_primary": 0.7099617517168242,
+              "test_primary": 0.6987386524068104,
+              "test_rmse": 0.6011719427089388,
+              "test_mae": 0.49491037213099337
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_rppb_s43",
+            "source_predictions_sha256": "6c3b054dba45e04c3e81c2fe1698cafc82e4496f1827671593f355504fe4b95b",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.6915502121728374,
+              "best_test_epoch": 73,
+              "validation_selected_backbone_epoch": 85,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_rppb",
+            "seed": 43,
+            "scores": {
+              "val_primary": 0.7168907213450884,
+              "test_primary": 0.679343949254513,
+              "test_rmse": 0.5839853117538453,
+              "test_mae": 0.43468263939276136
+            }
+          },
+          {
+            "source_path": "/share/kang/Mol-ME/umsg_on_survey/runs/adme_rppb_s44",
+            "source_predictions_sha256": "b515a2a34b432faa9811a3fd46cbddf6f2c44e5aab24e59949be9d9d4e892486",
+            "weights_available": false,
+            "reused": true,
+            "trajectory_reference": {
+              "best_test_score": 0.7038034296780838,
+              "best_test_epoch": 75,
+              "validation_selected_backbone_epoch": 64,
+              "deployable_selection": false,
+              "scope": "native_network"
+            },
+            "model": "umsg",
+            "dataset": "adme_rppb",
+            "seed": 44,
+            "scores": {
+              "val_primary": 0.7594707715491013,
+              "test_primary": 0.6846446236539491,
+              "test_rmse": 0.6602600618631437,
+              "test_mae": 0.4984072930686561
+            }
+          }
+        ],
+        "individual_mean": 0.6875757417717575,
+        "individual_sample_sd": 0.010024081885980503,
+        "ensemble_3_primary": 0.6994252497681195
+      }
+    }
+  },
+  "published_reference": {
+    "path": "/share/kang/Mol-ME/survey_tables.json",
+    "sha256": "84cd77e0823746c2eb91ac2117400fd04a0713568aef367f5717241ef1700004",
+    "raw_tables": {
+      "T4": [
+        [
+          "Method",
+          "BBBP↑",
+          "Tox21↑",
+          "ClinTox↑",
+          "SIDER↑",
+          "BACE↑",
+          "HIV↑",
+          "MUV↑"
+        ],
+        [
+          "D-MPNN",
+          "0.710 ± 0.003",
+          "0.759 ± 0.007",
+          "0.906 ± 0.007",
+          "0.570 ± 0.007",
+          "0.809 ± 0.006",
+          "0.771 ± 0.005",
+          "0.786 ± 0.014"
+        ],
+        [
+          "AttentiveFP",
+          "0.663 ± 0.018",
+          "0.781 ± 0.005",
+          "0.847 ± 0.003",
+          "0.606 ± 0.032",
+          "0.784 ± 0.022",
+          "0.757 ± 0.014",
+          "0.786 ± 0.015"
+        ],
+        [
+          "N-GramRF",
+          "0.697 ± 0.006",
+          "0.743 ± 0.009",
+          "0.775 ± 0.040",
+          "0.668 ± 0.007",
+          "0.779 ± 0.015",
+          "0.772 ± 0.004",
+          "0.769 ± 0.002"
+        ],
+        [
+          "N-GramXGB",
+          "0.691 ± 0.008",
+          "0.758 ± 0.009",
+          "0.875 ± 0.027",
+          "0.655 ± 0.007",
+          "0.791 ± 0.013",
+          "0.787 ± 0.004",
+          "0.748 ± 0.002"
+        ],
+        [
+          "PretrainGNN",
+          "0.687 ± 0.013",
+          "0.781 ± 0.006",
+          "0.726 ± 0.015",
+          "0.627 ± 0.008",
+          "0.845 ± 0.007",
+          "0.799 ± 0.007",
+          "0.813 ± 0.021"
+        ],
+        [
+          "GraphMVP",
+          "0.724 ± 0.016",
+          "0.759 ± 0.005",
+          "0.791 ± 0.028",
+          "0.639 ± 0.012",
+          "0.812 ± 0.009",
+          "0.770 ± 0.012",
+          "0.777 ± 0.006"
+        ],
+        [
+          "MolCLR",
+          "0.722 ± 0.021",
+          "0.750 ± 0.002",
+          "0.912 ± 0.035",
+          "0.589 ± 0.014",
+          "0.824 ± 0.009",
+          "0.781 ± 0.005",
+          "0.796 ± 0.019"
+        ],
+        [
+          "GEM",
+          "0.724 ± 0.004",
+          "0.781 ± 0.001",
+          "0.901 ± 0.013",
+          "0.672 ± 0.004",
+          "0.856 ± 0.011",
+          "0.806 ± 0.009",
+          "0.817 ± 0.005"
+        ],
+        [
+          "Mol-GDL",
+          "0.728 ± 0.019",
+          "0.794 ± 0.005",
+          "0.966 ± 0.002",
+          "0.831 ± 0.002",
+          "0.863 ± 0.019",
+          "0.808 ± 0.007",
+          "0.675 ± 0.014"
+        ],
+        [
+          "Unimol",
+          "0.729 ± 0.006",
+          "0.796 ± 0.005",
+          "0.919 ± 0.018",
+          "0.659 ± 0.013",
+          "0.857 ± 0.002",
+          "0.808 ± 0.003",
+          "0.821 ± 0.013"
+        ],
+        [
+          "SMPT",
+          "0.734 ± 0.003",
+          "0.797 ± 0.001",
+          "0.927 ± 0.002",
+          "0.676 ± 0.050",
+          "0.873 ± 0.015",
+          "0.812 ± 0.001",
+          "0.822± 0.008"
+        ],
+        [
+          "GNN-SKAN",
+          "0.676 ± 0.014",
+          "0.747 ± 0.005",
+          "-",
+          "0.614 ± 0.005",
+          "0.747 ± 0.009",
+          "0.786 ± 0.015",
+          "-"
+        ],
+        [
+          "GraphKAN",
+          "0.731 ± 0.017",
+          "0.753 ± 0.007",
+          "0.984 ± 0.003",
+          "0.837 ± 0.001",
+          "0.823 ± 0.011",
+          "0.711 ± 0.016",
+          "0.715 ± 0.014"
+        ],
+        [
+          "KA-GNNs",
+          "0.721 ± 0.003",
+          "0.730 ± 0.012",
+          "0.972 ± 0.001",
+          "0.831 ± 0.004",
+          "0.752 ± 0.011",
+          "0.717 ± 0.018",
+          "0.701 ± 0.006"
+        ],
+        [
+          "KA-GCN",
+          "0.787 ± 0.014",
+          "0.799± 0.005",
+          "0.992 ± 0.005",
+          "0.842± 0.001",
+          "0.890 ± 0.014",
+          "0.821± 0.005",
+          "0.834 ± 0.009"
+        ],
+        [
+          "KA-GAT",
+          "0.785± 0.021",
+          "0.800 ± 0.006",
+          "0.991± 0.005",
+          "0.847 ± 0.002",
+          "0.884± 0.004",
+          "0.823 ± 0.002",
+          "0.834 ± 0.010"
+        ]
+      ],
+      "T5": [
+        [
+          "Model",
+          "Split",
+          "HLM↑",
+          "RLM↑",
+          "ER↑",
+          "Solubility↑",
+          "hPPB↑",
+          "rPPB↑"
+        ],
+        [
+          "AttentiveFP",
+          "Time",
+          "0.4377",
+          "0.4694",
+          "0.3783",
+          "0.3917",
+          "0.5843",
+          "0.4222"
+        ],
+        [
+          "N-GramRF",
+          "Time",
+          "0.3080",
+          "0.1429",
+          "0.3069",
+          "0.3739",
+          "0.3621",
+          "0.2404"
+        ],
+        [
+          "N-GramXGB",
+          "Time",
+          "0.2194",
+          "0.1839",
+          "0.3487",
+          "0.3448",
+          "0.3244",
+          "0.1651"
+        ],
+        [
+          "PretrainGNN",
+          "Time",
+          "0.3357",
+          "0.2222",
+          "0.6413",
+          "0.5498",
+          "0.7269",
+          "0.4867"
+        ],
+        [
+          "GraphMVP",
+          "Time",
+          "0.3201",
+          "0.1116",
+          "0.6107",
+          "0.4901",
+          "0.7450",
+          "0.5180"
+        ],
+        [
+          "MolCLR-GCN",
+          "Time",
+          "0.1658",
+          "0.1543",
+          "0.6227",
+          "0.3757",
+          "0.9264",
+          "0.7714"
+        ],
+        [
+          "MolCLR-GIN",
+          "Time",
+          "0.1452",
+          "0.0938",
+          "0.6192",
+          "0.3556",
+          "0.7726",
+          "0.4187"
+        ],
+        [
+          "Mol-GDL",
+          "Time",
+          "0.3101",
+          "0.3065",
+          "0.6719",
+          "0.4099",
+          "0.6771",
+          "0.6049"
+        ],
+        [
+          "GraphKAN",
+          "Time",
+          "0.1014",
+          "0.1220",
+          "0.6262",
+          "0.3009",
+          "0.8794",
+          "0.3369"
+        ],
+        [
+          "KA-GCN",
+          "Time",
+          "0.4596",
+          "0.2324",
+          "0.6204",
+          "0.5549",
+          "0.6458",
+          "0.6019"
+        ],
+        [
+          "KA-GAT",
+          "Time",
+          "0.2595",
+          "0.2775",
+          "0.7149",
+          "0.4744",
+          "0.6760",
+          "0.6523"
+        ]
+      ]
+    },
+    "comparability": "Historical pooled/test-best and DGL/PyG population differences; reference only, not same-protocol ranking."
+  }
+}

@@ -1,0 +1,7 @@
+dataset,total_molecules,train_molecules,test_molecules,rdkit_extract_s,rdkit_workers,moldeberta_extract_s,selection_single_enc_s,selection_cpu_workers,final_fit_s,test_inference_s,test_ms_per_mol,end_to_end_cold_start_s,end_to_end_cached_feat_s,peak_cpu_ram_pss_gb,selection_peak_ram_gb,fit_peak_ram_gb,peak_gpu_vram_alloc_gb,peak_gpu_vram_reserved_gb,emb_peak_vram_alloc_gb,kernel_peak_vram_alloc_gb
+bace,1512,1209,152,33.833,1,2.809,54.774,18,2.1121,0.5842,3.8435,94.11,57.47,1.87,1.87,1.334,2.387,4.275,2.219,2.387
+sider,1283,1026,129,25.54,1,1.965,283.62,18,4.189,0.0253,0.1959,315.34,287.83,3.152,3.152,1.254,2.409,4.289,2.409,2.332
+adme_hlm,3087,2223,618,44.411,1,3.064,71.075,1,1.5059,0.1503,0.2433,120.21,72.73,1.553,1.553,1.46,2.365,4.328,2.16,2.365
+tox21,7742,6193,775,95.784,1,6.418,3198.241,18,40.1501,6.024,7.7729,3346.62,3244.42,5.554,5.554,2.079,6.317,7.625,2.409,6.317
+hiv,40302,32241,4031,41.52,18,39.907,1095.074,18,29.6972,0.8616,0.2137,1207.06,1125.63,12.189,12.189,5.063,2.634,4.344,2.409,2.634
+muv,93086,74468,9309,72.15,18,34.121,5175.705,18,296.8331,1.7231,0.1851,5580.53,5474.26,30.669,30.669,9.887,2.674,4.641,1.293,2.674

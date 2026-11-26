@@ -1,0 +1,202 @@
+{
+  "scope": "Two declared baseline recipes, same registered population/metrics; no published-table ranking certification",
+  "review_status": "completed: WARN, same-family/provisional; see EXPERIMENT_AUDIT.json",
+  "relative_difference_definition": "100*(Mol-ME metric - UMSGFNet metric)/abs(UMSGFNet metric); not error reduction",
+  "summary": {
+    "new_runs": 51,
+    "reused_runs": 27,
+    "members_total": 78,
+    "finished_at": "2026-11-18T01:04:57.093281",
+    "group_stats": {
+      "4": {
+        "datasets": 7,
+        "molme_larger_ensemble_metric": 3,
+        "umsg_larger_ensemble_metric": 4,
+        "molme_larger_individual_mean": 4,
+        "umsg_larger_individual_mean": 3,
+        "mean_molme_ensemble_metric": 0.761305654980848,
+        "mean_umsg_ensemble_metric": 0.7556761020843192
+      },
+      "5": {
+        "datasets": 6,
+        "molme_larger_ensemble_metric": 5,
+        "umsg_larger_ensemble_metric": 1,
+        "molme_larger_individual_mean": 5,
+        "umsg_larger_individual_mean": 1,
+        "mean_molme_ensemble_metric": 0.7315993783691533,
+        "mean_umsg_ensemble_metric": 0.7005797288800754
+      }
+    }
+  },
+  "rows": [
+    {
+      "table": 4,
+      "dataset": "bbbp",
+      "molme_individual_mean": 0.7212744692583403,
+      "molme_individual_sd": 0.014061239285794473,
+      "umsg_individual_mean": 0.6884649848359526,
+      "umsg_individual_sd": 0.007699234380289891,
+      "molme_ensemble3": 0.7302522746071134,
+      "umsg_ensemble3": 0.6894644334160464,
+      "ensemble_difference_molme_minus_umsg": 0.04078784119106704,
+      "relative_metric_difference_percent": 5.915873134887911,
+      "mean_difference_molme_minus_umsg": 0.032809484422387625
+    },
+    {
+      "table": 4,
+      "dataset": "tox21",
+      "molme_individual_mean": 0.7668569454293171,
+      "molme_individual_sd": 0.006901307587349672,
+      "umsg_individual_mean": 0.7479834276736209,
+      "umsg_individual_sd": 0.011551648758318912,
+      "molme_ensemble3": 0.7682729349025168,
+      "umsg_ensemble3": 0.7517590936735185,
+      "ensemble_difference_molme_minus_umsg": 0.01651384122899835,
+      "relative_metric_difference_percent": 2.1966932449466516,
+      "mean_difference_molme_minus_umsg": 0.018873517755696234
+    },
+    {
+      "table": 4,
+      "dataset": "clintox",
+      "molme_individual_mean": 0.9986313868613138,
+      "molme_individual_sd": 0.0007901691640368676,
+      "umsg_individual_mean": 0.8494585182004674,
+      "umsg_individual_sd": 0.017320020579878186,
+      "molme_ensemble3": 0.9990875912408759,
+      "umsg_ensemble3": 0.8562896569820142,
+      "ensemble_difference_molme_minus_umsg": 0.14279793425886167,
+      "relative_metric_difference_percent": 16.67635864739413,
+      "mean_difference_molme_minus_umsg": 0.14917286866084645
+    },
+    {
+      "table": 4,
+      "dataset": "sider",
+      "molme_individual_mean": 0.6177070994922655,
+      "molme_individual_sd": 0.0005119834449583614,
+      "umsg_individual_mean": 0.6609397460166829,
+      "umsg_individual_sd": 0.012578909370333369,
+      "molme_ensemble3": 0.6218635719199287,
+      "umsg_ensemble3": 0.6683384456657643,
+      "ensemble_difference_molme_minus_umsg": -0.04647487374583559,
+      "relative_metric_difference_percent": -6.953793253587217,
+      "mean_difference_molme_minus_umsg": -0.043232646524417384
+    },
+    {
+      "table": 4,
+      "dataset": "bace",
+      "molme_individual_mean": 0.7645760743321719,
+      "molme_individual_sd": 0.017603004477977476,
+      "umsg_individual_mean": 0.8353077816492451,
+      "umsg_individual_sd": 0.0028750043657343656,
+      "molme_ensemble3": 0.7744773519163762,
+      "umsg_ensemble3": 0.837979094076655,
+      "ensemble_difference_molme_minus_umsg": -0.06350174216027882,
+      "relative_metric_difference_percent": -7.5779625779625865,
+      "mean_difference_molme_minus_umsg": -0.07073170731707323
+    },
+    {
+      "table": 4,
+      "dataset": "hiv",
+      "molme_individual_mean": 0.7664575754419399,
+      "molme_individual_sd": 0.025490675553423593,
+      "umsg_individual_mean": 0.8213485226663374,
+      "umsg_individual_sd": 0.0023236254203125996,
+      "molme_ensemble3": 0.7725380665619925,
+      "umsg_ensemble3": 0.8227373204689508,
+      "ensemble_difference_molme_minus_umsg": -0.05019925390695823,
+      "relative_metric_difference_percent": -6.101492257376296,
+      "mean_difference_molme_minus_umsg": -0.05489094722439747
+    },
+    {
+      "table": 4,
+      "dataset": "muv",
+      "molme_individual_mean": 0.6764466806720352,
+      "molme_individual_sd": 0.027739285108969197,
+      "umsg_individual_mean": 0.6650953178342043,
+      "umsg_individual_sd": 0.008253505490187033,
+      "molme_ensemble3": 0.6626477937171326,
+      "umsg_ensemble3": 0.6631646703072861,
+      "ensemble_difference_molme_minus_umsg": -0.0005168765901535366,
+      "relative_metric_difference_percent": -0.07794091170659544,
+      "mean_difference_molme_minus_umsg": 0.011351362837830892
+    },
+    {
+      "table": 5,
+      "dataset": "adme_hlm",
+      "molme_individual_mean": 0.6745983343006845,
+      "molme_individual_sd": 0.010154790179799896,
+      "umsg_individual_mean": 0.6466966397012585,
+      "umsg_individual_sd": 0.002850206577650411,
+      "molme_ensemble3": 0.6942094813527082,
+      "umsg_ensemble3": 0.652109432333878,
+      "ensemble_difference_molme_minus_umsg": 0.04210004901883024,
+      "relative_metric_difference_percent": 6.455979154933486,
+      "mean_difference_molme_minus_umsg": 0.02790169459942604
+    },
+    {
+      "table": 5,
+      "dataset": "adme_rlm",
+      "molme_individual_mean": 0.7265077781603754,
+      "molme_individual_sd": 0.009892717819062395,
+      "umsg_individual_mean": 0.6999828336177476,
+      "umsg_individual_sd": 0.0026704695392575284,
+      "molme_ensemble3": 0.7384687601509453,
+      "umsg_ensemble3": 0.7067419908428936,
+      "ensemble_difference_molme_minus_umsg": 0.03172676930805174,
+      "relative_metric_difference_percent": 4.489158663151302,
+      "mean_difference_molme_minus_umsg": 0.02652494454262777
+    },
+    {
+      "table": 5,
+      "dataset": "adme_mdr1_er",
+      "molme_individual_mean": 0.8002889208886422,
+      "molme_individual_sd": 0.016659514965217215,
+      "umsg_individual_mean": 0.7651350116346879,
+      "umsg_individual_sd": 0.003499871332556178,
+      "molme_ensemble3": 0.81541394837542,
+      "umsg_ensemble3": 0.7694388474251906,
+      "ensemble_difference_molme_minus_umsg": 0.045975100950229386,
+      "relative_metric_difference_percent": 5.975146836435154,
+      "mean_difference_molme_minus_umsg": 0.03515390925395434
+    },
+    {
+      "table": 5,
+      "dataset": "adme_sol",
+      "molme_individual_mean": 0.5807421031171941,
+      "molme_individual_sd": 0.024729258821829914,
+      "umsg_individual_mean": 0.612992590392079,
+      "umsg_individual_sd": 0.01289679068717703,
+      "molme_ensemble3": 0.5986294563978649,
+      "umsg_ensemble3": 0.6179081058448694,
+      "ensemble_difference_molme_minus_umsg": -0.019278649447004526,
+      "relative_metric_difference_percent": -3.119986493888879,
+      "mean_difference_molme_minus_umsg": -0.03225048727488489
+    },
+    {
+      "table": 5,
+      "dataset": "adme_hppb",
+      "molme_individual_mean": 0.7853690685567317,
+      "molme_individual_sd": 0.008679378760940425,
+      "umsg_individual_mean": 0.7508314405414525,
+      "umsg_individual_sd": 0.00534602442069237,
+      "molme_ensemble3": 0.8032485223680924,
+      "umsg_ensemble3": 0.7578547470655013,
+      "ensemble_difference_molme_minus_umsg": 0.045393775302591144,
+      "relative_metric_difference_percent": 5.989772509621527,
+      "mean_difference_molme_minus_umsg": 0.034537628015279265
+    },
+    {
+      "table": 5,
+      "dataset": "adme_rppb",
+      "molme_individual_mean": 0.7200612605267817,
+      "molme_individual_sd": 0.008267065598480663,
+      "umsg_individual_mean": 0.6875757417717575,
+      "umsg_individual_sd": 0.010024081885980503,
+      "molme_ensemble3": 0.7396261015698892,
+      "umsg_ensemble3": 0.6994252497681195,
+      "ensemble_difference_molme_minus_umsg": 0.04020085180176969,
+      "relative_metric_difference_percent": 5.74769810141934,
+      "mean_difference_molme_minus_umsg": 0.032485518755024145
+    }
+  ]
+}

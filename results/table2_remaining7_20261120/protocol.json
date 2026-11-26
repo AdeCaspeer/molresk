@@ -1,0 +1,270 @@
+{
+  "comparison": "MolResK Table 2 same-split classification, seven additional methods",
+  "datasets": [
+    "bbbp",
+    "tox21",
+    "clintox",
+    "sider",
+    "bace",
+    "hiv",
+    "muv"
+  ],
+  "models": [
+    "dmpnn",
+    "attentivefp",
+    "pretraingnn",
+    "molclr_gin",
+    "smpt",
+    "unimol",
+    "ka_gcn"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "tuning_seed": 42,
+  "candidate_order": [
+    "c0",
+    "c1"
+  ],
+  "cohort_source": "table2_ka_gat_gem_20261120",
+  "split": "Use every ordered train, val and test raw molecular row, observed target and missingness mask of the previous Table 2 comparison; retain all registered rows.",
+  "selection": "For each dataset and each model, run both registered configurations at seed 42. Select by validation observed-endpoint macro ROC-AUC recomputed from archived predictions; ties prefer c0. Use that configuration at seeds 43 and 44. Each seed keeps the earliest best validation epoch. Do not merge train and val. Score test only from the selected checkpoints after lock.",
+  "metric": "Compute each endpoint ROC-AUC on measured positive and negative observations only, equal average across eligible endpoints. Average three seed metrics (not ensemble predictions) and report sample SD (ddof=1).",
+  "model_settings": {
+    "dmpnn": {
+      "identity": "Chemprop v1 directed bond D-MPNN",
+      "configs": {
+        "c0": {
+          "lr": 0.0003,
+          "head_lr": 0.0003
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 50,
+        "patience": 10
+      },
+      "overrides": {
+        "hiv": {
+          "batch": 64,
+          "epochs": 25,
+          "patience": 5
+        },
+        "muv": {
+          "batch": 64,
+          "epochs": 25,
+          "patience": 5
+        }
+      }
+    },
+    "attentivefp": {
+      "identity": "Xiong AttentiveFP supervised atom/bond and molecular attention",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 50,
+        "patience": 10
+      },
+      "overrides": {
+        "hiv": {
+          "batch": 64,
+          "epochs": 25,
+          "patience": 5
+        },
+        "muv": {
+          "batch": 64,
+          "epochs": 25,
+          "patience": 5
+        }
+      }
+    },
+    "pretraingnn": {
+      "identity": "Hu GIN Supervised + ContextPred",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 40,
+        "patience": 8
+      },
+      "overrides": {
+        "hiv": {
+          "batch": 128,
+          "epochs": 20,
+          "patience": 5
+        },
+        "muv": {
+          "batch": 128,
+          "epochs": 20,
+          "patience": 5
+        }
+      },
+      "pretrained": {
+        "repo": "snap-stanford/pretrain-gnns",
+        "path": "chem/model_gin/supervised_contextpred.pth",
+        "git_blob_sha1": "f2b12b211eace32c070c241b5047484f8fec9b7a"
+      }
+    },
+    "molclr_gin": {
+      "identity": "Wang MolCLR GIN",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.001
+        },
+        "c1": {
+          "lr": 0.0005,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 64,
+        "epochs": 40,
+        "patience": 8
+      },
+      "overrides": {
+        "hiv": {
+          "batch": 128,
+          "epochs": 20,
+          "patience": 5
+        },
+        "muv": {
+          "batch": 128,
+          "epochs": 20,
+          "patience": 5
+        }
+      },
+      "pretrained": {
+        "repo": "yuyangw/MolCLR",
+        "path": "ckpt/pretrained_gin/checkpoints/model.pth",
+        "git_blob_sha1": "c2a023174f04cd5f9d94c697cad2a0cbb2e1ab2b"
+      }
+    },
+    "ka_gcn": {
+      "identity": "Li four-layer KA-GCN, Fourier grid 1, use_bias=True",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.0003,
+          "head_lr": 0.0003
+        }
+      },
+      "defaults": {
+        "batch": 128,
+        "epochs": 50,
+        "patience": 10
+      },
+      "overrides": {
+        "hiv": {
+          "batch": 128,
+          "epochs": 25,
+          "patience": 5
+        },
+        "muv": {
+          "batch": 128,
+          "epochs": 25,
+          "patience": 5
+        }
+      }
+    },
+    "smpt": {
+      "identity": "SMPT ab_ba_da L8 epoch50",
+      "configs": {
+        "c0": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        },
+        "c1": {
+          "lr": 0.001,
+          "head_lr": 0.001
+        }
+      },
+      "defaults": {
+        "batch": 32,
+        "epochs": 40,
+        "patience": 8
+      },
+      "overrides": {
+        "hiv": {
+          "batch": 128,
+          "epochs": 20,
+          "patience": 5
+        },
+        "muv": {
+          "batch": 128,
+          "epochs": 20,
+          "patience": 5
+        },
+        "tox21": {
+          "batch": 128
+        }
+      },
+      "pretrained": {
+        "repo": "liyishuilys/SMPT",
+        "path": "SMPT/pretrained_models/zinc_[ab_ba_da]_bs512_lr0.001_dr0.2/epoch50.pdparams",
+        "sha256": "dbc49511344f124b0af0ab763f4898665dc632476b51b217193e7eeb358a8cf5"
+      }
+    },
+    "unimol": {
+      "identity": "Uni-Mol v1 molecule-no-h 20220816",
+      "configs": {
+        "c0": {
+          "lr": 0.00003,
+          "head_lr": 0.00003
+        },
+        "c1": {
+          "lr": 0.0001,
+          "head_lr": 0.0001
+        }
+      },
+      "defaults": {
+        "batch": 32,
+        "epochs": 30,
+        "patience": 6
+      },
+      "overrides": {
+        "hiv": {
+          "batch": 32,
+          "epochs": 20,
+          "patience": 5
+        },
+        "muv": {
+          "batch": 32,
+          "epochs": 20,
+          "patience": 5
+        }
+      },
+      "pretrained": {
+        "repo": "dptech/Uni-Mol-Models",
+        "path": "mol_pre_no_h_220816.pt",
+        "sha256": "da27196af09a8c6d089e10b7764b6a716bcc33da227fc118f5b45b0e484585e9"
+      }
+    }
+  }
+}

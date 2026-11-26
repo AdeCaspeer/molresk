@@ -1,0 +1,20 @@
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated processed descriptors/fingerprints & frozen embedding caches
+# (Reconstructible via `python train_eval.py --stage prepare`)
+data/processed/
+data/cache/
+models/
+
+# Local logs / OS files
+*.log
+.DS_Store
+Thumbs.db
+.env

@@ -1,0 +1,186 @@
+{
+  "disclosure_only": true,
+  "training_predictions_or_selection_changed": false,
+  "original_adaptations_sha256": "da84c84c196a7f01fb7cd277e53c6e55c10f0b62776670ab60b764be9e17f62f",
+  "registered_population": [
+    {
+      "dataset": "bbbp",
+      "metadata_path": "cobgt_v2/data/bbbp/metadata.json",
+      "metadata_sha256": "4dd82fcf504732e5a1834b1c8cc0f101adebaa2345739fd9e6bc0aa7708bcae1",
+      "metadata_raw_rows": 2039,
+      "registered_rows": 1966,
+      "historical_exclusions": 73
+    },
+    {
+      "dataset": "tox21",
+      "metadata_path": "cobgt_v2/data/tox21/metadata.json",
+      "metadata_sha256": "2f2cb3b96fbcb1400066832fc643758154ee03a377942ae08db4f906dba8e40b",
+      "metadata_raw_rows": 7831,
+      "registered_rows": 7742,
+      "historical_exclusions": 89
+    },
+    {
+      "dataset": "clintox",
+      "metadata_path": "cobgt_v2/data/clintox/metadata.json",
+      "metadata_sha256": "9fcf04246de26be5b3f06ef50b6e028ada99c3a7efe577441e1c2eb0256fd7ad",
+      "metadata_raw_rows": 1477,
+      "registered_rows": 1447,
+      "historical_exclusions": 30
+    },
+    {
+      "dataset": "sider",
+      "metadata_path": "cobgt_v2/data/sider/metadata.json",
+      "metadata_sha256": "e91e6cc65cf25cb1dd51bc313a27a95372b3bf6454bc056a01a004bacb66be1f",
+      "metadata_raw_rows": 1427,
+      "registered_rows": 1283,
+      "historical_exclusions": 144
+    },
+    {
+      "dataset": "bace",
+      "metadata_path": "cobgt_v2/data/bace/metadata.json",
+      "metadata_sha256": "00cdaec1053138ca5b8e7da295148cb099278b85b18d75bded8e8572041eb850",
+      "metadata_raw_rows": 1513,
+      "registered_rows": 1512,
+      "historical_exclusions": 1
+    },
+    {
+      "dataset": "hiv",
+      "metadata_path": "cobgt_v2/data/hiv/metadata.json",
+      "metadata_sha256": "914312b56a506c51eb4df063dd24c9c42b6fd0de61fdc8c20256bd92fbfee416",
+      "metadata_raw_rows": 41127,
+      "registered_rows": 40302,
+      "historical_exclusions": 825
+    },
+    {
+      "dataset": "muv",
+      "metadata_path": "cobgt_v2/data/muv/metadata.json",
+      "metadata_sha256": "e83896f66f32c95e4f18d8749910d2097e9b4cda90629d7f120f85d5f9d7a964",
+      "metadata_raw_rows": 93087,
+      "registered_rows": 93086,
+      "historical_exclusions": 1
+    },
+    {
+      "dataset": "adme_hlm",
+      "metadata_path": "cobgt_v2_reg/data/adme_hlm/metadata.json",
+      "metadata_sha256": "fcdb68aab4c09cea08c949a833c9204c9abd142baaa6b43120234b6f03c0f60a",
+      "metadata_raw_rows": 3087,
+      "registered_rows": 3087,
+      "historical_exclusions": 0
+    },
+    {
+      "dataset": "adme_rlm",
+      "metadata_path": "cobgt_v2_reg/data/adme_rlm/metadata.json",
+      "metadata_sha256": "198a4489010a4a6fc51148271dd9c018c2a0818251117e9be0596adc240b558b",
+      "metadata_raw_rows": 3054,
+      "registered_rows": 3053,
+      "historical_exclusions": 1
+    },
+    {
+      "dataset": "adme_mdr1_er",
+      "metadata_path": "cobgt_v2_reg/data/adme_mdr1_er/metadata.json",
+      "metadata_sha256": "0dc3b0cbdc9bc2de46e3f2a8b1d76e7059c9398553144c2bcfe5c8af7468ac3c",
+      "metadata_raw_rows": 2642,
+      "registered_rows": 2642,
+      "historical_exclusions": 0
+    },
+    {
+      "dataset": "adme_sol",
+      "metadata_path": "cobgt_v2_reg/data/adme_sol/metadata.json",
+      "metadata_sha256": "a112654a4144527bcc0b8ccb726486a851a592dd4b5b44fd799e79f3ab4daa1b",
+      "metadata_raw_rows": 2173,
+      "registered_rows": 2173,
+      "historical_exclusions": 0
+    },
+    {
+      "dataset": "adme_hppb",
+      "metadata_path": "cobgt_v2_reg/data/adme_hppb/metadata.json",
+      "metadata_sha256": "e9c5d4023c1afacbdcea4bc34a631b9f92ec5fda7159422b8727255c412aab05",
+      "metadata_raw_rows": 1808,
+      "registered_rows": 1808,
+      "historical_exclusions": 0
+    },
+    {
+      "dataset": "adme_rppb",
+      "metadata_path": "cobgt_v2_reg/data/adme_rppb/metadata.json",
+      "metadata_sha256": "a2a9ed6a5c06a52c288ca3bdb180d05967c20a45051955dfc0d81d9c36ec8cef",
+      "metadata_raw_rows": 885,
+      "registered_rows": 885,
+      "historical_exclusions": 0
+    }
+  ],
+  "molme_encoder": {
+    "actual_max_length": 256,
+    "native_class_default_max_length": 512,
+    "post_run_omission_disclosure": true,
+    "affected_rows_by_dataset": {
+      "bbbp": 1,
+      "tox21": 7,
+      "clintox": 1,
+      "sider": 5,
+      "bace": 0,
+      "hiv": 5,
+      "muv": 0,
+      "adme_hlm": 0,
+      "adme_rlm": 0,
+      "adme_mdr1_er": 0,
+      "adme_sol": 0,
+      "adme_hppb": 0,
+      "adme_rppb": 0
+    },
+    "affected_rows_total": 19
+  },
+  "classification_evaluable_tasks": {
+    "bbbp": {
+      "train": 1,
+      "val": 1,
+      "test": 1
+    },
+    "tox21": {
+      "train": 12,
+      "val": 12,
+      "test": 12
+    },
+    "clintox": {
+      "train": 2,
+      "val": 2,
+      "test": 2
+    },
+    "sider": {
+      "train": 27,
+      "val": 27,
+      "test": 27
+    },
+    "bace": {
+      "train": 1,
+      "val": 1,
+      "test": 1
+    },
+    "hiv": {
+      "train": 1,
+      "val": 1,
+      "test": 1
+    },
+    "muv": {
+      "train": 17,
+      "val": 16,
+      "test": 15
+    }
+  },
+  "inherited_canonical_overlap": {
+    "adme_mdr1_er": {
+      "train_val": 0,
+      "train_test": 1,
+      "val_test": 0
+    },
+    "adme_hppb": {
+      "train_val": 2,
+      "train_test": 2,
+      "val_test": 1
+    },
+    "adme_rppb": {
+      "train_val": 0,
+      "train_test": 5,
+      "val_test": 0
+    }
+  }
+}
