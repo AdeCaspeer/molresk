@@ -195,10 +195,12 @@ def main() -> None:
         if args.distilbert_model:
             mlm_out = CACHE_DIR / f"distilbert_mlm_{ds}.npz"
             if not mlm_out.exists() or args.force:
+                t1 = time.time()
                 emb_d = extract_foundation_embeddings(
-                    canonical, model_dir=args.distilbert_model, max_length=128, device=args.device, is_distilbert=True
+                    canonical, model_dir=args.distilbert_model, max_length=512, device=args.device, is_distilbert=True
                 )
-                np.savez_compressed(mlm_out, u=emb_d["u"])
+                np.savez_compressed(mlm_out, u=emb_d["u"], pct_truncated=emb_d["pct_truncated"])
+                print(f"  [{ds:13s}] Cached DistilBERT-MLM embeddings {emb_d['u'].shape} (max_length=512) [{time.time()-t1:.1f}s]", flush=True)
 
         if args.chemeleon_ckpt:
             che_out = CACHE_DIR / f"chemeleon_{ds}.npz"

@@ -131,6 +131,8 @@ def run_r001_cache_all(device: torch.device) -> dict:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     moldeberta_dir = MOLME_ROOT / "MolDeBERTa-base-123M-mtr"
     distilbert_dir = MOLME_ROOT / "model_pth" / "bert-base-uncased"
+    moldeberta_ref = str(moldeberta_dir) if moldeberta_dir.exists() else "SaeedLab/MolDeBERTa-base-123M-mtr"
+    distilbert_ref = str(distilbert_dir) if distilbert_dir.exists() else "distilbert-base-uncased"
 
     report = {"moldeberta_mtr": {}, "distilbert_mlm": {}}
     for ds in ALL_13_DATASETS:
@@ -151,7 +153,8 @@ def run_r001_cache_all(device: torch.device) -> dict:
             else:
                 p_mtr.unlink()
         if not p_mtr.exists():
-            res = extract_encoder_embeddings(smiles, moldeberta_dir, max_length=128, device=device, batch_size=512, is_distilbert=False)
+            from molresk import extract_foundation_embeddings
+            res = extract_foundation_embeddings(smiles, moldeberta_ref, max_length=128, device=device, batch_size=512, is_distilbert=False)
             np.savez_compressed(p_mtr, u=res["u"], pct_truncated=res["pct_truncated"])
             report["moldeberta_mtr"][ds] = {
                 "status": "extracted",
@@ -175,7 +178,8 @@ def run_r001_cache_all(device: torch.device) -> dict:
             else:
                 p_mlm.unlink()
         if not p_mlm.exists():
-            res = extract_encoder_embeddings(smiles, distilbert_dir, max_length=512, device=device, batch_size=512, is_distilbert=True)
+            from molresk import extract_foundation_embeddings
+            res = extract_foundation_embeddings(smiles, distilbert_ref, max_length=512, device=device, batch_size=512, is_distilbert=True)
             np.savez_compressed(p_mlm, u=res["u"], pct_truncated=res["pct_truncated"])
             report["distilbert_mlm"][ds] = {
                 "status": "extracted",

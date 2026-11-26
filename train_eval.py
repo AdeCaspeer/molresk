@@ -8,14 +8,13 @@ Accompanies:
 
 Supported Stages:
   1. `summary` (default):
-     Print the manuscript benchmark tables (7 MoleculeNet scaffold-split
-     classification benchmarks + 6 Biogen ADME chronological regression
-     benchmarks + 30-split repeated scaffold tests) from `results/`.
+     Print Main Text Tables 2, 3, 4, and 5 together with the Section 3.4
+     cross-encoder & multitask summary directly from `results/`.
   2. `prepare`:
      Build RDKit 210-D descriptors + 4290-D five-view structural features
      (`data/processed/`) and extract frozen pretrained embeddings
-     (`data/cache/`) directly from the archived raw CSVs (`data/raw/`) and
-     fixed canonical split indices (`data/splits/`).
+     (`data/cache/`: MolDeBERTa max_length=128, DistilBERT max_length=512,
+     2D CheMeleon) directly from `data/raw/` and `data/splits/`.
   3. `fit_eval`:
      Fit and evaluate default `MolResK` (or `MolResK-MTL` via `--multitask`)
      under strict leak-free out-of-fold + validation model selection across
@@ -27,12 +26,13 @@ Supported Stages:
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import subprocess
 import sys
 import time
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict, List, Tuple
 
 import numpy as np
 import torch
@@ -63,79 +63,159 @@ BENCH_DIR = ROOT / "benchmarks"
 
 CLS_ORDER = ["bbbp", "tox21", "clintox", "sider", "bace", "hiv", "muv"]
 REG_ORDER = ["adme_hlm", "adme_rlm", "adme_mdr1_er", "adme_sol", "adme_hppb", "adme_rppb"]
+M4_ORDER = ["bace", "bbbp", "clintox", "sider", "adme_hppb", "adme_rppb"]
+
+
+def _load_external_csv(csv_path: Path) -> Dict[Tuple[str, str], Tuple[float, float]]:
+    out: Dict[Tuple[str, str], Tuple[float, float]] = {}
+    with open(csv_path, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            out[(row["model"], row["dataset"])] = (float(row["mean"]), float(row["sd"]))
+    return out
+
+
+def _load_molme_umsg_csv(csv_path: Path) -> Dict[Tuple[str, str], Tuple[float, float]]:
+    out: Dict[Tuple[str, str], Tuple[float, float]] = {}
+    with open(csv_path, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            out[(row["model"], row["dataset"])] = (
+                float(row["individual_mean"]),
+                float(row["individual_sample_sd"]),
+            )
+    return out
 
 
 def print_manuscript_summary() -> None:
-    """Print exact benchmark summary tables from `results/supplement_v2_20261123/`."""
-    u_path = RESULTS_DIR / "supplement_v2_20261123" / "unified_13task_v2.json"
-    tab_path = RESULTS_DIR / "supplement_v2_20261123" / "tabular_and_shrinkage_v2.json"
-    m4_path = RESULTS_DIR / "supplement_v2_20261123" / "m4_multisplit_30_pure_scaffold_v2.json"
-    base_path = RESULTS_DIR / "baseline_survey_20261117" / "FINAL_COMPARISON.json"
+    """Print Main Text Tables 2, 3, 4, and 5 + Cross-Encoder/MTL summary from `results/`."""
+    sup_dir = RESULTS_DIR / "supplement_v2_20261123"
+    u = json.loads((sup_dir / "unified_13task_v2.json").read_text(encoding="utf-8"))
+    tab = json.loads((sup_dir / "tabular_and_shrinkage_v2.json").read_text(encoding="utf-8"))
+    m4 = json.loads((sup_dir / "m4_multisplit_30_pure_scaffold_v2.json").read_text(encoding="utf-8"))
 
-    if not u_path.exists():
-        raise FileNotFoundError(f"Missing summary JSON: {u_path}")
+    ext_cls: Dict[Tuple[str, str], Tuple[float, float]] = {}
+    ext_cls.update(_load_external_csv(RESULTS_DIR / "table2_remaining7_20261120" / "table2_scores.csv"))
+    ext_cls.update(_load_external_csv(RESULTS_DIR / "table2_ka_gat_gem_20261120" / "table2_scores.csv"))
+    molme_umsg = _load_molme_umsg_csv(RESULTS_DIR / "baseline_survey_20261117" / "SCORES.csv")
+    for m_key in ("umsg", "molme"):
+        for d in CLS_ORDER:
+            ext_cls[(m_key, d)] = molme_umsg[(m_key, d)]
 
-    u = json.loads(u_path.read_text(encoding="utf-8"))
-    tab = json.loads(tab_path.read_text(encoding="utf-8")) if tab_path.exists() else {}
-    m4 = json.loads(m4_path.read_text(encoding="utf-8")) if m4_path.exists() else {}
-    base = json.loads(base_path.read_text(encoding="utf-8")) if base_path.exists() else {"rows": []}
-    base_by_ds = {r["dataset"]: r for r in base.get("rows", [])}
+    ext_reg = _load_external_csv(RESULTS_DIR / "table3_adme_20261122" / "table3_scores.csv")
+    for d in REG_ORDER:
+        ext_reg[("molme", d)] = molme_umsg[("molme", d)]
 
     st = u["single_and_cross_encoder"]
     mtl_cls = u["mtl_cls_table4"]
     mtl_reg = u["mtl_adme_table5"]
-    tab_13 = tab.get("tabular_13tasks", {})
+    tab_13 = tab["tabular_13tasks"]
 
-    def fmt_row(label: str, vals: List[float]) -> str:
+    def fmt_ext(label: str, pairs: List[Tuple[float, float]]) -> str:
+        mean_v = float(np.mean([p[0] for p in pairs]))
+        cells = " | ".join(f"{m:.4f}±{s:.4f}" for m, s in pairs)
+        return f"| {label:36s} | {cells} | **{mean_v:.4f}** |"
+
+    def fmt_det(label: str, vals: List[float], width_cell: int = 13) -> str:
         mean_v = float(np.mean(vals))
-        return f"| {label:42s} | " + " | ".join(f"{v:.4f}" for v in vals) + f" | **{mean_v:.4f}** |"
+        cells = " | ".join(f"{v:.4f}".rjust(width_cell) for v in vals)
+        return f"| {label:36s} | {cells} | **{mean_v:.4f}** |"
 
-    print("\n=== Table 2: MoleculeNet Scaffold-Split Classification (Observed Macro ROC-AUC ↑) ===")
-    print("| Method                                     | " + " | ".join(f"{d:6s}" for d in CLS_ORDER) + " | 7-Task Mean |")
-    print("|" + "-" * 44 + "|" + "|".join(["--------"] * 7) + "|-------------|")
-    if all(d in base_by_ds for d in CLS_ORDER):
-        print(fmt_row("UMSGFNet (3-seed single-member mean)", [base_by_ds[d]["umsg_individual_mean"] for d in CLS_ORDER]))
-        print(fmt_row("Mol-ME (3-seed single-member mean)", [base_by_ds[d]["molme_individual_mean"] for d in CLS_ORDER]))
-    if all(d in tab_13 for d in CLS_ORDER):
-        print(fmt_row("L2-LogReg (Desc + 5-View FP + MFM)", [tab_13[d]["scores"]["Ridge_LogReg_Full"] for d in CLS_ORDER]))
-        print(fmt_row("HistGBM (Desc + 5-View FP + MFM)", [tab_13[d]["scores"]["HistGBM_Compressed"] for d in CLS_ORDER]))
-    print(fmt_row("Linear MFM-PLS", [st[d]["scores"]["Linear_MFM_PLS"] for d in CLS_ORDER]))
-    print(fmt_row("Classical binary B * T_bin", [st[d]["scores"]["Exact_B_Tbin"] for d in CLS_ORDER]))
-    print(fmt_row("Classical multiview K_base (eta=0)", [st[d]["scores"]["Exact_B_TMV"] for d in CLS_ORDER]))
-    print(fmt_row("MolResK (Default, 1D MolDeBERTa-mtr)", [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in CLS_ORDER]))
-    print(fmt_row("MolResK (1D DistilBERT-MLM)", [st[d]["scores"]["MolResK_1D_DistilBERT"] for d in CLS_ORDER]))
-    print(fmt_row("MolResK (2D CheMeleon)", [st[d]["scores"]["MolResK_2D_CheMeleon"] for d in CLS_ORDER]))
-    print(fmt_row("MolResK (1D + 2D Dual-Encoder)", [st[d]["scores"]["MolResK_Dual_1D_2D"] for d in CLS_ORDER]))
-    print(fmt_row("MolResK-MTL (Nested OOF Coupled)", [mtl_cls[d]["scores"]["MolResK_MTL"] for d in CLS_ORDER]))
+    # --- Main Text Table 2 ---
+    print("\n=== Table 2: MoleculeNet Classification Performance (Test Observed Macro ROC-AUC ↑) ===")
+    print("| Method                               | " + " | ".join(f"{d.upper():>13s}" for d in CLS_ORDER) + " | 7-Task Mean |")
+    print("|" + "-" * 38 + "|" + "|".join(["-" * 15] * 7) + "|-------------|")
+    cls_ext_rows = [
+        ("D-MPNN", "dmpnn"),
+        ("AttentiveFP", "attentivefp"),
+        ("PretrainGNN", "pretraingnn"),
+        ("GEM", "gem"),
+        ("MolCLR-GIN", "molclr_gin"),
+        ("Uni-Mol v1", "unimol"),
+        ("SMPT (Epoch 50)", "smpt"),
+        ("KA-GCN", "ka_gcn"),
+        ("KA-GAT", "ka_gat"),
+        ("UMSGFNet", "umsg"),
+        ("Mol-ME", "molme"),
+    ]
+    for disp, key in cls_ext_rows:
+        print(fmt_ext(disp, [ext_cls[(key, d)] for d in CLS_ORDER]))
+    print(fmt_det("MolResK (Default, MolDeBERTa-mtr)", [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in CLS_ORDER]))
+    print(fmt_det("MolResK (1D+2D Dual-Encoder)", [st[d]["scores"]["MolResK_Dual_1D_2D"] for d in CLS_ORDER]))
 
-    print("\n=== Table 3: Biogen ADME Time-Split Regression (Pearson r ↑) ===")
-    print("| Method                                     | " + " | ".join(f"{d.replace('adme_', ''):6s}" for d in REG_ORDER) + " | 6-Task Mean |")
-    print("|" + "-" * 44 + "|" + "|".join(["--------"] * 6) + "|-------------|")
-    if all(d in base_by_ds for d in REG_ORDER):
-        print(fmt_row("UMSGFNet (3-seed single-member mean)", [base_by_ds[d]["umsg_individual_mean"] for d in REG_ORDER]))
-        print(fmt_row("Mol-ME (3-seed single-member mean)", [base_by_ds[d]["molme_individual_mean"] for d in REG_ORDER]))
-    if all(d in tab_13 for d in REG_ORDER):
-        print(fmt_row("Ridge (Desc + 5-View FP + MFM)", [tab_13[d]["scores"]["Ridge_LogReg_Full"] for d in REG_ORDER]))
-        print(fmt_row("HistGBM (Desc + 5-View FP + MFM)", [tab_13[d]["scores"]["HistGBM_Compressed"] for d in REG_ORDER]))
-    print(fmt_row("Linear MFM-PLS", [st[d]["scores"]["Linear_MFM_PLS"] for d in REG_ORDER]))
-    print(fmt_row("Classical binary B * T_bin", [st[d]["scores"]["Exact_B_Tbin"] for d in REG_ORDER]))
-    print(fmt_row("Classical multiview K_base (eta=0)", [st[d]["scores"]["Exact_B_TMV"] for d in REG_ORDER]))
-    print(fmt_row("MolResK (Default, 1D MolDeBERTa-mtr)", [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in REG_ORDER]))
-    print(fmt_row("MolResK (1D DistilBERT-MLM)", [st[d]["scores"]["MolResK_1D_DistilBERT"] for d in REG_ORDER]))
-    print(fmt_row("MolResK (2D CheMeleon)", [st[d]["scores"]["MolResK_2D_CheMeleon"] for d in REG_ORDER]))
-    print(fmt_row("MolResK (1D + 2D Dual-Encoder)", [st[d]["scores"]["MolResK_Dual_1D_2D"] for d in REG_ORDER]))
-    print(fmt_row("MolResK-MTL (6-Endpoint Time-Forward)", [mtl_reg[d]["scores"]["MolResK_MTL"] for d in REG_ORDER]))
+    # --- Main Text Table 3 ---
+    print("\n=== Table 3: Biogen ADME Time-Split Regression Performance (Test Pearson r ↑) ===")
+    print("| Method                               | " + " | ".join(f"{d.replace('adme_', '').upper():>13s}" for d in REG_ORDER) + " | 6-Task Mean |")
+    print("|" + "-" * 38 + "|" + "|".join(["-" * 15] * 6) + "|-------------|")
+    reg_ext_rows = [
+        ("AttentiveFP", "attentivefp"),
+        ("PretrainGNN", "pretraingnn"),
+        ("MolCLR-GCN", "molclr_gcn"),
+        ("GraphMVP", "graphmvp"),
+        ("Mol-GDL", "molgdl"),
+        ("GraphKAN", "graphkan"),
+        ("KA-GCN", "ka_gcn"),
+        ("KA-GAT", "ka_gat"),
+        ("UMSGFNet", "umsg"),
+        ("Mol-ME", "molme"),
+    ]
+    for disp, key in reg_ext_rows:
+        print(fmt_ext(disp, [ext_reg[(key, d)] for d in REG_ORDER]))
+    print(fmt_det("MolResK (Default, MolDeBERTa-mtr)", [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in REG_ORDER]))
+    print(fmt_det("MolResK (1D+2D Dual-Encoder)", [st[d]["scores"]["MolResK_Dual_1D_2D"] for d in REG_ORDER]))
 
-    if "paired_wilcoxon_comparisons" in m4:
-        w = m4["paired_wilcoxon_comparisons"]
-        print("\n=== Table 4: 30 Repeated Bemis-Murcko Scaffold Splits (6 Datasets × 5 Independent Resplits) ===")
-        for k, v in w.items():
-            if isinstance(v, dict) and "mean_delta_30" in v:
-                print(
-                    f"  {k:30s}: mean delta = {v['mean_delta_30']:+.4f} "
-                    f"(W/T/L = {v['wins_30']}/{v['ties_30']}/{v['losses_30']}), "
-                    f"one-sided Wilcoxon p = {v.get('wilcoxon_p_one_sided_30', float('nan')):.2e}"
-                )
+    # --- Main Text Table 4 ---
+    print("\n=== Table 4: Predictive Performance Across 30 Repeated Bemis-Murcko Scaffold Splits ===")
+    print("| Method                               | " + " | ".join(f"{d:>13s}" for d in M4_ORDER) + " | 30-Split Mean |")
+    print("|" + "-" * 38 + "|" + "|".join(["-" * 15] * 6) + "|---------------|")
+    m4_rows = [
+        ("Linear MFM-PLS (Pretrained Probe)", "Linear_MFM_PLS"),
+        ("Ridge / L2-LogReg (Matched Full)", "Ridge_LogReg_Full"),
+        ("HistGBM (Compressed Features)", "HistGBM_Compressed"),
+        ("Classical Binary Kernel B * T_bin", "Exact_B_Tbin"),
+        ("Classical Multiview K_base", "Exact_B_TMV"),
+        ("MolResK (Default Single-Task)", "MolResK_SoftLam"),
+        ("MolResK-MTL (Multitask)", "MolResK_MTL_SoftLam"),
+    ]
+    for disp, key in m4_rows:
+        pairs = [
+            (m4["datasets"][d]["summary_5split"][key]["mean"], m4["datasets"][d]["summary_5split"][key]["sd_sample"])
+            for d in M4_ORDER
+        ]
+        mean_30 = float(m4["overall_30_means"][key])
+        cells = " | ".join(f"{mv:.4f}±{sv:.4f}" for mv, sv in pairs)
+        print(f"| {disp:36s} | {cells} | **{mean_30:.4f}**    |")
+
+    # --- Main Text Table 5 ---
+    print("\n=== Table 5: Feature-Matched Tabular Baselines and Classical Kernel Controls ===")
+    print("[Top Panel: MoleculeNet Classification (ROC-AUC ↑)]")
+    print("| Method                               | " + " | ".join(f"{d.upper():>7s}" for d in CLS_ORDER) + " | 7-Task Mean |")
+    print("|" + "-" * 38 + "|" + "|".join(["-" * 9] * 7) + "|-------------|")
+    print(fmt_det("L2-LogReg (Matched Full Features)", [tab_13[d]["scores"]["Ridge_LogReg_Full"] for d in CLS_ORDER], 7))
+    print(fmt_det("HistGBM (Compressed Features)", [tab_13[d]["scores"]["HistGBM_Compressed"] for d in CLS_ORDER], 7))
+    print(fmt_det("Linear MFM-PLS (Pretrained Probe)", [st[d]["scores"]["Linear_MFM_PLS"] for d in CLS_ORDER], 7))
+    print(fmt_det("Classical Binary Kernel B * T_bin", [st[d]["scores"]["Exact_B_Tbin"] for d in CLS_ORDER], 7))
+    print(fmt_det("Classical Multiview K_base (eta=0)", [st[d]["scores"]["Exact_B_TMV"] for d in CLS_ORDER], 7))
+    print(fmt_det("MolResK (Default, MolDeBERTa-mtr)", [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in CLS_ORDER], 7))
+
+    print("\n[Bottom Panel: Biogen ADME Regression (Pearson r ↑)]")
+    print("| Method                               | " + " | ".join(f"{d.replace('adme_', '').upper():>7s}" for d in REG_ORDER) + " | 6-Task Mean |")
+    print("|" + "-" * 38 + "|" + "|".join(["-" * 9] * 6) + "|-------------|")
+    print(fmt_det("Ridge (Matched Full Features)", [tab_13[d]["scores"]["Ridge_LogReg_Full"] for d in REG_ORDER], 7))
+    print(fmt_det("HistGBM (Compressed Features)", [tab_13[d]["scores"]["HistGBM_Compressed"] for d in REG_ORDER], 7))
+    print(fmt_det("Linear MFM-PLS (Pretrained Probe)", [st[d]["scores"]["Linear_MFM_PLS"] for d in REG_ORDER], 7))
+    print(fmt_det("Classical Binary Kernel B * T_bin", [st[d]["scores"]["Exact_B_Tbin"] for d in REG_ORDER], 7))
+    print(fmt_det("Classical Multiview K_base (eta=0)", [st[d]["scores"]["Exact_B_TMV"] for d in REG_ORDER], 7))
+    print(fmt_det("MolResK (Default, MolDeBERTa-mtr)", [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in REG_ORDER], 7))
+
+    # --- Section 3.4 Cross-Encoder & Multitask Summary ---
+    print("\n=== Section 3.4: Cross-Encoder & Multitask Extensions (CLS-7 & ADME-6) ===")
+    for label, cls_vals, reg_vals in [
+        ("MolResK (Default, 1D MolDeBERTa-mtr)", [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in CLS_ORDER], [st[d]["scores"]["MolResK_1D_MolDeBERTa"] for d in REG_ORDER]),
+        ("MolResK (1D DistilBERT-MLM)", [st[d]["scores"]["MolResK_1D_DistilBERT"] for d in CLS_ORDER], [st[d]["scores"]["MolResK_1D_DistilBERT"] for d in REG_ORDER]),
+        ("MolResK (2D CheMeleon)", [st[d]["scores"]["MolResK_2D_CheMeleon"] for d in CLS_ORDER], [st[d]["scores"]["MolResK_2D_CheMeleon"] for d in REG_ORDER]),
+        ("MolResK (1D+2D Dual-Encoder)", [st[d]["scores"]["MolResK_Dual_1D_2D"] for d in CLS_ORDER], [st[d]["scores"]["MolResK_Dual_1D_2D"] for d in REG_ORDER]),
+        ("MolResK-MTL (Out-of-Fold Coupled)", [mtl_cls[d]["scores"]["MolResK_MTL"] for d in CLS_ORDER], [mtl_reg[d]["scores"]["MolResK_MTL"] for d in REG_ORDER]),
+    ]:
+        print(f"  {label:38s}: CLS-7 Mean = {float(np.mean(cls_vals)):.4f} | ADME-6 Mean = {float(np.mean(reg_vals)):.4f}")
 
 
 def run_fit_eval(datasets: List[str], device_str: str, enable_multitask: bool = False) -> None:
@@ -233,7 +313,17 @@ def main() -> None:
     ap.add_argument(
         "--moldeberta-model",
         default="SaeedLab/MolDeBERTa-base-123M-mtr",
-        help="Hugging Face model ID or local path for MolDeBERTa embeddings in `--stage prepare`.",
+        help="Hugging Face model ID or local path for MolDeBERTa embeddings (max_length=128) in `--stage prepare`.",
+    )
+    ap.add_argument(
+        "--distilbert-model",
+        default=None,
+        help="Optional Hugging Face model ID (e.g. distilbert-base-uncased) or local path for DistilBERT-MLM (max_length=512).",
+    )
+    ap.add_argument(
+        "--chemeleon-ckpt",
+        default=None,
+        help="Optional local path to chemeleon_mp.pt for 2D CheMeleon embeddings.",
     )
     ap.add_argument(
         "--skip-embeddings",
@@ -279,6 +369,10 @@ def main() -> None:
             "--workers",
             str(args.workers),
         ]
+        if args.distilbert_model:
+            cmd.extend(["--distilbert-model", args.distilbert_model])
+        if args.chemeleon_ckpt:
+            cmd.extend(["--chemeleon-ckpt", args.chemeleon_ckpt])
         if args.skip_embeddings:
             cmd.append("--skip-embeddings")
         subprocess.run(cmd, check=True)

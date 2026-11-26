@@ -100,13 +100,13 @@ python train_eval.py --stage summary
 ### 4.3 Prepare Features & Run End-to-End Training from Raw SMILES
 `data/raw/` and `data/splits/` contain all 13 benchmark CSVs and exact train/validation/test split indices compiled under the Li et al. (*J. Chem. Theory Comput.* 2026) benchmark protocol.
 
-1. **Extract 210-D RDKit descriptors, 4,290-D five-view structural features, and frozen `MolDeBERTa-base-123M-mtr` embeddings** (automatically downloaded from Hugging Face [`SaeedLab/MolDeBERTa-base-123M-mtr`](https://huggingface.co/SaeedLab/MolDeBERTa-base-123M-mtr)):
+1. **Extract 210-D RDKit descriptors, 4,290-D five-view structural features, and frozen `MolDeBERTa-base-123M-mtr` embeddings** (`max_length=128`, automatically downloaded from Hugging Face [`SaeedLab/MolDeBERTa-base-123M-mtr`](https://huggingface.co/SaeedLab/MolDeBERTa-base-123M-mtr)):
    ```bash
    # Single dataset example (e.g., BACE scaffold split and ADME-rPPB chronological split)
    python train_eval.py --stage prepare --datasets bace adme_rppb --workers 4
 
-   # Or prepare all 13 benchmarks
-   python train_eval.py --stage prepare --suite all --workers 8
+   # Or prepare all 13 benchmarks (optionally caching DistilBERT-MLM at max_length=512 as well)
+   python train_eval.py --stage prepare --suite all --distilbert-model distilbert-base-uncased --workers 8
    ```
    *(Optional)* For 2D cross-encoder experiments (`CheMeleon`), download `chemeleon_mp.pt` from Zenodo ([DOI: 10.5281/zenodo.15460715](https://doi.org/10.5281/zenodo.15460715)) to `models/chemeleon_mp.pt` (or set `CHEMELEON_CKPT=/path/to/chemeleon_mp.pt`).
 
@@ -125,6 +125,6 @@ python train_eval.py --stage summary
 
 - **MoleculeNet Classification Datasets (`bbbp`, `tox21`, `clintox`, `sider`, `bace`, `hiv`, `muv`)**: Publicly originated from MoleculeNet (Wu et al., *Chem. Sci.* 2018).
 - **Biogen ADME Chronological Regression Datasets (`adme_hlm`, `adme_rlm`, `adme_mdr1_er`, `adme_sol`, `adme_hppb`, `adme_rppb`)**: Publicly released by Fang et al. (*J. Chem. Inf. Model.* 2023).
-- **Registered Cohorts & Fixed Split Indices**: Compiled and standardized following Li et al. (*J. Chem. Theory Comput.* 2026, `10.1021/acs.jctc.5c01982`).
+- **Registered Cohorts & Fixed Split Indices**: Compiled and standardized following Li et al. (*J. Chem. Theory Comput.* 2026, `10.1021/acs.jctc.5c02081`).
 - **Pretrained Encoders**: `MolDeBERTa-base-123M-mtr` (`SaeedLab/MolDeBERTa-base-123M-mtr`, CC-BY-NC-ND-4.0), `DistilBERT` (`distilbert-base-uncased`, Apache-2.0), and `CheMeleon` (Burns et al., *J. Chem. Inf. Model.* 2026, MIT).
 - **MolResK Source Code**: Released under the [MIT License](LICENSE).
