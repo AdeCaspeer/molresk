@@ -129,10 +129,13 @@ def extract_encoder_embeddings(
 
 def run_r001_cache_all(device: torch.device) -> dict:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    # Official Hugging Face encoders (verified SHA-256 for distilbert/distilbert-base-uncased
+    # pytorch_model.bin: e60d71610916da4787c5513c81bc026d415708528295502fb3e1a6fe1485ea7c;
+    # vocab.txt: 07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3)
     moldeberta_dir = MOLME_ROOT / "MolDeBERTa-base-123M-mtr"
-    distilbert_dir = MOLME_ROOT / "model_pth" / "bert-base-uncased"
+    distilbert_dir = MOLME_ROOT / "distilbert-base-uncased"
     moldeberta_ref = str(moldeberta_dir) if moldeberta_dir.exists() else "SaeedLab/MolDeBERTa-base-123M-mtr"
-    distilbert_ref = str(distilbert_dir) if distilbert_dir.exists() else "distilbert-base-uncased"
+    distilbert_ref = str(distilbert_dir) if distilbert_dir.exists() else "distilbert/distilbert-base-uncased"
 
     report = {"moldeberta_mtr": {}, "distilbert_mlm": {}}
     for ds in ALL_13_DATASETS:

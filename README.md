@@ -126,5 +126,8 @@ python train_eval.py --stage summary
 - **MoleculeNet Classification Datasets (`bbbp`, `tox21`, `clintox`, `sider`, `bace`, `hiv`, `muv`)**: Publicly originated from MoleculeNet (Wu et al., *Chem. Sci.* 2018).
 - **Biogen ADME Chronological Regression Datasets (`adme_hlm`, `adme_rlm`, `adme_mdr1_er`, `adme_sol`, `adme_hppb`, `adme_rppb`)**: Publicly released by Fang et al. (*J. Chem. Inf. Model.* 2023).
 - **Registered Cohorts & Fixed Split Indices**: Compiled and standardized following Li et al. (*J. Chem. Theory Comput.* 2026, `10.1021/acs.jctc.5c02081`).
-- **Pretrained Encoders**: `MolDeBERTa-base-123M-mtr` (`SaeedLab/MolDeBERTa-base-123M-mtr`, CC-BY-NC-ND-4.0), `DistilBERT` (`distilbert-base-uncased`, Apache-2.0), and `CheMeleon` (Burns et al., *J. Chem. Inf. Model.* 2026, MIT).
+- **Pretrained Encoders**:
+  - `MolDeBERTa-base-123M-mtr`: Hugging Face [`SaeedLab/MolDeBERTa-base-123M-mtr`](https://huggingface.co/SaeedLab/MolDeBERTa-base-123M-mtr) (`DebertaV2Model`, 768-D, `max_length=128`, CC-BY-NC-ND-4.0).
+  - `DistilBERT-MLM`: Hugging Face [`distilbert/distilbert-base-uncased`](https://huggingface.co/distilbert/distilbert-base-uncased) (`DistilBertForMaskedLM`, 6 layers, 768-D, `BertTokenizer` with `do_lower_case=True` and `max_length=512`, Apache-2.0; verified `pytorch_model.bin` SHA-256: `e60d71610916da4787c5513c81bc026d415708528295502fb3e1a6fe1485ea7c`).
+  - `CheMeleon`: Zenodo [`10.5281/zenodo.15460715`](https://doi.org/10.5281/zenodo.15460715) (`chemeleon_mp.pt`, 2,048-D directed message-passing encoder, Burns et al., *J. Chem. Inf. Model.* 2026, MIT).
 - **MolResK Source Code**: Released under the [MIT License](LICENSE).
